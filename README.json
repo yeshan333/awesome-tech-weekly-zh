@@ -65,8 +65,8 @@
             {
                 "name": "Go语言爱好者周刊",
                 "desc": "Go语言爱好者周刊",
-                "published_date": "",
-                "latest_post": "[https://studygolang.com/go/weekly](https://studygolang.com/go/weekly)",
+                "published_date": "2026-01-06T01:58:24Z",
+                "latest_post": "[Golang 用不到2000行代码实现一个零拷贝的消息队列](https://studygolang.com/topics/18661)",
                 "cover_url": "",
                 "cover_urls": [],
                 "link": "[https://studygolang.com/go/weekly](https://studygolang.com/go/weekly)"
@@ -79,10 +79,10 @@
             {
                 "name": "Python 潮流周刊",
                 "desc": "Python 潮流周刊精心筛选国内外最值得分享的文章、教程、开源项目、软件工具、播客和视频、热门话题等内容。",
-                "published_date": "",
-                "latest_post": "[https://github.com/chinesehuazhou/python-weekly](https://github.com/chinesehuazhou/python-weekly)",
-                "cover_url": "",
-                "cover_urls": [],
+                "published_date": "2026-11-30T01:33:32Z",
+                "latest_post": "[#Python潮流周刊 往期回顾](https://t.me/pythontrendingweekly/667)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
+                "cover_url": "https://cdn4.telesco.pe/file/v0I1JwkNpNYOdDt-ADjB4ikSNCkq6WJsscrOLx8TemLvPwzij61bcbs64tqgy0UNM0Bbj3jS11vm2cJb5iHQB0nTGggf1hr6B4aEk-lw5X4-PbSp0nTIJDha2wqGfXNKJNz1f73oErC39rUxb6eCrruOBJNM0XcKbi5CU9xH4KH-HEcdo9H4FggKgRerE4PMTdiHItAv5hnZlEi0fMO4hLP96spQgplzvQOQSmQ4nVIhTsGXxxA_I6WHCBSx3y_kLrbZ-dygygi73X-I71HRofYeIewDD7YGCgyEA1KG2xGeD16BSq6XmM7ZEuhRu2xR4fFl3JIxzlHT_50Ddaf4kQ.jpg",
+                "cover_urls": ["https://cdn4.telesco.pe/file/v0I1JwkNpNYOdDt-ADjB4ikSNCkq6WJsscrOLx8TemLvPwzij61bcbs64tqgy0UNM0Bbj3jS11vm2cJb5iHQB0nTGggf1hr6B4aEk-lw5X4-PbSp0nTIJDha2wqGfXNKJNz1f73oErC39rUxb6eCrruOBJNM0XcKbi5CU9xH4KH-HEcdo9H4FggKgRerE4PMTdiHItAv5hnZlEi0fMO4hLP96spQgplzvQOQSmQ4nVIhTsGXxxA_I6WHCBSx3y_kLrbZ-dygygi73X-I71HRofYeIewDD7YGCgyEA1KG2xGeD16BSq6XmM7ZEuhRu2xR4fFl3JIxzlHT_50Ddaf4kQ.jpg"],
                 "link": "[https://github.com/chinesehuazhou/python-weekly](https://github.com/chinesehuazhou/python-weekly)"
             }
         ]
@@ -93,8 +93,8 @@
             {
                 "name": "Rust中文社区新闻",
                 "desc": "Rust语言中文社区新闻和日报",
-                "published_date": "",
-                "latest_post": "[https://rustcc.cn/](https://rustcc.cn/)",
+                "published_date": "2026-11-29T04:48:00Z",
+                "latest_post": "[【Rust日报】2026-11-28 Messages API - Anthropic 将其从 Python 迁移到 Rust](https://rustcc.cn/article?id=9cca6fce-0c9d-47cb-9f34-1ded5b84b04d)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
                 "cover_url": "",
                 "cover_urls": [],
                 "link": "[https://rustcc.cn/](https://rustcc.cn/)"
@@ -121,8 +121,8 @@
             {
                 "name": "云原生周刊",
                 "desc": "云原生周刊",
-                "published_date": "",
-                "latest_post": "[https://ask.kubesphere.io/forum/t/Cloud-Native-Weekly](https://ask.kubesphere.io/forum/t/Cloud-Native-Weekly)",
+                "published_date": "2025-10-30T09:49:33Z",
+                "latest_post": "[Fluid 正式入驻青云 KubeSphere Marketplace，共建云原生数据加速新生态](https://blog.csdn.net/zpf17671624050/article/details/154134413)",
                 "cover_url": "",
                 "cover_urls": [],
                 "link": "[https://ask.kubesphere.io/forum/t/Cloud-Native-Weekly](https://ask.kubesphere.io/forum/t/Cloud-Native-Weekly)"
@@ -163,7 +163,7 @@
                 "name": "体验碎周报",
                 "desc": "体验碎周报",
                 "published_date": "2026-11-23T04:03:00Z",
-                "latest_post": "[体验碎周报第298期(2026.11.23)](https://www.ftium4.com/ux-weekly-298.html)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
+                "latest_post": "[体验碎周报第298期(2026.11.23)](https://www.ftium4.com/ux-weekly-298.html)",
                 "cover_url": "https://www.ftium4.com/attachments/%E4%BD%93%E9%AA%8C%E7%A2%8E%E5%91%A8%E6%8A%A5/IMG-20261124085224016.jpg",
                 "cover_urls": ["https://www.ftium4.com/attachments/%E4%BD%93%E9%AA%8C%E7%A2%8E%E5%91%A8%E6%8A%A5/IMG-20261124085224016.jpg"],
                 "link": "[https://www.ftium4.com/categories/体验碎周报/](https://www.ftium4.com/categories/%E4%BD%93%E9%AA%8C%E7%A2%8E%E5%91%A8%E6%8A%A5/)"
@@ -307,8 +307,8 @@
             {
                 "name": "前端食堂技术周刊",
                 "desc": "前端食堂技术周刊",
-                "published_date": "",
-                "latest_post": "[https://github.com/Geekhyt/weekly](https://github.com/Geekhyt/weekly)",
+                "published_date": "2026-11-29T21:05:21Z",
+                "latest_post": "[【工具自荐】Whizi，一个订阅使用 GPT、Claude、Gemini 等 280+ 个 AI 模型](https://github.com/Geekhyt/weekly/issues/166)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
                 "cover_url": "",
                 "cover_urls": [],
                 "link": "[https://github.com/Geekhyt/weekly](https://github.com/Geekhyt/weekly)"
@@ -353,8 +353,8 @@
             {
                 "name": "《痞子衡嵌入式半月刊》",
                 "desc": "《痞子衡嵌入式半月刊》 ",
-                "published_date": "",
-                "latest_post": "[https://blog.csdn.net/Henjay724/article](https://blog.csdn.net/Henjay724/article)",
+                "published_date": "2026-08-07T07:15:00Z",
+                "latest_post": "[痞子衡嵌入式：如果你嫌MCU板卡工厂验收测试麻烦，不妨试试FATestSuite](https://blog.csdn.net/Henjay724/article/details/163578601)",
                 "cover_url": "",
                 "cover_urls": [],
                 "link": "[https://blog.csdn.net/Henjay724/article](https://blog.csdn.net/Henjay724/article)"
