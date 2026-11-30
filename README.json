@@ -93,8 +93,8 @@
             {
                 "name": "Rust中文社区新闻",
                 "desc": "Rust语言中文社区新闻和日报",
-                "published_date": "2026-11-29T04:48:00Z",
-                "latest_post": "[【Rust日报】2026-11-28 Messages API - Anthropic 将其从 Python 迁移到 Rust](https://rustcc.cn/article?id=9cca6fce-0c9d-47cb-9f34-1ded5b84b04d)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
+                "published_date": "2026-11-30T13:40:00Z",
+                "latest_post": "[【Rust日报】Rust 1.98 - 泛型 IndexGet 的实现冲突报错与孤儿规则不符](https://rustcc.cn/article?id=fa0d06d9-e8d3-445a-b4bc-c665ae3fb094)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
                 "cover_url": "",
                 "cover_urls": [],
                 "link": "[https://rustcc.cn/](https://rustcc.cn/)"
@@ -144,8 +144,8 @@
             {
                 "name": "PH今日热榜",
                 "desc": "Product Hunt 今日热榜 - 每日精选 Product Hunt 上最热门的产品",
-                "published_date": "2026-11-29T07:00:00Z",
-                "latest_post": "[PH今日热榜   2026-11-29](https://decohack.com/producthunt-daily-2026-11-29/)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
+                "published_date": "2026-11-30T07:00:00Z",
+                "latest_post": "[PH今日热榜   2026-11-30](https://decohack.com/producthunt-daily-2026-11-30/)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
                 "cover_url": "",
                 "cover_urls": [],
                 "link": "[https://decohack.com/category/producthunt/](https://decohack.com/category/producthunt/)"
@@ -257,10 +257,10 @@
             {
                 "name": "独立开发周记",
                 "desc": "独立开发周记",
-                "published_date": "2026-11-24T01:01:17Z",
-                "latest_post": "[\\[独立开发者 👨‍💻\\] 独立开发周记 197：利器在手，先把规矩立住！](https://www.v2ex.com/t/1259307#reply5)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
-                "cover_url": "https://files.mdnice.com/user/73796/2f0f28b8-2592-4a55-b070-e029e2383a73.jpeg",
-                "cover_urls": ["https://files.mdnice.com/user/73796/2f0f28b8-2592-4a55-b070-e029e2383a73.jpeg","https://files.mdnice.com/user/73796/e550b063-aa28-446a-a447-fd44971c0e39.jpg","https://files.mdnice.com/user/73796/5964a4ca-d978-4f18-901e-7dda78358299.png","https://files.mdnice.com/user/73796/6838374c-6dfc-4e21-b91b-00322730637f.jpg","https://files.mdnice.com/user/73796/97f87ec4-df61-4bbd-bea6-671a0162c3c6.png","https://files.mdnice.com/user/73796/2cf044d4-5238-485c-bfbb-a9a5e0b4e708.jpg","https://files.mdnice.com/user/73796/a77736f1-1e33-4b8b-a0e0-5858c79f4ce2.gif","https://files.mdnice.com/user/73796/3f155b7d-cd12-456b-a386-af32deae4e1d.jpg","https://files.mdnice.com/user/73796/7d07be05-a7cf-4525-a049-03fc915e0f22.jpeg"],
+                "published_date": "2026-11-30T05:50:13Z",
+                "latest_post": "[\\[独立开发者 👨‍💻\\] 独立开发周记 198：古有孔明舌战群儒，今有在下 Vibe Coding](https://www.v2ex.com/t/1260929#reply2)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
+                "cover_url": "https://files.mdnice.com/user/73796/5e77361e-3208-4ed7-9ad1-7fc8219f3155.png",
+                "cover_urls": ["https://files.mdnice.com/user/73796/5e77361e-3208-4ed7-9ad1-7fc8219f3155.png","https://files.mdnice.com/user/73796/d6342b80-8bd8-438b-a0cf-c453f36d551d.png","https://files.mdnice.com/user/73796/b1db0867-edfe-468e-b255-5c4d109aef70.png","https://files.mdnice.com/user/73796/27154225-e9d5-4932-938a-cac8d3127423.jpg","https://files.mdnice.com/user/73796/df9bcc02-bf14-4bec-a2d6-75f0003bddb6.jpg","https://files.mdnice.com/user/73796/b1af4af0-9b66-46d6-b9c7-16b30f3af4b9.png"],
                 "link": "[https://www.v2ex.com/member/vulgur](https://www.v2ex.com/member/vulgur)"
             },
             {
@@ -325,10 +325,10 @@
             {
                 "name": "潮流周刊",
                 "desc": "前端潮流周刊",
-                "published_date": "2026-11-23T00:00:00Z",
-                "latest_post": "[第291期 - 晚秋良渚](https://weekly.tw93.fun/posts/291/)",
-                "cover_url": "https://cdn.fliggy.com/pic/29146.JPG",
-                "cover_urls": ["https://cdn.fliggy.com/pic/29146.JPG","https://cdn.fliggy.com/pic/29146.JPG?x-oss-process=image/auto-orient,1/resize,w_2000/quality,q_90/format,webp","https://cdn.tw93.fun/cdn-cgi/image/width=2000,quality=80,format=auto,fit=scale-down/uPic/MVsdxC45.png","https://cdn.tw93.fun/cdn-cgi/image/width=2000,quality=80,format=auto,fit=scale-down/uPic/4pFCge43.png","https://cdn.tw93.fun/cdn-cgi/image/width=2000,quality=80,format=auto,fit=scale-down/uPic/emfUUk02.png","https://cdn.tw93.fun/cdn-cgi/image/width=2000,quality=80,format=auto,fit=scale-down/uPic/nGPNPK47.png","https://cdn.tw93.fun/cdn-cgi/image/width=2000,quality=80,format=auto,fit=scale-down/notes/3_2123324977512693760.jpg","https://cdn.tw93.fun/cdn-cgi/image/width=2000,quality=80,format=auto,fit=scale-down/uPic/file-6610eb22414f8553dea91b41264ec16c02.png","https://cdn.tw93.fun/cdn-cgi/image/width=2000,quality=80,format=auto,fit=scale-down/notes/3_2124024169910394880.jpg","https://cdn.tw93.fun/cdn-cgi/image/width=2000,quality=80,format=auto,fit=scale-down/notes/3_2124084594559590400.jpg","https://cdn.tw93.fun/cdn-cgi/image/width=2000,quality=80,format=auto,fit=scale-down/notes/3_2124084594555404288.jpg","https://cdn.tw93.fun/cdn-cgi/image/width=2000,quality=80,format=auto,fit=scale-down/notes/3_2124084594563846145.jpg"],
+                "published_date": "2026-11-30T00:00:00Z",
+                "latest_post": "[第292期 - 亚运公园](https://weekly.tw93.fun/posts/292/)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
+                "cover_url": "https://cdn.fliggy.com/pic/29209.jpg",
+                "cover_urls": ["https://cdn.fliggy.com/pic/29209.jpg","https://cdn.fliggy.com/pic/29209.jpg?x-oss-process=image/auto-orient,1/resize,w_2000/quality,q_90/format,webp","https://cdn.tw93.fun/cdn-cgi/image/width=2000,quality=80,format=auto,fit=scale-down/blog/pic/mac-apps-2026.webp","https://cdn.tw93.fun/cdn-cgi/image/width=2000,quality=80,format=auto,fit=scale-down/notes/3_2126996055317499905.jpg","https://cdn.fliggy.com/pic/cablepeek24.gif","https://cdn.fliggy.com/pic/38Horu01.png?x-oss-process=image/auto-orient,1/resize,w_2000/quality,q_90/format,webp","https://cdn.fliggy.com/pic/Dnw1a814.png?x-oss-process=image/auto-orient,1/resize,w_2000/quality,q_90/format,webp","https://cdn.tw93.fun/cdn-cgi/image/width=2000,quality=80,format=auto,fit=scale-down/notes/3_2126258715619991552.jpg","https://cdn.tw93.fun/cdn-cgi/image/width=2000,quality=80,format=auto,fit=scale-down/notes/3_2126258715619995648.jpg","https://cdn.tw93.fun/cdn-cgi/image/width=2000,quality=80,format=auto,fit=scale-down/notes/3_2126258715619979264.jpg","https://cdn.tw93.fun/cdn-cgi/image/width=2000,quality=80,format=auto,fit=scale-down/notes/3_2126258715632566272.jpg","https://cdn.tw93.fun/cdn-cgi/image/width=2000,quality=80,format=auto,fit=scale-down/notes/3_2127292347004399616.jpg"],
                 "link": "[https://weekly.tw93.fun/](https://weekly.tw93.fun/)"
             }
         ]
