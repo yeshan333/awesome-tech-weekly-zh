@@ -44,8 +44,8 @@ Elixir:
 Go:
   - name: "Go语言爱好者周刊"
     desc: "Go语言爱好者周刊"
-    published_date: ""
-    latest_post: "[https://studygolang.com/go/weekly](https://studygolang.com/go/weekly)"
+    published_date: "2026-01-06T01:58:24Z"
+    latest_post: "[Golang 用不到2000行代码实现一个零拷贝的消息队列](https://studygolang.com/topics/18661)"
     link: "[https://studygolang.com/go/weekly](https://studygolang.com/go/weekly)"
 
 
@@ -64,8 +64,8 @@ Python:
 Rust:
   - name: "Rust中文社区新闻"
     desc: "Rust语言中文社区新闻和日报"
-    published_date: "2026-12-02T03:13:00Z"
-    latest_post: "[【Rust日报】2026-12-01 Laravel Rust - 首个 beta 把 Laravel 的全栈能力带到 Rust](https://rustcc.cn/article?id=d0a32570-972c-4a97-8363-e02ecdae27a0)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)"
+    published_date: "2026-12-03T03:45:00Z"
+    latest_post: "[【Rust日报】2026-12-02 CUDA-Oxide - 实验性的 Rust 到 CUDA 编译器支持可证明安全的 GPU kernel](https://rustcc.cn/article?id=a6a98a7c-1d6b-42d0-b9c6-3914d45248fb)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)"
     link: "[https://rustcc.cn/](https://rustcc.cn/)"
 
 
@@ -84,8 +84,8 @@ iOS:
 云原生:
   - name: "云原生周刊"
     desc: "云原生周刊"
-    published_date: ""
-    latest_post: "[https://ask.kubesphere.io/forum/t/Cloud-Native-Weekly](https://ask.kubesphere.io/forum/t/Cloud-Native-Weekly)"
+    published_date: "2025-10-30T09:49:33Z"
+    latest_post: "[Fluid 正式入驻青云 KubeSphere Marketplace，共建云原生数据加速新生态](https://blog.csdn.net/zpf17671624050/article/details/154134413)"
     link: "[https://ask.kubesphere.io/forum/t/Cloud-Native-Weekly](https://ask.kubesphere.io/forum/t/Cloud-Native-Weekly)"
 
 
@@ -99,13 +99,13 @@ iOS:
     link: "[https://www.yuque.com/hhhhuazi/gwyv4u/ksbqit](https://www.yuque.com/hhhhuazi/gwyv4u/ksbqit)"
   - name: "PH今日热榜"
     desc: "Product Hunt 今日热榜 - 每日精选 Product Hunt 上最热门的产品"
-    published_date: "2026-12-02T07:00:00Z"
-    latest_post: "[PH今日热榜   2026-12-02](https://decohack.com/producthunt-daily-2026-12-02/)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)"
+    published_date: "2026-12-03T07:00:00Z"
+    latest_post: "[PH今日热榜   2026-12-03](https://decohack.com/producthunt-daily-2026-12-03/)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)"
     link: "[https://decohack.com/category/producthunt/](https://decohack.com/category/producthunt/)"
   - name: "DEX 周刊"
     desc: "一份关于产品、设计、前端、软件等内容的精华资讯邮件周刊。"
-    published_date: "2026-11-24T06:59:44Z"
-    latest_post: "[#373 UI SDK](https://quaily.com/dingyi/p/373)"
+    published_date: "2026-12-03T05:10:19Z"
+    latest_post: "[#374 今年黑五有点无聊](https://quaily.com/dingyi/p/374)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)"
     link: "[https://quaily.com/dingyi](https://quaily.com/dingyi)"
   - name: "体验碎周报"
     desc: "体验碎周报"
@@ -139,8 +139,8 @@ iOS:
     link: "[https://ameow.xyz/categories/weekly](https://ameow.xyz/categories/weekly)"
   - name: "独立开发变现周刊"
     desc: "独立开发变现周刊"
-    published_date: "2026-11-26T00:00:00Z"
-    latest_post: "[独立开发变现周刊（第167期） : 世界排名第一的闹钟App，年入3400万美元](https://www.ezindie.com/weekly/issue-167)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)"
+    published_date: "2026-12-03T00:00:00Z"
+    latest_post: "[独立开发变现周刊（第168期） : 预算管理，月入2万美元](https://www.ezindie.com/weekly/issue-168)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)"
     link: "[https://www.ezindie.com](https://www.ezindie.com)"
   - name: "HelloGitHub 月刊"
     desc: "HelloGitHub 月刊"
@@ -154,8 +154,8 @@ iOS:
     link: "[https://www.hackthinking.com/weekly/home](https://www.hackthinking.com/weekly/home)"
   - name: "Hacker News 每日摘要"
     desc: "Hacker News 每日摘要"
-    published_date: "2026-12-01T23:46:47Z"
-    latest_post: "[2026-12-02 Hacker News Top Stories](https://supertechfans.com/cn/post/2026-12-02-HackerNews/)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)"
+    published_date: "2026-12-03T00:38:54Z"
+    latest_post: "[2026-12-03 Hacker News Top Stories](https://supertechfans.com/cn/post/2026-12-03-HackerNews/)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)"
     link: "[https://supertechfans.com/cn](https://supertechfans.com/cn)"
   - name: "老胡的周刊"
     desc: "老胡的周刊"
@@ -250,6 +250,6 @@ iOS:
   - name: "eryajf 的运维技术周刊"
     desc: "周刊内容以运维技术和 Go 语言周边为主"
     published_date: "2026-11-26T15:37:01Z"
-    latest_post: "[学习周刊-总第291期-2026年第48周](https://wiki.eryajf.net/pages/fe434c/)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)"
+    latest_post: "[学习周刊-总第291期-2026年第48周](https://wiki.eryajf.net/pages/fe434c/)"
     link: "[https://github.com/eryajf/learning-weekly](https://github.com/eryajf/learning-weekly)"
 

@@ -65,8 +65,8 @@
             {
                 "name": "Go语言爱好者周刊",
                 "desc": "Go语言爱好者周刊",
-                "published_date": "",
-                "latest_post": "[https://studygolang.com/go/weekly](https://studygolang.com/go/weekly)",
+                "published_date": "2026-01-06T01:58:24Z",
+                "latest_post": "[Golang 用不到2000行代码实现一个零拷贝的消息队列](https://studygolang.com/topics/18661)",
                 "cover_url": "",
                 "cover_urls": [],
                 "link": "[https://studygolang.com/go/weekly](https://studygolang.com/go/weekly)"
@@ -81,8 +81,8 @@
                 "desc": "Python 潮流周刊精心筛选国内外最值得分享的文章、教程、开源项目、软件工具、播客和视频、热门话题等内容。",
                 "published_date": "2026-12-01T23:31:28Z",
                 "latest_post": "[Hugging Face 开源生态报告：2026 秋季版](https://t.me/pythontrendingweekly/668)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
-                "cover_url": "https://cdn4.telesco.pe/file/lCUCM7dLkkoJG-jFoprXmc1on0kbAqBRMdoMjA-pkg1Vvyrr_tetjrfv7N2HWpSCOxAGlOvspxsSJytE1NIy_b_BNP75tExXTrBBepPBOXPMzFqg8MEVMjeky_e6Lzz8GLlxora1Zjs5lKqyM-rd8-cDQ9X_RDh9gE7v8PPpVj0dvde5Ki9VtHOyNDJpQlCiDOb9nOssFTCCq9O0uzKK_n_Bt4uUx_HVOR6RbDqyxWXvlGgcd8akPAWBm9aOVkjtKPMouUMoo1d2Y1P-u-6N85BglXv_D93S-SLzeyOp6P8ysdBtYN61GncWWrgCL--7poloEipHTGMb7TW6-dbOEA.jpg",
-                "cover_urls": ["https://cdn4.telesco.pe/file/lCUCM7dLkkoJG-jFoprXmc1on0kbAqBRMdoMjA-pkg1Vvyrr_tetjrfv7N2HWpSCOxAGlOvspxsSJytE1NIy_b_BNP75tExXTrBBepPBOXPMzFqg8MEVMjeky_e6Lzz8GLlxora1Zjs5lKqyM-rd8-cDQ9X_RDh9gE7v8PPpVj0dvde5Ki9VtHOyNDJpQlCiDOb9nOssFTCCq9O0uzKK_n_Bt4uUx_HVOR6RbDqyxWXvlGgcd8akPAWBm9aOVkjtKPMouUMoo1d2Y1P-u-6N85BglXv_D93S-SLzeyOp6P8ysdBtYN61GncWWrgCL--7poloEipHTGMb7TW6-dbOEA.jpg"],
+                "cover_url": "https://cdn4.telesco.pe/file/WAxw7ec9qpOPwQ6eQapelViVTRo7hD2M3dQyq-HRoSfe3RY0CDNZnKJm8Q-3vT9TjGmHIDlphNb1U77R8vexJyrR99wyH9SAEa5mgcWmQ-5y1Vywe91HL4jB1FsyPs7B-ayH8wF5jW7XgD4zdwUhbaw6dUgS4XsLAqLolEapNq2wj7SS9i_q-SUau0jwhJnAsD6o-ultTS-_CkWr-6NeLjXZpJibH8dDqY8_cGex0pvwxXQYhn-5XCSz0cuOejyAtVl2B1Ez74yxy97GLdZrkh7YGLdaDMxFItTfhnJhiMzhyAdji-f994oDAqr0Ml9f3HvDg0V00iNWel1anrwFmw.jpg",
+                "cover_urls": ["https://cdn4.telesco.pe/file/WAxw7ec9qpOPwQ6eQapelViVTRo7hD2M3dQyq-HRoSfe3RY0CDNZnKJm8Q-3vT9TjGmHIDlphNb1U77R8vexJyrR99wyH9SAEa5mgcWmQ-5y1Vywe91HL4jB1FsyPs7B-ayH8wF5jW7XgD4zdwUhbaw6dUgS4XsLAqLolEapNq2wj7SS9i_q-SUau0jwhJnAsD6o-ultTS-_CkWr-6NeLjXZpJibH8dDqY8_cGex0pvwxXQYhn-5XCSz0cuOejyAtVl2B1Ez74yxy97GLdZrkh7YGLdaDMxFItTfhnJhiMzhyAdji-f994oDAqr0Ml9f3HvDg0V00iNWel1anrwFmw.jpg"],
                 "link": "[https://github.com/chinesehuazhou/python-weekly](https://github.com/chinesehuazhou/python-weekly)"
             }
         ]
@@ -93,8 +93,8 @@
             {
                 "name": "Rust中文社区新闻",
                 "desc": "Rust语言中文社区新闻和日报",
-                "published_date": "2026-12-02T03:13:00Z",
-                "latest_post": "[【Rust日报】2026-12-01 Laravel Rust - 首个 beta 把 Laravel 的全栈能力带到 Rust](https://rustcc.cn/article?id=d0a32570-972c-4a97-8363-e02ecdae27a0)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
+                "published_date": "2026-12-03T03:45:00Z",
+                "latest_post": "[【Rust日报】2026-12-02 CUDA-Oxide - 实验性的 Rust 到 CUDA 编译器支持可证明安全的 GPU kernel](https://rustcc.cn/article?id=a6a98a7c-1d6b-42d0-b9c6-3914d45248fb)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
                 "cover_url": "",
                 "cover_urls": [],
                 "link": "[https://rustcc.cn/](https://rustcc.cn/)"
@@ -121,8 +121,8 @@
             {
                 "name": "云原生周刊",
                 "desc": "云原生周刊",
-                "published_date": "",
-                "latest_post": "[https://ask.kubesphere.io/forum/t/Cloud-Native-Weekly](https://ask.kubesphere.io/forum/t/Cloud-Native-Weekly)",
+                "published_date": "2025-10-30T09:49:33Z",
+                "latest_post": "[Fluid 正式入驻青云 KubeSphere Marketplace，共建云原生数据加速新生态](https://blog.csdn.net/zpf17671624050/article/details/154134413)",
                 "cover_url": "",
                 "cover_urls": [],
                 "link": "[https://ask.kubesphere.io/forum/t/Cloud-Native-Weekly](https://ask.kubesphere.io/forum/t/Cloud-Native-Weekly)"
@@ -144,8 +144,8 @@
             {
                 "name": "PH今日热榜",
                 "desc": "Product Hunt 今日热榜 - 每日精选 Product Hunt 上最热门的产品",
-                "published_date": "2026-12-02T07:00:00Z",
-                "latest_post": "[PH今日热榜   2026-12-02](https://decohack.com/producthunt-daily-2026-12-02/)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
+                "published_date": "2026-12-03T07:00:00Z",
+                "latest_post": "[PH今日热榜   2026-12-03](https://decohack.com/producthunt-daily-2026-12-03/)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
                 "cover_url": "",
                 "cover_urls": [],
                 "link": "[https://decohack.com/category/producthunt/](https://decohack.com/category/producthunt/)"
@@ -153,8 +153,8 @@
             {
                 "name": "DEX 周刊",
                 "desc": "一份关于产品、设计、前端、软件等内容的精华资讯邮件周刊。",
-                "published_date": "2026-11-24T06:59:44Z",
-                "latest_post": "[#373 UI SDK](https://quaily.com/dingyi/p/373)",
+                "published_date": "2026-12-03T05:10:19Z",
+                "latest_post": "[#374 今年黑五有点无聊](https://quaily.com/dingyi/p/374)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
                 "cover_url": "",
                 "cover_urls": [],
                 "link": "[https://quaily.com/dingyi](https://quaily.com/dingyi)"
@@ -212,10 +212,10 @@
             {
                 "name": "独立开发变现周刊",
                 "desc": "独立开发变现周刊",
-                "published_date": "2026-11-26T00:00:00Z",
-                "latest_post": "[独立开发变现周刊（第167期） : 世界排名第一的闹钟App，年入3400万美元](https://www.ezindie.com/weekly/issue-167)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
-                "cover_url": "https://qiniu.gafata.com/weekly-covers/c76e533d8d39481abf03d26acf2607d8.png",
-                "cover_urls": ["https://qiniu.gafata.com/weekly-covers/c76e533d8d39481abf03d26acf2607d8.png"],
+                "published_date": "2026-12-03T00:00:00Z",
+                "latest_post": "[独立开发变现周刊（第168期） : 预算管理，月入2万美元](https://www.ezindie.com/weekly/issue-168)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
+                "cover_url": "https://qiniu.gafata.com/weekly-covers/365bbbd2e5984a86a1613c60bcb13826.png",
+                "cover_urls": ["https://qiniu.gafata.com/weekly-covers/365bbbd2e5984a86a1613c60bcb13826.png"],
                 "link": "[https://www.ezindie.com](https://www.ezindie.com)"
             },
             {
@@ -239,8 +239,8 @@
             {
                 "name": "Hacker News 每日摘要",
                 "desc": "Hacker News 每日摘要",
-                "published_date": "2026-12-01T23:46:47Z",
-                "latest_post": "[2026-12-02 Hacker News Top Stories](https://supertechfans.com/cn/post/2026-12-02-HackerNews/)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
+                "published_date": "2026-12-03T00:38:54Z",
+                "latest_post": "[2026-12-03 Hacker News Top Stories](https://supertechfans.com/cn/post/2026-12-03-HackerNews/)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
                 "cover_url": "",
                 "cover_urls": [],
                 "link": "[https://supertechfans.com/cn](https://supertechfans.com/cn)"
@@ -391,7 +391,7 @@
                 "name": "eryajf 的运维技术周刊",
                 "desc": "周刊内容以运维技术和 Go 语言周边为主",
                 "published_date": "2026-11-26T15:37:01Z",
-                "latest_post": "[学习周刊-总第291期-2026年第48周](https://wiki.eryajf.net/pages/fe434c/)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
+                "latest_post": "[学习周刊-总第291期-2026年第48周](https://wiki.eryajf.net/pages/fe434c/)",
                 "cover_url": "",
                 "cover_urls": [],
                 "link": "[https://github.com/eryajf/learning-weekly](https://github.com/eryajf/learning-weekly)"
