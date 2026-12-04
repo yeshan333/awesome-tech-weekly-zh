@@ -79,10 +79,10 @@
             {
                 "name": "Python 潮流周刊",
                 "desc": "Python 潮流周刊精心筛选国内外最值得分享的文章、教程、开源项目、软件工具、播客和视频、热门话题等内容。",
-                "published_date": "2026-12-01T23:31:28Z",
-                "latest_post": "[Hugging Face 开源生态报告：2026 秋季版](https://t.me/pythontrendingweekly/668)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
-                "cover_url": "https://cdn4.telesco.pe/file/WAxw7ec9qpOPwQ6eQapelViVTRo7hD2M3dQyq-HRoSfe3RY0CDNZnKJm8Q-3vT9TjGmHIDlphNb1U77R8vexJyrR99wyH9SAEa5mgcWmQ-5y1Vywe91HL4jB1FsyPs7B-ayH8wF5jW7XgD4zdwUhbaw6dUgS4XsLAqLolEapNq2wj7SS9i_q-SUau0jwhJnAsD6o-ultTS-_CkWr-6NeLjXZpJibH8dDqY8_cGex0pvwxXQYhn-5XCSz0cuOejyAtVl2B1Ez74yxy97GLdZrkh7YGLdaDMxFItTfhnJhiMzhyAdji-f994oDAqr0Ml9f3HvDg0V00iNWel1anrwFmw.jpg",
-                "cover_urls": ["https://cdn4.telesco.pe/file/WAxw7ec9qpOPwQ6eQapelViVTRo7hD2M3dQyq-HRoSfe3RY0CDNZnKJm8Q-3vT9TjGmHIDlphNb1U77R8vexJyrR99wyH9SAEa5mgcWmQ-5y1Vywe91HL4jB1FsyPs7B-ayH8wF5jW7XgD4zdwUhbaw6dUgS4XsLAqLolEapNq2wj7SS9i_q-SUau0jwhJnAsD6o-ultTS-_CkWr-6NeLjXZpJibH8dDqY8_cGex0pvwxXQYhn-5XCSz0cuOejyAtVl2B1Ez74yxy97GLdZrkh7YGLdaDMxFItTfhnJhiMzhyAdji-f994oDAqr0Ml9f3HvDg0V00iNWel1anrwFmw.jpg"],
+                "published_date": "2026-12-04T02:17:10Z",
+                "latest_post": "[davinci-resolve-mcp：让 AI 智能体操控达芬奇剪辑与调色](https://t.me/pythontrendingweekly/670)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
+                "cover_url": "https://cdn4.telesco.pe/file/ROvyrFhg27RdJ37FEODhwE_mAK-D_HFSvPIVE-KGV0jnBNNba9xRujMAiXpJqzQr05ePuT_j1DtAOVNyPYSsLGmg4ou72jzd6aE2m3kljUuxpq0gH_8a0qGPko-L6z80r4F9xtSNm_-bjrUenMofpMiUzCMXakI_1MIMzQeP5j-RknfaeKVe5rp5LhdprZlIsNdOXP6bYGSboPhR-mWoJxanr8TyMOINqZuj8w9EqAcedH0Av5qpxthbPq1Ap9IEVxEibeobQdQuJhHQcUSNr1JQtOae2KcrAiARrD9Nd5VAU6wO7j4wDB34KP3Yj7YbKKn-zjRfFjNVqqDdgmaB-Q.jpg",
+                "cover_urls": ["https://cdn4.telesco.pe/file/ROvyrFhg27RdJ37FEODhwE_mAK-D_HFSvPIVE-KGV0jnBNNba9xRujMAiXpJqzQr05ePuT_j1DtAOVNyPYSsLGmg4ou72jzd6aE2m3kljUuxpq0gH_8a0qGPko-L6z80r4F9xtSNm_-bjrUenMofpMiUzCMXakI_1MIMzQeP5j-RknfaeKVe5rp5LhdprZlIsNdOXP6bYGSboPhR-mWoJxanr8TyMOINqZuj8w9EqAcedH0Av5qpxthbPq1Ap9IEVxEibeobQdQuJhHQcUSNr1JQtOae2KcrAiARrD9Nd5VAU6wO7j4wDB34KP3Yj7YbKKn-zjRfFjNVqqDdgmaB-Q.jpg"],
                 "link": "[https://github.com/chinesehuazhou/python-weekly](https://github.com/chinesehuazhou/python-weekly)"
             }
         ]
@@ -123,8 +123,8 @@
                 "desc": "云原生周刊",
                 "published_date": "2025-10-30T09:49:33Z",
                 "latest_post": "[Fluid 正式入驻青云 KubeSphere Marketplace，共建云原生数据加速新生态](https://blog.csdn.net/zpf17671624050/article/details/154134413)",
-                "cover_url": "",
-                "cover_urls": [],
+                "cover_url": "https://i-blog.csdnimg.cn/img_convert/ba69103d11fbe407c473e4fd01d48425.png",
+                "cover_urls": ["https://i-blog.csdnimg.cn/img_convert/ba69103d11fbe407c473e4fd01d48425.png","https://i-blog.csdnimg.cn/img_convert/8b66cab127a68433572244eecd0eaa8a.png","https://i-blog.csdnimg.cn/img_convert/23ee26108c3488bf5a0d72a98ea7f5af.png","https://i-blog.csdnimg.cn/img_convert/0b309062c0401d882b259cd634f7aa84.png"],
                 "link": "[https://ask.kubesphere.io/forum/t/Cloud-Native-Weekly](https://ask.kubesphere.io/forum/t/Cloud-Native-Weekly)"
             }
         ]
@@ -162,10 +162,10 @@
             {
                 "name": "体验碎周报",
                 "desc": "体验碎周报",
-                "published_date": "2026-11-23T04:03:00Z",
-                "latest_post": "[体验碎周报第298期(2026.11.23)](https://www.ftium4.com/ux-weekly-298.html)",
-                "cover_url": "https://www.ftium4.com/attachments/%E4%BD%93%E9%AA%8C%E7%A2%8E%E5%91%A8%E6%8A%A5/IMG-20261124085224016.jpg",
-                "cover_urls": ["https://www.ftium4.com/attachments/%E4%BD%93%E9%AA%8C%E7%A2%8E%E5%91%A8%E6%8A%A5/IMG-20261124085224016.jpg"],
+                "published_date": "2026-11-29T17:22:16Z",
+                "latest_post": "[体验碎周报第299期(2026.11.30)](https://www.ftium4.com/ux-weekly-299.html)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
+                "cover_url": "https://www.ftium4.com/attachments/%E4%BD%93%E9%AA%8C%E7%A2%8E%E5%91%A8%E6%8A%A5/ux-weekly-299-cover-v2.jpg",
+                "cover_urls": ["https://www.ftium4.com/attachments/%E4%BD%93%E9%AA%8C%E7%A2%8E%E5%91%A8%E6%8A%A5/ux-weekly-299-cover-v2.jpg"],
                 "link": "[https://www.ftium4.com/categories/体验碎周报/](https://www.ftium4.com/categories/%E4%BD%93%E9%AA%8C%E7%A2%8E%E5%91%A8%E6%8A%A5/)"
             },
             {
@@ -222,7 +222,7 @@
                 "name": "HelloGitHub 月刊",
                 "desc": "HelloGitHub 月刊",
                 "published_date": "2026-11-27T00:11:37Z",
-                "latest_post": "[HelloGitHub 第 128 期](https://hellogithub.com/periodical/volume/128)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
+                "latest_post": "[HelloGitHub 第 128 期](https://hellogithub.com/periodical/volume/128)",
                 "cover_url": "",
                 "cover_urls": [],
                 "link": "[https://hellogithub.com/periodical](https://hellogithub.com/periodical)"
@@ -239,8 +239,8 @@
             {
                 "name": "Hacker News 每日摘要",
                 "desc": "Hacker News 每日摘要",
-                "published_date": "2026-12-03T00:38:54Z",
-                "latest_post": "[2026-12-03 Hacker News Top Stories](https://supertechfans.com/cn/post/2026-12-03-HackerNews/)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
+                "published_date": "2026-12-03T23:59:39Z",
+                "latest_post": "[2026-12-04 Hacker News Top Stories](https://supertechfans.com/cn/post/2026-12-04-HackerNews/)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
                 "cover_url": "",
                 "cover_urls": [],
                 "link": "[https://supertechfans.com/cn](https://supertechfans.com/cn)"
@@ -284,10 +284,10 @@
             {
                 "name": "科技爱好者周刊",
                 "desc": "阮一峰的科技爱好者周刊",
-                "published_date": "2026-11-27T00:10:30Z",
-                "latest_post": "[科技爱好者周刊（第 421 期）：AI 的疯狂造富](http://www.ruanyifeng.com/blog/2026/11/weekly-issue-421.html)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
-                "cover_url": "https://cdn.beekka.com/blogimg/asset/202611/bg2026112608.webp",
-                "cover_urls": ["https://cdn.beekka.com/blogimg/asset/202611/bg2026112608.webp","https://cdn.beekka.com/blogimg/asset/202611/bg2026112405.webp","https://cdn.beekka.com/blogimg/asset/202611/bg2026112406.webp","https://cdn.beekka.com/blogimg/asset/202611/bg2026112601.webp","https://cdn.beekka.com/blogimg/asset/202611/bg2026112607.webp","https://cdn.beekka.com/blogimg/asset/202611/bg2026112401.webp","https://cdn.beekka.com/blogimg/asset/202611/bg2026112518.webp","https://cdn.beekka.com/blogimg/asset/202611/bg2026112519.webp","https://cdn.beekka.com/blogimg/asset/202611/bg2026112520.webp","https://cdn.beekka.com/blogimg/asset/202611/bg2026112511.webp","https://cdn.beekka.com/blogimg/asset/202611/bg2026112512.webp","https://cdn.beekka.com/blogimg/asset/202611/bg2026112513.webp"],
+                "published_date": "2026-12-04T00:08:05Z",
+                "latest_post": "[科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
+                "cover_url": "https://cdn.beekka.com/blogimg/asset/202612/bg2026120203.webp",
+                "cover_urls": ["https://cdn.beekka.com/blogimg/asset/202612/bg2026120203.webp","https://cdn.beekka.com/blogimg/asset/202612/bg2026120202.webp","https://cdn.beekka.com/blogimg/asset/202612/bg2026120301.webp","https://cdn.beekka.com/blogimg/asset/202612/bg2026120401.webp","https://cdn.beekka.com/blogimg/asset/202612/bg2026120302.webp","https://cdn.beekka.com/blogimg/asset/202611/bg2026112906.webp","https://cdn.beekka.com/blogimg/asset/202612/bg2026120303.webp","https://cdn.beekka.com/blogimg/asset/202612/bg2026120304.webp","https://cdn.beekka.com/blogimg/asset/202406/bg2024060501.webp","https://cdn.beekka.com/blogimg/asset/202611/bg2026112801.webp","https://cdn.beekka.com/blogimg/asset/202611/bg2026112802.webp","https://cdn.beekka.com/blogimg/asset/202611/bg2026112803.webp"],
                 "link": "[https://www.ruanyifeng.com/blog/](https://www.ruanyifeng.com/blog/)"
             },
             {
@@ -353,10 +353,10 @@
             {
                 "name": "《痞子衡嵌入式半月刊》",
                 "desc": "《痞子衡嵌入式半月刊》 ",
-                "published_date": "2026-08-07T07:15:00Z",
-                "latest_post": "[痞子衡嵌入式：如果你嫌MCU板卡工厂验收测试麻烦，不妨试试FATestSuite](https://blog.csdn.net/Henjay724/article/details/163578601)",
-                "cover_url": "https://raw.githubusercontent.com/JayHeng/MCU-FATestSuite/dev_wxpython/doc/BlockDiagram.png",
-                "cover_urls": ["https://raw.githubusercontent.com/JayHeng/MCU-FATestSuite/dev_wxpython/doc/BlockDiagram.png","https://raw.githubusercontent.com/JayHeng/MCU-FATestSuite/dev_wxpython/doc/tool_v3.0_view.png"],
+                "published_date": "",
+                "latest_post": "[https://blog.csdn.net/Henjay724/article](https://blog.csdn.net/Henjay724/article)",
+                "cover_url": "",
+                "cover_urls": [],
                 "link": "[https://blog.csdn.net/Henjay724/article](https://blog.csdn.net/Henjay724/article)"
             }
         ]
