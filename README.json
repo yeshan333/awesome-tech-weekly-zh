@@ -79,10 +79,10 @@
             {
                 "name": "Python 潮流周刊",
                 "desc": "Python 潮流周刊精心筛选国内外最值得分享的文章、教程、开源项目、软件工具、播客和视频、热门话题等内容。",
-                "published_date": "",
-                "latest_post": "[https://github.com/chinesehuazhou/python-weekly](https://github.com/chinesehuazhou/python-weekly)",
-                "cover_url": "",
-                "cover_urls": [],
+                "published_date": "2026-12-07T00:21:56Z",
+                "latest_post": "[#Python潮流周刊 往期回顾](https://t.me/pythontrendingweekly/677)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
+                "cover_url": "https://cdn4.telesco.pe/file/BP0iiJbz8v8Hpeg_xaiEoTBHDvx4wsHK9yPQFg9QavGp6P8wk-s-6h5L_KA0WuY31jU3L_mBzWIzAyKfnUMhAIcsl5TLmGF-zt71IxP10si5zaSOPPLl-x-1xY-TWx5mfQuoWEhXrAFSF5YQkekhf17KvanOh35AiU8YHklBatd2mldXlRZNkLpRnhBKENoxlxrZ-ulCokgx2Qh2DV-wv-SJvvSz0nmWXl4-8oxhWdmp3beZAcj4qDpusvug6q9-2ltDpb6Zw4G1xFYk5Ld7WBKEbJw1R0ir7TmSvuxA7c75A4XgoPLXUJCkmMKeNaTDiNQCvkPVph5r3XIcxM5XqQ.jpg",
+                "cover_urls": ["https://cdn4.telesco.pe/file/BP0iiJbz8v8Hpeg_xaiEoTBHDvx4wsHK9yPQFg9QavGp6P8wk-s-6h5L_KA0WuY31jU3L_mBzWIzAyKfnUMhAIcsl5TLmGF-zt71IxP10si5zaSOPPLl-x-1xY-TWx5mfQuoWEhXrAFSF5YQkekhf17KvanOh35AiU8YHklBatd2mldXlRZNkLpRnhBKENoxlxrZ-ulCokgx2Qh2DV-wv-SJvvSz0nmWXl4-8oxhWdmp3beZAcj4qDpusvug6q9-2ltDpb6Zw4G1xFYk5Ld7WBKEbJw1R0ir7TmSvuxA7c75A4XgoPLXUJCkmMKeNaTDiNQCvkPVph5r3XIcxM5XqQ.jpg"],
                 "link": "[https://github.com/chinesehuazhou/python-weekly](https://github.com/chinesehuazhou/python-weekly)"
             }
         ]
@@ -93,8 +93,8 @@
             {
                 "name": "Rust中文社区新闻",
                 "desc": "Rust语言中文社区新闻和日报",
-                "published_date": "",
-                "latest_post": "[https://rustcc.cn/](https://rustcc.cn/)",
+                "published_date": "2026-12-04T15:12:00Z",
+                "latest_post": "[【Rust日报】2026-12-03 Pimalaya - 邮件、日历与联系人 PIM 引擎发布首个稳定版](https://rustcc.cn/article?id=0ed0a030-ec67-4813-a00b-1bf0ca5441de)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
                 "cover_url": "",
                 "cover_urls": [],
                 "link": "[https://rustcc.cn/](https://rustcc.cn/)"
@@ -121,10 +121,10 @@
             {
                 "name": "云原生周刊",
                 "desc": "云原生周刊",
-                "published_date": "",
-                "latest_post": "[https://ask.kubesphere.io/forum/t/Cloud-Native-Weekly](https://ask.kubesphere.io/forum/t/Cloud-Native-Weekly)",
-                "cover_url": "",
-                "cover_urls": [],
+                "published_date": "2025-10-30T09:49:33Z",
+                "latest_post": "[Fluid 正式入驻青云 KubeSphere Marketplace，共建云原生数据加速新生态](https://blog.csdn.net/zpf17671624050/article/details/154134413)",
+                "cover_url": "https://i-blog.csdnimg.cn/img_convert/ba69103d11fbe407c473e4fd01d48425.png",
+                "cover_urls": ["https://i-blog.csdnimg.cn/img_convert/ba69103d11fbe407c473e4fd01d48425.png","https://i-blog.csdnimg.cn/img_convert/8b66cab127a68433572244eecd0eaa8a.png","https://i-blog.csdnimg.cn/img_convert/23ee26108c3488bf5a0d72a98ea7f5af.png","https://i-blog.csdnimg.cn/img_convert/0b309062c0401d882b259cd634f7aa84.png"],
                 "link": "[https://ask.kubesphere.io/forum/t/Cloud-Native-Weekly](https://ask.kubesphere.io/forum/t/Cloud-Native-Weekly)"
             }
         ]
@@ -239,8 +239,8 @@
             {
                 "name": "Hacker News 每日摘要",
                 "desc": "Hacker News 每日摘要",
-                "published_date": "2026-12-05T23:47:51Z",
-                "latest_post": "[2026-12-06 Hacker News Top Stories](https://supertechfans.com/cn/post/2026-12-06-HackerNews/)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
+                "published_date": "2026-12-06T23:52:30Z",
+                "latest_post": "[2026-12-07 Hacker News Top Stories](https://supertechfans.com/cn/post/2026-12-07-HackerNews/)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
                 "cover_url": "",
                 "cover_urls": [],
                 "link": "[https://supertechfans.com/cn](https://supertechfans.com/cn)"
@@ -308,7 +308,7 @@
                 "name": "前端食堂技术周刊",
                 "desc": "前端食堂技术周刊",
                 "published_date": "2026-11-29T21:05:21Z",
-                "latest_post": "[【工具自荐】Whizi，一个订阅使用 GPT、Claude、Gemini 等 280+ 个 AI 模型](https://github.com/Geekhyt/weekly/issues/166)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
+                "latest_post": "[【工具自荐】Whizi，一个订阅使用 GPT、Claude、Gemini 等 280+ 个 AI 模型](https://github.com/Geekhyt/weekly/issues/166)",
                 "cover_url": "",
                 "cover_urls": [],
                 "link": "[https://github.com/Geekhyt/weekly](https://github.com/Geekhyt/weekly)"
