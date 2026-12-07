@@ -119,7 +119,7 @@
 
 | 名称 | 描述 | 最近更新时间-(北京时间) | 最新文章 | 网址 |
 |:-:|:-|:-:|:-|:-:|
-| Rust中文社区新闻 | Rust语言中文社区新闻和日报 | 2026-12-04 23:12 | [【Rust日报】2026-12-03 Pimalaya - 邮件、日历与联系人 PIM 引擎发布首个稳定版](https://rustcc.cn/article?id=0ed0a030-ec67-4813-a00b-1bf0ca5441de)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true) | [https://rustcc.cn/](https://rustcc.cn/) |
+| Rust中文社区新闻 | Rust语言中文社区新闻和日报 | 2026-12-07 10:28 | [【Rust日报】2026-12-06 Caph - 面向 Linux 的反向代理、负载均衡与自动 HTTPS 服务](https://rustcc.cn/article?id=d09532b5-2503-4d11-b04d-769f758df4f4)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true) | [https://rustcc.cn/](https://rustcc.cn/) |
 
 <div align="right">
 <a href="#目录">🔝回到顶部</a>
