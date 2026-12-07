@@ -123,8 +123,8 @@
                 "desc": "云原生周刊",
                 "published_date": "2025-10-30T09:49:33Z",
                 "latest_post": "[Fluid 正式入驻青云 KubeSphere Marketplace，共建云原生数据加速新生态](https://blog.csdn.net/zpf17671624050/article/details/154134413)",
-                "cover_url": "https://i-blog.csdnimg.cn/img_convert/ba69103d11fbe407c473e4fd01d48425.png",
-                "cover_urls": ["https://i-blog.csdnimg.cn/img_convert/ba69103d11fbe407c473e4fd01d48425.png","https://i-blog.csdnimg.cn/img_convert/8b66cab127a68433572244eecd0eaa8a.png","https://i-blog.csdnimg.cn/img_convert/23ee26108c3488bf5a0d72a98ea7f5af.png","https://i-blog.csdnimg.cn/img_convert/0b309062c0401d882b259cd634f7aa84.png"],
+                "cover_url": "",
+                "cover_urls": [],
                 "link": "[https://ask.kubesphere.io/forum/t/Cloud-Native-Weekly](https://ask.kubesphere.io/forum/t/Cloud-Native-Weekly)"
             }
         ]
@@ -144,8 +144,8 @@
             {
                 "name": "PH今日热榜",
                 "desc": "Product Hunt 今日热榜 - 每日精选 Product Hunt 上最热门的产品",
-                "published_date": "2026-12-06T07:00:00Z",
-                "latest_post": "[PH今日热榜   2026-12-06](https://decohack.com/producthunt-daily-2026-12-06/)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
+                "published_date": "2026-12-07T07:00:00Z",
+                "latest_post": "[PH今日热榜   2026-12-07](https://decohack.com/producthunt-daily-2026-12-07/)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
                 "cover_url": "",
                 "cover_urls": [],
                 "link": "[https://decohack.com/category/producthunt/](https://decohack.com/category/producthunt/)"
@@ -239,8 +239,8 @@
             {
                 "name": "Hacker News 每日摘要",
                 "desc": "Hacker News 每日摘要",
-                "published_date": "2026-12-06T23:52:30Z",
-                "latest_post": "[2026-12-07 Hacker News Top Stories](https://supertechfans.com/cn/post/2026-12-07-HackerNews/)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
+                "published_date": "2026-12-07T23:25:33Z",
+                "latest_post": "[2026-12-08 Hacker News Top Stories](https://supertechfans.com/cn/post/2026-12-08-HackerNews/)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
                 "cover_url": "",
                 "cover_urls": [],
                 "link": "[https://supertechfans.com/cn](https://supertechfans.com/cn)"
@@ -257,10 +257,10 @@
             {
                 "name": "独立开发周记",
                 "desc": "独立开发周记",
-                "published_date": "2026-11-30T05:50:13Z",
-                "latest_post": "[\\[独立开发者 👨‍💻\\] 独立开发周记 198：古有孔明舌战群儒，今有在下 Vibe Coding](https://www.v2ex.com/t/1260929#reply5)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
-                "cover_url": "https://files.mdnice.com/user/73796/5e77361e-3208-4ed7-9ad1-7fc8219f3155.png",
-                "cover_urls": ["https://files.mdnice.com/user/73796/5e77361e-3208-4ed7-9ad1-7fc8219f3155.png","https://files.mdnice.com/user/73796/d6342b80-8bd8-438b-a0cf-c453f36d551d.png","https://files.mdnice.com/user/73796/b1db0867-edfe-468e-b255-5c4d109aef70.png","https://files.mdnice.com/user/73796/27154225-e9d5-4932-938a-cac8d3127423.jpg","https://files.mdnice.com/user/73796/df9bcc02-bf14-4bec-a2d6-75f0003bddb6.jpg","https://files.mdnice.com/user/73796/b1af4af0-9b66-46d6-b9c7-16b30f3af4b9.png"],
+                "published_date": "2026-12-07T08:16:49Z",
+                "latest_post": "[\\[独立开发者 👨‍💻\\] 独立开发周记 199：石头落地](https://www.v2ex.com/t/1262808#reply0)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
+                "cover_url": "https://files.mdnice.com/user/73796/12114b84-ba6b-4d94-bd7e-7f7318feaf52.jpg",
+                "cover_urls": ["https://files.mdnice.com/user/73796/12114b84-ba6b-4d94-bd7e-7f7318feaf52.jpg","https://files.mdnice.com/user/73796/84f742d3-9894-42d9-89fe-76a5fe64674c.jpg","https://files.mdnice.com/user/73796/bb681173-c696-4740-91cc-83773b97e87f.png","https://files.mdnice.com/user/73796/29f19cd4-d1a0-4fef-904b-75520b648559.png","https://files.mdnice.com/user/73796/a2c3c172-067c-462d-8a7d-a108ad523f0c.png","https://files.mdnice.com/user/73796/8acca049-6b12-4321-8aa9-71851feceadf.jpeg","https://files.mdnice.com/user/73796/e3aa4dd7-212f-4bae-88d2-044f9e4e9704.jpeg","https://files.mdnice.com/user/73796/c83a0934-759d-4a89-a47a-ce06917de3db.jpeg","https://files.mdnice.com/user/73796/b863a5be-5e9e-4746-b4a4-e9bf2ee0fd71.jpeg"],
                 "link": "[https://www.v2ex.com/member/vulgur](https://www.v2ex.com/member/vulgur)"
             },
             {
