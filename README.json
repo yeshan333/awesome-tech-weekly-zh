@@ -81,8 +81,8 @@
                 "desc": "Python 潮流周刊精心筛选国内外最值得分享的文章、教程、开源项目、软件工具、播客和视频、热门话题等内容。",
                 "published_date": "2026-12-08T00:06:09Z",
                 "latest_post": "[OhMyGame：一个人的 AI 游戏工作室](https://t.me/pythontrendingweekly/688)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
-                "cover_url": "https://cdn4.telesco.pe/file/bpEYjRLIQ_s5G23yK-I09xAaZ1LXnoksDR6AFBpQgMhlN15CujIG5iIVfnKj7oGQhTTRXPdG9rP7c7W4ifCISNHS29vWKwAm5xUq69GEnpDmOVa4sYIg6UINizxFtJcJo2oBR8w74t_wceEb4BGn6RE74qGG3WA7n3YQoe4cfS3pwb6bOOdZLX-4u_Y5ra5RcIOAIUncgja39ayy9oirBOWN_nL3hBA-tOxxjI4nX5_ANzT7OZ9nBnbnDwMV3rxW2qmegc5-zVcDq77kEoc5nkz1KQeJekspn77GFG87kBlq-Gm_jrM-A_QPlGrA63SkrIH3NtAAgGC8obSrmuj51g.jpg",
-                "cover_urls": ["https://cdn4.telesco.pe/file/bpEYjRLIQ_s5G23yK-I09xAaZ1LXnoksDR6AFBpQgMhlN15CujIG5iIVfnKj7oGQhTTRXPdG9rP7c7W4ifCISNHS29vWKwAm5xUq69GEnpDmOVa4sYIg6UINizxFtJcJo2oBR8w74t_wceEb4BGn6RE74qGG3WA7n3YQoe4cfS3pwb6bOOdZLX-4u_Y5ra5RcIOAIUncgja39ayy9oirBOWN_nL3hBA-tOxxjI4nX5_ANzT7OZ9nBnbnDwMV3rxW2qmegc5-zVcDq77kEoc5nkz1KQeJekspn77GFG87kBlq-Gm_jrM-A_QPlGrA63SkrIH3NtAAgGC8obSrmuj51g.jpg"],
+                "cover_url": "https://cdn4.telesco.pe/file/vEZOxY9oOEOSlrSkc_EzngZ5GUbhkmMTLNbeTXMWd_Bo9hmb_GPOqXeyy6Jlpbu3CMFaoRr-_ReldUgCeGHuSffKZtWTQAd8Acy6mTU9yD0cHx_jKLjmx7sQ5iYN5cCI1BPYC04LxumWghLQRqLQw7Fk_38wskrs2FGYP395lxnjiH2Qcm8JvRNTAOqmYBxdm3sy2XA6DET-sMbZVC4xiYLdMd4xPHqDvMAF399g1JuYa1XT3X_u6a30UoNjwF0VNjcWzYRl9qA1lC0Mu9htukls_8rP2GeNOR-9o5dxf3FknuEEzHgWXAb2KjwUFpPRq6hI_M2Jg3kwqQyk7XX07Q.jpg",
+                "cover_urls": ["https://cdn4.telesco.pe/file/vEZOxY9oOEOSlrSkc_EzngZ5GUbhkmMTLNbeTXMWd_Bo9hmb_GPOqXeyy6Jlpbu3CMFaoRr-_ReldUgCeGHuSffKZtWTQAd8Acy6mTU9yD0cHx_jKLjmx7sQ5iYN5cCI1BPYC04LxumWghLQRqLQw7Fk_38wskrs2FGYP395lxnjiH2Qcm8JvRNTAOqmYBxdm3sy2XA6DET-sMbZVC4xiYLdMd4xPHqDvMAF399g1JuYa1XT3X_u6a30UoNjwF0VNjcWzYRl9qA1lC0Mu9htukls_8rP2GeNOR-9o5dxf3FknuEEzHgWXAb2KjwUFpPRq6hI_M2Jg3kwqQyk7XX07Q.jpg"],
                 "link": "[https://github.com/chinesehuazhou/python-weekly](https://github.com/chinesehuazhou/python-weekly)"
             }
         ]
@@ -123,8 +123,8 @@
                 "desc": "云原生周刊",
                 "published_date": "2025-10-30T09:49:33Z",
                 "latest_post": "[Fluid 正式入驻青云 KubeSphere Marketplace，共建云原生数据加速新生态](https://blog.csdn.net/zpf17671624050/article/details/154134413)",
-                "cover_url": "",
-                "cover_urls": [],
+                "cover_url": "https://i-blog.csdnimg.cn/img_convert/ba69103d11fbe407c473e4fd01d48425.png",
+                "cover_urls": ["https://i-blog.csdnimg.cn/img_convert/ba69103d11fbe407c473e4fd01d48425.png","https://i-blog.csdnimg.cn/img_convert/8b66cab127a68433572244eecd0eaa8a.png","https://i-blog.csdnimg.cn/img_convert/23ee26108c3488bf5a0d72a98ea7f5af.png","https://i-blog.csdnimg.cn/img_convert/0b309062c0401d882b259cd634f7aa84.png"],
                 "link": "[https://ask.kubesphere.io/forum/t/Cloud-Native-Weekly](https://ask.kubesphere.io/forum/t/Cloud-Native-Weekly)"
             }
         ]
@@ -353,8 +353,8 @@
             {
                 "name": "《痞子衡嵌入式半月刊》",
                 "desc": "《痞子衡嵌入式半月刊》 ",
-                "published_date": "2026-08-07T07:15:00Z",
-                "latest_post": "[痞子衡嵌入式：如果你嫌MCU板卡工厂验收测试麻烦，不妨试试FATestSuite](https://blog.csdn.net/Henjay724/article/details/163578601)",
+                "published_date": "",
+                "latest_post": "[https://blog.csdn.net/Henjay724/article](https://blog.csdn.net/Henjay724/article)",
                 "cover_url": "",
                 "cover_urls": [],
                 "link": "[https://blog.csdn.net/Henjay724/article](https://blog.csdn.net/Henjay724/article)"
