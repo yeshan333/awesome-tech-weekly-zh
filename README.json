@@ -14,8 +14,8 @@
             {
                 "name": "AIGC Weekly",
                 "desc": "每周一更新，主要介绍上周AIGC领域发布的一些产品以及值得关注的研究成果",
-                "published_date": "2026-12-01T12:00:42Z",
-                "latest_post": "[AIGC Weekly #199](https://quaily.com/op7418/p/aigc-weekly-mbdduwl9)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
+                "published_date": "2026-12-08T15:52:24Z",
+                "latest_post": "[AIGC Weekly #200](https://quaily.com/op7418/p/aigc-weekly-two-hundred)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
                 "cover_url": "",
                 "cover_urls": [],
                 "link": "[https://quail.ink/op7418](https://quail.ink/op7418)"
@@ -81,8 +81,8 @@
                 "desc": "Python 潮流周刊精心筛选国内外最值得分享的文章、教程、开源项目、软件工具、播客和视频、热门话题等内容。",
                 "published_date": "2026-12-08T00:06:09Z",
                 "latest_post": "[OhMyGame：一个人的 AI 游戏工作室](https://t.me/pythontrendingweekly/688)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
-                "cover_url": "https://cdn4.telesco.pe/file/vEZOxY9oOEOSlrSkc_EzngZ5GUbhkmMTLNbeTXMWd_Bo9hmb_GPOqXeyy6Jlpbu3CMFaoRr-_ReldUgCeGHuSffKZtWTQAd8Acy6mTU9yD0cHx_jKLjmx7sQ5iYN5cCI1BPYC04LxumWghLQRqLQw7Fk_38wskrs2FGYP395lxnjiH2Qcm8JvRNTAOqmYBxdm3sy2XA6DET-sMbZVC4xiYLdMd4xPHqDvMAF399g1JuYa1XT3X_u6a30UoNjwF0VNjcWzYRl9qA1lC0Mu9htukls_8rP2GeNOR-9o5dxf3FknuEEzHgWXAb2KjwUFpPRq6hI_M2Jg3kwqQyk7XX07Q.jpg",
-                "cover_urls": ["https://cdn4.telesco.pe/file/vEZOxY9oOEOSlrSkc_EzngZ5GUbhkmMTLNbeTXMWd_Bo9hmb_GPOqXeyy6Jlpbu3CMFaoRr-_ReldUgCeGHuSffKZtWTQAd8Acy6mTU9yD0cHx_jKLjmx7sQ5iYN5cCI1BPYC04LxumWghLQRqLQw7Fk_38wskrs2FGYP395lxnjiH2Qcm8JvRNTAOqmYBxdm3sy2XA6DET-sMbZVC4xiYLdMd4xPHqDvMAF399g1JuYa1XT3X_u6a30UoNjwF0VNjcWzYRl9qA1lC0Mu9htukls_8rP2GeNOR-9o5dxf3FknuEEzHgWXAb2KjwUFpPRq6hI_M2Jg3kwqQyk7XX07Q.jpg"],
+                "cover_url": "",
+                "cover_urls": [],
                 "link": "[https://github.com/chinesehuazhou/python-weekly](https://github.com/chinesehuazhou/python-weekly)"
             }
         ]
@@ -144,8 +144,8 @@
             {
                 "name": "PH今日热榜",
                 "desc": "Product Hunt 今日热榜 - 每日精选 Product Hunt 上最热门的产品",
-                "published_date": "2026-12-07T07:00:00Z",
-                "latest_post": "[PH今日热榜   2026-12-07](https://decohack.com/producthunt-daily-2026-12-07/)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
+                "published_date": "2026-12-08T07:00:00Z",
+                "latest_post": "[PH今日热榜   2026-12-08](https://decohack.com/producthunt-daily-2026-12-08/)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
                 "cover_url": "",
                 "cover_urls": [],
                 "link": "[https://decohack.com/category/producthunt/](https://decohack.com/category/producthunt/)"
@@ -239,8 +239,8 @@
             {
                 "name": "Hacker News 每日摘要",
                 "desc": "Hacker News 每日摘要",
-                "published_date": "2026-12-07T23:25:33Z",
-                "latest_post": "[2026-12-08 Hacker News Top Stories](https://supertechfans.com/cn/post/2026-12-08-HackerNews/)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
+                "published_date": "2026-12-08T23:52:43Z",
+                "latest_post": "[2026-12-09 Hacker News Top Stories](https://supertechfans.com/cn/post/2026-12-09-HackerNews/)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
                 "cover_url": "",
                 "cover_urls": [],
                 "link": "[https://supertechfans.com/cn](https://supertechfans.com/cn)"
@@ -276,7 +276,7 @@
                 "name": "偷懒爱好者周刊",
                 "desc": "偷懒爱好者周刊",
                 "published_date": "2026-12-02T00:00:00Z",
-                "latest_post": "[第209期 偷懒爱好者周刊](https://aiznb.com/weekly/2026/12/02/第209期-偷懒爱好者周刊.html)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
+                "latest_post": "[第209期 偷懒爱好者周刊](https://aiznb.com/weekly/2026/12/02/第209期-偷懒爱好者周刊.html)",
                 "cover_url": "",
                 "cover_urls": [],
                 "link": "[https://echosoar.github.io/weekly/](https://echosoar.github.io/weekly/)"
@@ -353,8 +353,8 @@
             {
                 "name": "《痞子衡嵌入式半月刊》",
                 "desc": "《痞子衡嵌入式半月刊》 ",
-                "published_date": "",
-                "latest_post": "[https://blog.csdn.net/Henjay724/article](https://blog.csdn.net/Henjay724/article)",
+                "published_date": "2026-08-07T07:15:00Z",
+                "latest_post": "[痞子衡嵌入式：如果你嫌MCU板卡工厂验收测试麻烦，不妨试试FATestSuite](https://blog.csdn.net/Henjay724/article/details/163578601)",
                 "cover_url": "",
                 "cover_urls": [],
                 "link": "[https://blog.csdn.net/Henjay724/article](https://blog.csdn.net/Henjay724/article)"
