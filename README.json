@@ -79,10 +79,10 @@
             {
                 "name": "Python 潮流周刊",
                 "desc": "Python 潮流周刊精心筛选国内外最值得分享的文章、教程、开源项目、软件工具、播客和视频、热门话题等内容。",
-                "published_date": "2026-12-11T15:36:46Z",
-                "latest_post": "[Agent2API：复用客户端登录态的本地 AI 路由网关](https://t.me/pythontrendingweekly/706)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
-                "cover_url": "",
-                "cover_urls": [],
+                "published_date": "2026-12-12T12:01:45Z",
+                "latest_post": "[muse-xkit：免登录读 X 的智能体工具包](https://t.me/pythontrendingweekly/711)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
+                "cover_url": "https://cdn4.telesco.pe/file/LTKoszyoE-uhTCaGmEiASsMBM0IvjmC_MrxrIYa4-U3wmzXK5EkDJx3IIMpHx7ai7tEYYI2_1Wtzrip5465gt1-XYGUosKdZ1Ryz-kinYOU0876u2PiyaM34_w-COXrPdtqvGH_G1YplR-I9nNBYUKDYKA_v9vG3eHhqxlEGO0LRAjkJ8bkfYrXqt7UEFuLZvzbwJKG0kU3PIv2RbCARJoDtTsMC-qkUDIJRALeRRpe9eNMd5BhaoMOoUi273xS4on-U2_B4WBHsyqxqSS0SR6mfUgxE4UqWMPgtOgMNyPqDX2_xXPn2JUEKTTfB4Gy-1paEdP3yc4flzXzikhK8gw.jpg",
+                "cover_urls": ["https://cdn4.telesco.pe/file/LTKoszyoE-uhTCaGmEiASsMBM0IvjmC_MrxrIYa4-U3wmzXK5EkDJx3IIMpHx7ai7tEYYI2_1Wtzrip5465gt1-XYGUosKdZ1Ryz-kinYOU0876u2PiyaM34_w-COXrPdtqvGH_G1YplR-I9nNBYUKDYKA_v9vG3eHhqxlEGO0LRAjkJ8bkfYrXqt7UEFuLZvzbwJKG0kU3PIv2RbCARJoDtTsMC-qkUDIJRALeRRpe9eNMd5BhaoMOoUi273xS4on-U2_B4WBHsyqxqSS0SR6mfUgxE4UqWMPgtOgMNyPqDX2_xXPn2JUEKTTfB4Gy-1paEdP3yc4flzXzikhK8gw.jpg"],
                 "link": "[https://github.com/chinesehuazhou/python-weekly](https://github.com/chinesehuazhou/python-weekly)"
             }
         ]
@@ -123,8 +123,8 @@
                 "desc": "云原生周刊",
                 "published_date": "2025-10-30T09:49:33Z",
                 "latest_post": "[Fluid 正式入驻青云 KubeSphere Marketplace，共建云原生数据加速新生态](https://blog.csdn.net/zpf17671624050/article/details/154134413)",
-                "cover_url": "",
-                "cover_urls": [],
+                "cover_url": "https://i-blog.csdnimg.cn/img_convert/ba69103d11fbe407c473e4fd01d48425.png",
+                "cover_urls": ["https://i-blog.csdnimg.cn/img_convert/ba69103d11fbe407c473e4fd01d48425.png","https://i-blog.csdnimg.cn/img_convert/8b66cab127a68433572244eecd0eaa8a.png","https://i-blog.csdnimg.cn/img_convert/23ee26108c3488bf5a0d72a98ea7f5af.png","https://i-blog.csdnimg.cn/img_convert/0b309062c0401d882b259cd634f7aa84.png"],
                 "link": "[https://ask.kubesphere.io/forum/t/Cloud-Native-Weekly](https://ask.kubesphere.io/forum/t/Cloud-Native-Weekly)"
             }
         ]
@@ -307,8 +307,8 @@
             {
                 "name": "前端食堂技术周刊",
                 "desc": "前端食堂技术周刊",
-                "published_date": "2026-12-08T03:31:13Z",
-                "latest_post": "[【工具自荐】帧灵 FrameSprite — 免登录浏览器端 2D 精灵图切片/打包/瓦片地图与 AI 序列帧工具](https://github.com/Geekhyt/weekly/issues/167)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
+                "published_date": "2026-11-29T21:05:21Z",
+                "latest_post": "[【工具自荐】Whizi，一个订阅使用 GPT、Claude、Gemini 等 280+ 个 AI 模型](https://github.com/Geekhyt/weekly/issues/166)",
                 "cover_url": "",
                 "cover_urls": [],
                 "link": "[https://github.com/Geekhyt/weekly](https://github.com/Geekhyt/weekly)"
@@ -353,8 +353,8 @@
             {
                 "name": "《痞子衡嵌入式半月刊》",
                 "desc": "《痞子衡嵌入式半月刊》 ",
-                "published_date": "2026-08-07T07:15:00Z",
-                "latest_post": "[痞子衡嵌入式：如果你嫌MCU板卡工厂验收测试麻烦，不妨试试FATestSuite](https://blog.csdn.net/Henjay724/article/details/163578601)",
+                "published_date": "",
+                "latest_post": "[https://blog.csdn.net/Henjay724/article](https://blog.csdn.net/Henjay724/article)",
                 "cover_url": "",
                 "cover_urls": [],
                 "link": "[https://blog.csdn.net/Henjay724/article](https://blog.csdn.net/Henjay724/article)"
