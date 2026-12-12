@@ -41,7 +41,7 @@ jobs:
         id: pages
         uses: actions/configure-pages@v5
       - name: Install WebP encoder
-        run: python3 -m pip install --only-binary=:all: Pillow==12.2.0
+        run: "python3 -m pip install --only-binary=:all: Pillow==12.2.0"
       - name: Verify metadata rendering
         run: python3 -m unittest discover -s tests -p 'test_*.py'
       - name: Restore issue cover cache
