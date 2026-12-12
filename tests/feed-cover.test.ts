@@ -13,8 +13,9 @@ describe('当期 RSS 配图', () => {
       cpSync(resolve(import.meta.dir, '../template'), join(directory, 'template'), { recursive: true, filter: source => !source.includes('/template/site') });
       writeFileSync(join(directory, 'items/AI/fixture.yaml'), 'kind: AI\nowner: Tester\nname: 测试周刊\nlink: https://example.com\ndesc: 测试\nfeed_url: https://example.com/rss\n');
       const coverUrl = 'https://example.com/cover.png?a=1&label="test"';
+      const issues = [{ title: '本期 "测试"', url: 'https://example.com/issue', published_date: '2026-10-21T00:00:00Z', excerpt: '正文 & 摘要' }];
       writeFileSync(join(directory, '.feed-cache.json'), JSON.stringify({ 'https://example.com/rss': {
-        latestTitle: '当期文章', latestLink: 'https://example.com/issue', publishedDate: '2026-10-21T00:00:00Z', coverUrl, coverUrls: [coverUrl, 'https://example.com/backup.jpg'], fetchedAt: Date.now(),
+        latestTitle: '当期文章', latestLink: 'https://example.com/issue', publishedDate: '2026-10-21T00:00:00Z', coverUrl, coverUrls: [coverUrl, 'https://example.com/backup.jpg'], issues, fetchedAt: Date.now(),
       } }));
       const process = Bun.spawn([Bun.which('bun')!, resolve(import.meta.dir, '../scripts/generate-readme.ts')], { cwd: directory, stdout: 'pipe', stderr: 'pipe' });
       const [code, output, errors] = await Promise.all([process.exited, new Response(process.stdout).text(), new Response(process.stderr).text()]);
@@ -23,7 +24,25 @@ describe('当期 RSS 配图', () => {
       expect(metadata[0].feeds[0].cover_url).toBe(coverUrl);
       expect(metadata[0].feeds[0].cover_urls).toEqual([coverUrl, 'https://example.com/backup.jpg']);
       expect(metadata[0].feeds[0].latest_post).toContain('https://example.com/issue');
+      expect(metadata[0].feeds[0].issues).toEqual(issues);
+      writeFileSync(join(directory, 'items/AI/fixture.yaml'), 'kind: AI\nname: 测试周刊\nlink: https://example.com\ndesc: 测试\n');
+      const rerun = Bun.spawnSync([Bun.which('bun')!, resolve(import.meta.dir, '../scripts/generate-readme.ts')], { cwd: directory });
+      expect(rerun.exitCode).toBe(0);
+      const archived = JSON.parse(readFileSync(join(directory, 'README.json'), 'utf8'))[0].feeds[0];
+      expect(archived.issues).toEqual(issues);
+      expect(archived.published_date).toBe('');
+      expect(archived.latest_post).not.toContain('/issue');
     } finally { rmSync(directory, { recursive: true, force: true }); }
+  });
+
+  test('目录选择最新五个不同的有效链接，排除主页并保留 Atom 摘要', async () => {
+    const links = ['/1', '/6', '/3', '/5', '/4', '/2', '/5', '/', 'javascript:alert(1)'];
+    const entries = links.map(link => `<entry><title>周刊${link}</title><link href="${link}"/>
+      <updated>2026-10-0${Number(link.slice(1)) || 7}T00:00:00Z</updated>
+      <summary type="html">&lt;p&gt;正文 &amp;amp; 一段足够长的周刊摘要&lt;/p&gt;</summary></entry>`);
+    const result = await parseFeed('https://example.com/rss', `<feed xmlns="http://www.w3.org/2005/Atom"><title>周刊</title>${entries.join('')}</feed>`, 'https://example.com');
+    expect(result.issues.map(item => item.url)).toEqual([6, 5, 4, 3, 2].map(n => `https://example.com/${n}`));
+    expect(result.issues[0].excerpt).toBe('正文 & 一段足够长的周刊摘要');
   });
 
   test('条目顺序与日期不一致时，图片仍与最新一期文章对应', async () => {

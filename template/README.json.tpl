@@ -14,6 +14,7 @@
                 "latest_post": "{{ getFeedLatestPost $item.feed_url $item.link }}",
                 "cover_url": "{{ getFeedCoverUrl $item.feed_url }}",
                 "cover_urls": {{ getFeedCoverUrls $item.feed_url }},
+                "issues": {{ getFeedIssues $item }},
                 "link": "[{{goUrlDecode $item.link}}]({{$item.link}})"
             }{{if lt $itemIndex (sub $totalItems 1)}},{{end}}
     {{- end}}

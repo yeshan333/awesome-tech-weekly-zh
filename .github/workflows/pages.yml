@@ -13,7 +13,8 @@ on:
       - .github/workflows/pages.yml
   workflow_dispatch:
   workflow_run:
-    workflows: [json README Generator]
+    # Both generators push metadata with GITHUB_TOKEN, which does not fire push workflows.
+    workflows: [json README Generator, README Generator]
     types: [completed]
     branches: [main]
 
@@ -39,6 +40,8 @@ jobs:
       - name: Read GitHub Pages URL
         id: pages
         uses: actions/configure-pages@v5
+      - name: Install WebP encoder
+        run: python3 -m pip install --only-binary=:all: Pillow==12.2.0
       - name: Verify metadata rendering
         run: python3 -m unittest discover -s tests -p 'test_*.py'
       - name: Restore issue cover cache
@@ -52,7 +55,7 @@ jobs:
       - name: Build directory and RSS
         env:
           PUBLIC_SITE_URL: ${{ steps.pages.outputs.base_url }}
-        run: python3 scripts/build_site.py --fetch-covers --site-url "$PUBLIC_SITE_URL"
+        run: python3 scripts/build_site.py --fetch-covers --optimize-images --site-url "$PUBLIC_SITE_URL"
       - uses: actions/upload-pages-artifact@v4
         with:
           path: site

@@ -3,6 +3,7 @@ import { join, dirname } from 'path';
 import { Glob } from 'bun';
 import * as YAML from 'yaml';
 import Parser from 'rss-parser';
+import { decodeHTML } from 'entities';
 import { extractFeedCovers } from './feed-cover';
 
 // NOTE: We globally disable TLS verification to allow fetching feeds from personal/legacy developer blogs 
@@ -45,6 +46,7 @@ interface FeedInfo {
   fetchedAt: number;
   coverUrl: string;
   coverUrls: string[];
+  issues: { title: string; url: string; published_date: string; excerpt: string }[];
 }
 
 interface Group {
@@ -202,7 +204,34 @@ export async function parseFeed(url: string, xmlText: string, fallbackLink: stri
   }
 
   const coverUrls = await extractFeedCovers(latest, latestLink || url);
+  // Reuse the scheduled feed request. A page must point to a distinct issue.
+  const issues: FeedInfo['issues'] = [];
+  const seen = new Set([new URL(fallbackLink, url).href]);
+  for (const item of sortedItems) {
+    const title = item.title?.trim();
+    if (!title || !item.link?.trim()) continue;
+    let link: URL;
+    try { link = new URL(item.link, url); } catch { continue; }
+    if (!['http:', 'https:'].includes(link.protocol) || link.username || link.password || seen.has(link.href)) continue;
+    seen.add(link.href);
+    const date = Date.parse(item.isoDate || item.pubDate || '');
+    const summary = typeof item.summary === 'string'
+      ? decodeHTML(item.summary.replace(/<[^>]*>/g, ' ')) : '';
+    const snippets = [item.contentSnippet, summary, item['content:encodedSnippet']]
+      .filter((text): text is string => typeof text === 'string')
+      .map(text => text.replace(/\s+/g, ' ').trim())
+      .map(text => text.startsWith(title) ? text.slice(title.length).trim() : text);
+    const body = snippets.find(text => text.length >= 30) || snippets.find(text => text.length >= 10) || '';
+    const chars = Array.from(body.slice(0, 245));
+    issues.push({
+      title, url: link.href,
+      published_date: Number.isFinite(date) ? new Date(date).toISOString() : '',
+      excerpt: chars.slice(0, 120).join('') + (chars.length > 120 ? '…' : ''),
+    });
+    if (issues.length === 5) break;
+  }
   return {
+    issues,
     latestTitle,
     latestLink,
     publishedDate,
@@ -380,6 +409,24 @@ interface EvalContext {
   isJson: boolean;
   isStructured: boolean;
   resolvedFeeds: Record<string, FeedInfo | null>;
+  archive: Map<string, FeedInfo['issues']>;
+}
+
+// Keep the last successful pages through feed outages, without treating
+// archived issues as fresh posts in the README or aggregate RSS.
+function loadArchive(): EvalContext['archive'] {
+  const archive: EvalContext['archive'] = new Map();
+  if (!existsSync('README.json')) return archive;
+  try {
+    for (const group of JSON.parse(readFileSync('README.json', 'utf8'))) {
+      for (const feed of group.feeds) {
+        if (Array.isArray(feed.issues)) archive.set(feed.link, feed.issues.slice(0, 5));
+      }
+    }
+  } catch {
+    console.warn('[Archive] Could not read earlier issues.');
+  }
+  return archive;
 }
 
 // Parse args supporting nested parentheses and quoted string literals
@@ -422,6 +469,12 @@ function parseArgs(str: string): string[] {
 function evaluateExpr(expr: string, ctx: EvalContext): any {
   expr = expr.trim();
 
+  if (expr.startsWith('getFeedIssues ')) {
+    const item: YamlItem = evaluateExpr(expr.slice('getFeedIssues '.length), ctx);
+    const current = ctx.resolvedFeeds[item.feed_url || '']?.issues;
+    if (current?.length) return current;
+    return ctx.archive.get(`[${goUrlDecode(item.link)}](${item.link})`) || [];
+  }
   if (expr.startsWith('getFeedCoverUrl ')) {
     const feedUrl = evaluateExpr(expr.slice('getFeedCoverUrl '.length), ctx);
     return ctx.resolvedFeeds[feedUrl]?.coverUrl || '';
@@ -710,7 +763,7 @@ async function main() {
       // Check Cache first
       if (!forceFetch) {
         const cached = feedCache[url];
-        if (cached && Array.isArray(cached.coverUrls) && Date.now() - cached.fetchedAt < CACHE_DURATION_MS) {
+        if (cached && Array.isArray(cached.coverUrls) && Array.isArray(cached.issues) && Date.now() - cached.fetchedAt < CACHE_DURATION_MS) {
           resolvedFeeds[url] = cached;
           console.log(`[Feeds] [CACHE HIT] ${url}`);
           return;
@@ -737,6 +790,7 @@ async function main() {
   saveCache();
 
   // 3. Render and save job templates
+  const archive = loadArchive();
   for (const job of DEFAULT_JOBS) {
     if (!existsSync(job.template)) {
       console.warn(`[Templates] Template not found: ${job.template}, skipping job.`);
@@ -759,6 +813,7 @@ async function main() {
         dot: rootData,
         isJson,
         isStructured,
+        archive,
         resolvedFeeds
       };
 

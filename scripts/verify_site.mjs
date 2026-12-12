@@ -9,7 +9,7 @@
  * 缺钩子直接判 FAIL —— 自检不做「猜选择器」的启发式匹配。
  */
 import { createServer } from 'node:http'
-import { readFile } from 'node:fs/promises'
+import { mkdir, readFile } from 'node:fs/promises'
 import { createRequire } from 'node:module'
 import { extname, join, resolve } from 'node:path'
 import { execSync } from 'node:child_process'
@@ -57,7 +57,7 @@ const activeIndex = page => page.$$eval(sel('featured-card'), els => els.findInd
 const visibleCards = page => page.$$eval(sel('feed-card'), els => els.filter(e => e.offsetParent !== null).length)
 
 /** 用 CDP 发真实触摸事件 —— Playwright 的 touchscreen 只有 tap,做不了滑动。 */
-async function drag(page, x0, y0, dx, dy, steps = 10) {
+async function drag(page, x0, y0, dx, dy, steps = 10, { beforeRelease, cancel = false } = {}) {
   const cdp = await page.context().newCDPSession(page)
   const pt = (x, y) => ({ x, y, radiusX: 8, radiusY: 8, force: 1, id: 1 })
   await cdp.send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [pt(x0, y0)] })
@@ -65,7 +65,8 @@ async function drag(page, x0, y0, dx, dy, steps = 10) {
     await cdp.send('Input.dispatchTouchEvent', { type: 'touchMove', touchPoints: [pt(x0 + (dx * i) / steps, y0 + (dy * i) / steps)] })
     await sleep(16)
   }
-  await cdp.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] })
+  if (beforeRelease) await beforeRelease()
+  await cdp.send('Input.dispatchTouchEvent', { type: cancel ? 'touchCancel' : 'touchEnd', touchPoints: [] })
   await cdp.detach()
   await sleep(700)
 }
@@ -99,13 +100,15 @@ async function checkScroll(page, label, { touch = false } = {}) {
   if (stage) {
     const b = await stage.boundingBox()
     const cx = b.x + b.width / 2, cy = b.y + b.height / 2
-    for (const drift of touch ? [0, 25] : [0]) {
+    const pans = touch ? [[0, -300], [25, -300], [105, -300], [-100, -120]] : [[0, -300]]
+    for (const [drift, dy] of pans) {
       await page.evaluate(() => scrollTo(0, 0)); await sleep(450)
-      if (touch) await dragY(page, cx, cy, -300, drift)
+      const slide = await activeIndex(page)
+      if (touch) await dragY(page, cx, cy, dy, drift)
       else { await page.mouse.move(cx, cy); await page.mouse.wheel(0, 500); await sleep(600) }
       const y = await page.evaluate(() => Math.round(scrollY))
-      const how = touch ? `触摸纵滑(横向漂移 ${drift}px)` : '鼠标滚轮'
-      check(`${label} 轮播区上${how}能滚动页面`, y > 80, `scrollY=${y}`)
+      const how = touch ? `触摸纵滑 ${-dy}px (横向漂移 ${drift}px)` : '鼠标滚轮'
+      check(`${label} 轮播区上${how}能滚动页面且不换刊`, y > 80 && await activeIndex(page) === slide, `scrollY=${y}`)
     }
   }
 
@@ -146,10 +149,20 @@ async function checkFilter(page) {
     if (await page.locator('#categorySelect').isVisible()) await page.selectOption('#categorySelect', category)
     else await page.click(`${sel('nav-item')}[data-category="${category}"]`)
   }
+  await page.click('.header-actions a[href="#directory"]')
+  check('从页首进入目录即可搜索', await page.locator('#searchInput').evaluate(e => {
+    const rect = e.getBoundingClientRect()
+    return rect.top >= 0 && rect.bottom <= innerHeight && location.hash === '#directory'
+  }))
+  await page.evaluate(() => scrollBy(0, innerHeight))
   await chooseCategory(target)
   await sleep(500)
   const filtered = await visibleCards(page)
   check('点击分类只显示该类卡片', filtered > 0 && filtered < total, `${total} → ${filtered}(分类 ${target})`)
+  check('在目录下方切换分类后能看到首条结果', await page.locator('.feed-row:visible').first().evaluate(row => {
+    const r = row.getBoundingClientRect()
+    return r.top >= 0 && r.top < innerHeight && row.contains(document.elementFromPoint(r.x + 20, r.y + 20))
+  }))
   const highlighted = await page.$$eval(sel('nav-item'), els => els.filter(e => e.dataset.active === 'true' || e.getAttribute('aria-current')).length)
   check('当前分类高亮', highlighted === 1, `高亮项 ${highlighted} 个`)
 
@@ -158,6 +171,16 @@ async function checkFilter(page) {
   check('点「全部」恢复所有卡片', (await visibleCards(page)) === total, `恢复到 ${await visibleCards(page)}/${total}`)
 
   await page.fill('#searchInput', 'AIGC')
+  check('各分类及移动端下拉框的数量与搜索结果一致', await page.evaluate(() => {
+    const rows = [...document.querySelectorAll('.feed-row')].filter(e => e.dataset.search.includes('aigc'))
+    const items = [...document.querySelectorAll('.nav-item')]
+    const options = document.querySelector('#categorySelect').options
+    return rows.length > 0 && items.every((item, i) => {
+      const id = item.dataset.category
+      const n = rows.filter(row => id === 'all' || row.dataset.category === id).length
+      return item.dataset.count === String(n) && options[i].value === id && options[i].text.endsWith(`(${n})`)
+    })
+  }))
   check('读者搜索 AIGC 时仅显示名称、描述或文章匹配的周刊', await page.$$eval(sel('feed-card'), els => {
     const shown = els.filter(e => e.offsetParent !== null)
     return shown.length > 0 && shown.every(e => e.dataset.search.includes('aigc'))
@@ -181,6 +204,69 @@ async function checkFilter(page) {
   check('读者组合分类、搜索和近 7 天筛选时结果同时满足三个条件', await page.$$eval(sel('feed-card'), (els, category) => els.filter(e => e.offsetParent !== null).every(e => e.dataset.category === category && e.dataset.recent === 'true' && e.dataset.search.includes('aigc')), target))
   await page.click('#clearFilters')
   check('读者清除组合筛选后恢复全部周刊及未选中的更新按钮', (await visibleCards(page)) === total && await page.getAttribute('#recentFilter', 'aria-pressed') === 'false')
+}
+
+async function checkTouchCarousel(page, box) {
+  const x = box.x + box.width / 2, y = box.y + box.height / 2
+  const track = page.locator('#featuredTrack')
+  const centered = index => track.evaluate((e, i) => {
+    const rect = e.children[i].getBoundingClientRect()
+    return Math.abs(rect.x + rect.width / 2 - innerWidth / 2) <= 1 &&
+      e.children[i].dataset.active === 'true' && document.documentElement.scrollWidth === innerWidth
+  }, index)
+  await page.locator('.carousel-dot').first().tap()
+  await sleep(700)
+  const peek = await page.locator('.issue').nth(1).boundingBox()
+  check('首刊居中并露出相邻封面，页面无横向溢出', await centered(0) && peek.x < box.width - 12)
+  // Observe actual, uncancelled article clicks without navigating to external sites.
+  await page.evaluate(() => {
+    window.articleClicks = []
+    window.articleListener = new AbortController()
+    document.addEventListener('click', event => {
+      const link = event.target.closest('.featured-title')
+      if (link && !event.defaultPrevented) {
+        window.articleClicks.push(link.href)
+        event.preventDefault()
+      }
+    }, { signal: window.articleListener.signal })
+  })
+  await drag(page, x, y, -140, 16, 2, {
+    beforeRelease: () => track.evaluate(e => {
+      const frames = window.releaseFrames = [e.scrollLeft]
+      const record = () => {
+        frames.push(e.scrollLeft)
+        if (frames.length < 40) requestAnimationFrame(record)
+      }
+      requestAnimationFrame(record)
+    })
+  })
+  const frames = await page.evaluate(() => window.releaseFrames)
+  check('手指拖动时封面跟随，松手后向前移动且不回跳',
+    Math.abs(frames[0] - 140) <= 2 && frames.some(v => v > 145 && v < 300) &&
+    frames.every((v, i) => !i || v >= frames[i - 1] - 1), `松手时 ${frames[0]}px，结束时 ${frames.at(-1)}px`)
+  check('快速斜向左滑只前进一刊且页面不纵移', await centered(1) && await page.evaluate(() => scrollY === 0))
+  await drag(page, x, y, -23, 3, 6)
+  check('小幅拖动回到当前刊', await centered(1))
+  await drag(page, x, y, -172, 0, 7, { cancel: true })
+  check('横滑中断后回到原刊且可继续操作', await centered(1) &&
+    await track.evaluate(e => !e.matches('.is-dragging, .is-settling')))
+  await drag(page, x, y, 120, -105, 6)
+  check('斜向右滑以横向为主时回到首刊且页面不纵移',
+    await centered(0) && await page.evaluate(() => scrollY === 0))
+  await page.touchscreen.tap(peek.x + 8, y)
+  await sleep(700)
+  check('轻点露出的封面只切到该刊，之前的滑动均未误开文章',
+    await centered(1) && await page.evaluate(() => window.articleClicks.length === 0))
+  const expected = await page.locator('.featured-title').nth(1).evaluate(e => e.href)
+  await page.touchscreen.tap(x, y)
+  check('轻点当前封面只触发对应的一次文章跳转',
+    await page.evaluate(url => window.articleClicks.length === 1 && window.articleClicks[0] === url, expected))
+  await page.evaluate(() => window.articleListener.abort())
+  await page.locator('.carousel-dot').last().tap()
+  await sleep(700)
+  const last = await page.locator('.featured-card').count() - 1
+  check('点最后一个圆点能跨多刊准确停在末刊',
+    await centered(last) && await page.locator('#nextArticle').isDisabled())
 }
 
 async function checkCarousel(page, label, { touch = false } = {}) {
@@ -212,6 +298,7 @@ async function checkCarousel(page, label, { touch = false } = {}) {
     await swipe(page, box, -Math.min(200, box.width * 0.4))
     await sleep(800)
     check(`${label} 触摸滑动切换卡片`, (await activeIndex(page)) !== before, `${before} → ${await activeIndex(page)}`)
+    await checkTouchCarousel(page, box)
   } else {
     await page.mouse.move(box.x + box.width / 2, box.y + box.height / 2)
     await page.mouse.down()
@@ -221,12 +308,125 @@ async function checkCarousel(page, label, { touch = false } = {}) {
     check(`${label} 鼠标拖拽切换卡片`, (await activeIndex(page)) !== before, `${before} → ${await activeIndex(page)}`)
   }
 
-  if (!touch) {
-    await page.mouse.move(box.x + box.width / 2, box.y + box.height / 2)
-    const held = await activeIndex(page)
-    await sleep(6500)
-    check('读者停留阅读时文章不会自动切换', (await activeIndex(page)) === held, `hover 6.5s 后 active=${await activeIndex(page)}`)
+  if (!touch) await page.mouse.move(box.x + box.width / 2, box.y + box.height / 2)
+  const held = await activeIndex(page)
+  await sleep(touch ? 4500 : 6500)
+  check(`${label} 首屏${touch ? '触摸结束' : '鼠标悬停'}时保持手动切换`, await activeIndex(page) === held)
+  const links = await page.locator('.featured-title').evaluateAll(els => els.map(e => e.href))
+  await page.click('#listView')
+  const fullList = await page.locator('.featured-title').evaluateAll((els, expected) =>
+    els.length === expected.length && els.every((e, i) => {
+      const rect = e.getBoundingClientRect()
+      return e.href === expected[i] && rect.left >= 0 && rect.right <= innerWidth &&
+        rect.height > 0 && e.scrollHeight <= e.clientHeight + 1 &&
+        (!i || rect.top >= els[i - 1].getBoundingClientRect().bottom)
+    }), links)
+  check(`${label} 列表按原顺序展开全部标题并隐藏翻页控件`, fullList &&
+    await page.getAttribute('#listView', 'aria-pressed') === 'true' &&
+    !await page.locator(sel('carousel-next')).isVisible())
+  await page.click('#coverView')
+  const aligned = await page.locator(sel('featured')).evaluate((track, { index, touch }) => {
+    const card = track.children[index].getBoundingClientRect()
+    const rect = track.getBoundingClientRect()
+    return Math.abs(card.left - rect.left - (touch ? (rect.width - card.width) / 2 : 0)) < 1
+  }, { index: held, touch })
+  check(`${label} 切回封面后仍从先前那一期开始`, held > 0 && aligned &&
+    await activeIndex(page) === held && await page.getAttribute('#coverView', 'aria-pressed') === 'true')
+}
+
+async function checkBookPreview(page) {
+  const books = page.locator('.feed-row').filter({ has: page.locator('.book-pages li:nth-child(5)') })
+  const book = books.first()
+  const cover = book.locator('.book-cover')
+  const issues = await book.locator('.book-pages a').evaluateAll(links =>
+    links.map(link => ({ title: link.textContent, href: link.href })))
+  await cover.hover()
+  await cover.locator('.preview-page').waitFor()
+  const matches = i => cover.evaluate((button, { title, number }) => {
+    const paper = button.querySelector('.preview-page')
+    return paper?.querySelector('strong').textContent === title &&
+      paper.querySelector('small').textContent.startsWith(number) &&
+      !document.querySelector('#reader').open
+  }, { title: issues[i].title, number: `${i + 1} / 5` })
+  check('目录悬停只在当前书上预览首期，不弹出阅读器', await matches(0) &&
+    await page.locator('.preview-page').count() === 1)
+  await sleep(2800)
+  check('第一期留出阅读时间', await matches(0))
+  await page.waitForFunction(() => document.querySelectorAll('.preview-page').length === 2)
+  const moving = await cover.evaluate(button => {
+    const [paper, outgoing] = button.querySelectorAll('.preview-page')
+    const animation = outgoing?.getAnimations()[0]
+    if (!animation) return false
+    animation.pause()
+    animation.currentTime = animation.effect.getTiming().duration * 0.65
+    const flat = paper.getBoundingClientRect(), turned = outgoing.getBoundingClientRect()
+    const flips = Math.abs(turned.left - flat.left) < 1 && turned.width < flat.width * 0.85 &&
+      turned.width > 0 && turned.height > flat.height && outgoing.getAttribute('aria-hidden') === 'true'
+    animation.play()
+    return flips
+  })
+  check('悬停约四秒后旧纸张沿左侧书脊翻起，露出第二期', moving && await matches(1))
+  await sleep(700)
+  await cover.click()
+  check('点击预览直接打开对应一期，停止自动翻页', await page.locator('#folio').innerText() === '2 / 5' &&
+    await page.locator('#pageText a').evaluate(e => e.href) === issues[1].href &&
+    await page.locator('.preview-page').count() === 0)
+  await page.keyboard.press('Escape')
+  await cover.hover()
+  await cover.locator('.preview-page').waitFor()
+  await page.mouse.move(3, 3)
+  await sleep(4200)
+  check('移出书本后恢复封面且不再生成书页', await page.locator('.preview-page, .preview-cover').count() === 0)
+}
+
+async function checkBook(page, label, touch = false) {
+  const book = page.locator('.feed-row').filter({ has: page.locator('.book-pages li:nth-child(5)') }).first()
+  const links = await book.locator('.article-link').evaluateAll(items => items.map(a => a.href))
+  const cover = book.locator('.book-cover')
+  await cover.click()
+  const current = async i => await page.locator('#folio').innerText() === `${i + 1} / 5` &&
+    await page.locator('#pageText a').evaluate(a => a.href) === links[i]
+  try {
+    check(`${label} 打开书显示首期且不能向前翻`, new Set(links).size === 5 && await current(0) && await page.isDisabled('#prevPage'))
+    // Inspect the rendered sheet mid-turn. Checking only the folio would also
+    // pass for an instant text replacement or a fade-in.
+    for (const reverse of [false, true]) {
+      const turned = await page.locator('#reader').evaluate((reader, { reverse, links }) => {
+        reader.querySelector(reverse ? '#prevPage' : '#nextPage').click()
+        const sheet = reader.querySelector('.sheet.leaf.moving')
+        const turn = sheet?.getAnimations().find(a => a.effect.getKeyframes().some(k => k.transform))
+        if (!turn) return false
+        turn.pause()
+        const duration = turn.effect.getComputedTiming().duration
+        const fraction = reader.querySelector('.sheet.inside') ? 0.4 : 0.76
+        turn.currentTime = duration * (reverse ? 1 - fraction : fraction)
+        const paper = sheet.getBoundingClientRect()
+        const base = reader.querySelector('.leaf:not(.sheet)').getBoundingClientRect()
+        const correct = sheet.inert && sheet.querySelector('a').href === links[0] &&
+          reader.querySelector('#pageText a').href === links[reverse ? 0 : 1] &&
+          turn.effect.getTiming().direction === (reverse ? 'reverse' : 'normal') &&
+          Math.abs(paper.left - base.left) < 1 && paper.width > 0 &&
+          paper.width < base.width * 0.85 && paper.height > base.height
+        turn.play()
+        return correct
+      }, { reverse, links })
+      check(`${label} ${reverse ? '向前翻回' : '向后翻动'}时整页围绕书脊旋转`, turned)
+      await page.waitForSelector('#reader .sheet', { state: 'detached' })
+    }
+    if (touch) await swipe(page, await page.locator('#pageText').boundingBox(), -140)
+    else await page.keyboard.press('ArrowRight')
+    check(`${label} ${touch ? '触摸左滑' : '右方向键'}翻到第二期原文`, await current(1))
+    if (!touch) await page.locator('#contents button').nth(3).click()
+    else { await page.click('#nextPage'); await page.click('#nextPage') }
+    check(`${label} 选中第四期`, await current(3))
+    await page.click('#nextPage')
+    check(`${label} 最后一页不可继续向后翻`, await current(4) && await page.isDisabled('#nextPage'))
+    await page.keyboard.press('ArrowLeft')
+    check(`${label} 末页仍能用键盘返回上一期`, await current(3))
+  } finally {
+    await page.keyboard.press('Escape')
   }
+  check(`${label} 合上书后焦点回到原封面`, await cover.evaluate(e => e === document.activeElement))
 }
 
 async function checkMisc(page, label) {
@@ -284,9 +484,18 @@ async function checkFallbacks(browser, url, total) {
   await page.fill('#searchInput', 'Python')
   check('浏览器拒绝本地存储时主题切换和搜索仍可使用', errors.length === 0 && (await visibleCards(page)) > 0 && await page.getAttribute('html', 'data-theme') === 'dark')
   await page.click('#clearFilters')
+  await page.locator('.feed-row').filter({ has: page.locator('.book-pages li:nth-child(2)') }).first().locator('.book-cover').click()
+  await page.click('#nextPage')
+  check('减少动态效果时翻页立即完成且没有残留纸张', await page.locator('#reader').evaluate(reader =>
+    reader.querySelector('#folio').textContent.startsWith('2 /') && !reader.querySelector('.sheet') &&
+    reader.getAnimations({ subtree: true }).length === 0))
+  await page.keyboard.press('Escape')
   await page.click('#nextArticle')
   await sleep(100)
   check('读者启用减少动态效果时仍可立即切换文章', (await activeIndex(page)) === 1)
+  await page.locator('.book-cover').first().hover()
+  await sleep(1100)
+  check('减少动态效果时目录书本保持封面', await page.locator('.preview-page, .preview-cover').count() === 0)
   await resilient.close()
 }
 
@@ -302,7 +511,10 @@ async function checkImages(browser, url) {
     await page.route('**/covers/broken.png', route => route.fulfill({ contentType: 'image/png', body: 'invalid image' }))
     await page.reload()
     // Trigger a failure even on an offline build that has no cached article images.
-    await page.locator('.featured-image').first().evaluate(image => image.src = 'covers/broken.png')
+    await page.locator('.featured-image').first().evaluate(image => {
+      image.srcset = 'covers/broken.png 1x, covers/broken.png 2x'
+      image.src = 'covers/broken.png'
+    })
     await page.waitForFunction(() => {
       const image = document.querySelector('.featured-image')
       return image.getAttribute('src').startsWith('images/') && image.complete && image.naturalWidth > 0
@@ -316,6 +528,8 @@ async function checkImages(browser, url) {
 async function main() {
   const args = process.argv.slice(2)
   const dir = resolve(args.includes('--dir') ? args[args.indexOf('--dir') + 1] : 'site')
+  const screenshots = resolve('.taste-skill')
+  await mkdir(screenshots, { recursive: true })
   const { server, port } = await serve(dir)
   const url = `http://127.0.0.1:${port}/index.html`
   const { chromium } = loadPlaywright()
@@ -333,11 +547,25 @@ async function main() {
 
     if (await checkHooks(page)) {
       await guard('桌面 首屏', () => checkFirstScreen(page))
+      await guard('桌面 轮播分页', async () => {
+        // At odd viewport widths the centered track starts on a half pixel.
+        await page.setViewportSize({ width: 1441, height: 900 })
+        await page.reload()
+        await page.waitForSelector(sel('carousel-dot'))
+        const n = await page.locator(sel('featured-card')).count()
+        const shown = Math.min(n, 3)
+        const range = await page.locator('#articlePosition').innerText()
+        const dots = await page.locator(sel('carousel-dot')).count()
+        check('奇数宽度下三栏轮播的页码和停靠点数量准确', range === `1–${shown} / ${n}` && dots === n - shown + 1, `${range}, ${dots} 个停靠点`)
+        await page.setViewportSize({ width: 1440, height: 900 })
+      })
       await guard('桌面 轮播', () => checkCarousel(page, '桌面'))
       await guard('桌面 筛选', () => checkFilter(page))
+      await guard('桌面 目录悬停翻页', () => checkBookPreview(page))
+      await guard('桌面 翻书', () => checkBook(page, '桌面'))
       await guard('桌面 滚动', () => checkScroll(page, '桌面'))
       await guard('桌面 其它', () => checkMisc(page, '桌面'))
-      await page.screenshot({ path: '/tmp/weekly-verify-desktop.png', fullPage: false })
+      await page.screenshot({ path: join(screenshots, 'weekly-verify-desktop.png'), fullPage: false })
 
       const mobileCtx = await browser.newContext({ viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true, deviceScaleFactor: 2 })
       const m = await mobileCtx.newPage()
@@ -347,9 +575,10 @@ async function main() {
       await sleep(800)
       await guard('移动端 轮播', () => checkCarousel(m, '移动端', { touch: true }))
       await guard('移动端 筛选', () => checkFilter(m))
+      await guard('移动端 翻书', () => checkBook(m, '移动端', true))
       await guard('移动端 滚动', () => checkScroll(m, '移动端', { touch: true }))
       await guard('移动端 其它', () => checkMisc(m, '移动端'))
-      await m.screenshot({ path: '/tmp/weekly-verify-mobile.png', fullPage: false })
+      await m.screenshot({ path: join(screenshots, 'weekly-verify-mobile.png'), fullPage: false })
     }
     check('无 JS 报错', errors.length === 0, errors.slice(0, 3).join(' | '))
     await guard('无脚本、受限存储和减少动态效果', async () => checkFallbacks(browser, url, await page.locator(sel('feed-card')).count()))
@@ -360,7 +589,7 @@ async function main() {
   }
 
   const failed = results.filter(r => !r.ok)
-  console.log(`\n=== ${results.length - failed.length}/${results.length} 通过 · 截图 /tmp/weekly-verify-{desktop,mobile}.png ===`)
+  console.log(`\n=== ${results.length - failed.length}/${results.length} 通过 · 截图 ${screenshots}/weekly-verify-{desktop,mobile}.png ===`)
   if (failed.length) {
     console.log('未通过:\n' + failed.map(f => `  - ${f.name}${f.detail ? ` (${f.detail})` : ''}`).join('\n'))
     process.exit(1)

@@ -1,4 +1,5 @@
-// Apply the saved preference before paint. Storage may be blocked in private browsers.
+// Reserve the interactive layout before the first paint.
+document.documentElement.classList.add("js");
 try {
   const preference = localStorage.getItem("weekly-theme");
   document.documentElement.dataset.theme =

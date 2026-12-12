@@ -1,7 +1,10 @@
 """Newsletter metadata must remain correct when rendered as a website or RSS."""
 
 import importlib.util
+import json
+import re
 import sys
+import tempfile
 import unittest
 from datetime import datetime, timezone
 from pathlib import Path
@@ -23,6 +26,72 @@ def dataset(**fields):
 
 
 class NewsletterPublishingTests(unittest.TestCase):
+    @unittest.skipUnless(importlib.util.find_spec("PIL"), "WebP build requires Pillow")
+    def test_responsive_covers_preserve_cache_and_publish_both_density_variants(self):
+        from PIL import Image
+        from covers import EXTRACTOR_VERSION
+
+        url = "https://example.com/post"
+        with tempfile.TemporaryDirectory() as temp:
+            out = Path(temp) / "site"
+            out.mkdir()
+            original = Path(temp) / ("a" * 24 + ".png")
+            Image.new("RGB", (1200, 720), "navy").save(original)
+            source = original.read_bytes()
+            entry = {"file": original.name, "extractor_version": EXTRACTOR_VERSION}
+            (Path(temp) / "manifest.json").write_text(json.dumps({url: entry}))
+            variants = {}
+            covers = site.prepare_covers([{"url": url}], out, Path(temp),
+                                         publish=lambda src, dst: site.publish_thumbnail(src, dst, variants))
+            full = covers[url]["path"]
+            compact = variants[full]
+            rendered = site.build_html(dataset(), NOW, covers, variants)
+            self.assertIn(f'srcset="{compact} 1x, {full} 2x"', rendered)
+            for path, size in [(compact, (310, 155)), (full, (620, 310))]:
+                with Image.open(out / path) as image:
+                    image.load()
+                    self.assertEqual((image.format, image.size), ("WEBP", size))
+                self.assertLess((out / path).stat().st_size, len(source))
+            self.assertEqual(source, original.read_bytes())
+            site.prepare_covers([], out, Path(temp))
+            self.assertFalse((out / full).exists())
+            self.assertFalse((out / compact).exists())
+
+    def test_book_pages_are_distinct_safe_and_not_added_to_latest_rss(self):
+        issues = [{"title": f"第{i}期", "url": f"https://example.com/{i}", "published_date": f"2026-09-0{i}"}
+                  for i in (1, 2, 3, 4, 5, 5, 6)]
+        issues.extend([{"title": "主页", "url": "https://example.com/"},
+                       {"title": "bad", "url": "javascript:bad()"}, None])
+        issues[6]["excerpt"] = "<script>bad()</script>"
+        data = dataset(issues=issues, latest_post="[主页](https://example.com)")
+        rendered = site.build_html(data, NOW)
+        self.assertEqual(re.findall(r'class="article-link" href="https://example.com/(\d)"', rendered), list("65432"))
+        self.assertIn("存档 · 5 页", rendered)
+        self.assertIn("&lt;script&gt;bad()&lt;/script&gt;", rendered)
+        self.assertNotIn("javascript:bad()", rendered)
+        self.assertEqual(ET.fromstring(site.build_feed_xml(data, now=NOW)).findall("channel/item"), [])
+
+    def test_legacy_metadata_only_provides_one_page_or_a_homepage(self):
+        self.assertIn("1 页", site.build_html(dataset(), NOW))
+        empty = site.build_html(dataset(latest_post=""), NOW)
+        self.assertNotIn('class="book-pages"', empty)
+        self.assertIn("暂无最新文章", empty)
+
+    def test_missing_covers_do_not_repeat_in_any_three_visible_articles(self):
+        data = dataset()
+        data[0]["feeds"] = [
+            dataset(name=f"周刊 {i}", latest_post=f"[文章 {i}](https://example.com/{i})")[0]["feeds"][0]
+            for i in range(6)
+        ]
+        rendered = site.build_html(data, NOW)
+        images = re.findall(r'class="featured-image" src="([^"]+)"', rendered)
+        self.assertEqual(len(images), 6)
+        self.assertEqual(images[0], "images/ai.webp")
+        for image in images:
+            self.assertTrue((site.ROOT / "template/site" / image).is_file(), image)
+        for start in range(len(images) - 2):
+            self.assertEqual(len(set(images[start:start + 3])), 3, images)
+
     def test_current_issue_uses_its_cached_cover_and_keeps_a_local_fallback(self):
         covers = {'https://example.com/post': {'path': 'covers/issue.jpg'}}
         rendered = site.build_html(dataset(), NOW, covers)

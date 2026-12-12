@@ -221,7 +221,7 @@ def resolve_cover(article: str, rss_image: str, previous: dict, cache_dir: Path,
             'status': status, 'error': page_error, 'attempts': attempts, 'candidates_found': candidate_count}
 
 
-def prepare_covers(feeds: list[dict], output_dir: Path, cache_dir: Path, refresh=False, force=False) -> dict:
+def prepare_covers(feeds: list[dict], output_dir: Path, cache_dir: Path, refresh=False, force=False, publish=shutil.copy2) -> dict:
     cache_dir.mkdir(parents=True, exist_ok=True)
     manifest_file = cache_dir / 'manifest.json'
     try:
@@ -256,10 +256,14 @@ def prepare_covers(feeds: list[dict], output_dir: Path, cache_dir: Path, refresh
         entry = manifest.get(article, {})
         source = cached_file(cache_dir, entry)
         if source:
-            shutil.copy2(source, destination / source.name)
-            covers[article] = {**entry, 'path': f'covers/{source.name}'}
+            published = Path(publish(source, destination / source.name))
+            covers[article] = {**entry, 'file': published.name, 'path': f'covers/{published.name}'}
     retained = {entry['file'] for entry in covers.values()}
     for path in destination.iterdir():
+        if re.fullmatch(r'[a-f0-9]{24}-1x\.webp', path.name):
+            if not any(name.startswith(path.name[:24] + '.') for name in retained):
+                path.unlink()
+            continue
         if re.fullmatch(r'[a-f0-9]{24}\.(?:png|jpg|webp|gif|avif)', path.name) and path.name not in retained:
             path.unlink()
     (destination / 'sources.json').write_text(json.dumps(covers, ensure_ascii=False, indent=2), encoding='utf-8')
