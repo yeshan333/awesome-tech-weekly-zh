@@ -70,8 +70,8 @@
             {
                 "name": "Go语言爱好者周刊",
                 "desc": "Go语言爱好者周刊",
-                "published_date": "2026-01-06T01:58:24Z",
-                "latest_post": "[Golang 用不到2000行代码实现一个零拷贝的消息队列](https://studygolang.com/topics/18661)",
+                "published_date": "",
+                "latest_post": "[https://studygolang.com/go/weekly](https://studygolang.com/go/weekly)",
                 "cover_url": "",
                 "cover_urls": [],
                 "issues": [{"title":"Golang 用不到2000行代码实现一个零拷贝的消息队列","url":"https://studygolang.com/topics/18661","published_date":"2026-01-06T01:58:24.000Z","excerpt":"极致性能：明确标注单机 140,000+ msg/s 的吞吐量。 技术亮点： Zero-Copy：强调 Protobuf 二进制直存，消除序列化开销。 Global Signal Hub：介绍基于 PSubscribe 的单连接唤醒引擎，亚…"},{"title":"Go语言爱好者周刊：第 205 期","url":"https://studygolang.com/topics/17049","published_date":"2023-12-17T14:20:36.000Z","excerpt":"这里记录每周值得分享的 Go 语言相关内容，周日发布。本周刊开源（GitHub：polaris1119/golangweekly），欢迎投稿，推荐或自荐文章/软件/资源等，请提交 issue 。 鉴于一些人可能没法坚持把英文文章看完，因此，…"},{"title":"Go语言爱好者周刊：第 204 期","url":"https://studygolang.com/topics/16914","published_date":"2023-11-12T12:52:59.000Z","excerpt":"这里记录每周值得分享的 Go 语言相关内容，周日发布。本周刊开源（GitHub：polaris1119/golangweekly），欢迎投稿，推荐或自荐文章/软件/资源等，请提交 issue 。 鉴于一些人可能没法坚持把英文文章看完，因此，…"},{"title":"Go语言爱好者周刊：第 203 期","url":"https://studygolang.com/topics/16877","published_date":"2023-10-29T13:47:56.000Z","excerpt":"这里记录每周值得分享的 Go 语言相关内容，周日发布。本周刊开源（GitHub：polaris1119/golangweekly），欢迎投稿，推荐或自荐文章/软件/资源等，请提交 issue 。 鉴于一些人可能没法坚持把英文文章看完，因此，…"},{"title":"Go语言爱好者周刊：第 202 期","url":"https://studygolang.com/topics/16850","published_date":"2023-10-22T13:52:21.000Z","excerpt":"这里记录每周值得分享的 Go 语言相关内容，周日发布。本周刊开源（GitHub：polaris1119/golangweekly），欢迎投稿，推荐或自荐文章/软件/资源等，请提交 issue 。 鉴于一些人可能没法坚持把英文文章看完，因此，…"}],
@@ -85,10 +85,10 @@
             {
                 "name": "Python 潮流周刊",
                 "desc": "Python 潮流周刊精心筛选国内外最值得分享的文章、教程、开源项目、软件工具、播客和视频、热门话题等内容。",
-                "published_date": "2026-12-16T00:49:40Z",
-                "latest_post": "[Vercel 现已支持 Python 3.15](https://t.me/pythontrendingweekly/745)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
-                "cover_url": "https://cdn4.telesco.pe/file/tOLBCDU7mnYD38QX_hXWQbD4hBppYFkDQIGnaNf8uSJMALMPlozccQqHZgcveRP9bMDem8wSDvUuABWyM7g-yFevQXVS_aq87WaP_H5RoliTwzCzB20g0n5fGncc-bYn1Rc430M16bKmyMDgFVhCy4J3nHNNRQM8UWd_j38u9AFgdLJf62C7dIubZBUBMMKmtxa5YFJLVX98TsBW2nBpixTKAd-FpjFbq2cPVlwInaz-opmqr23vb-CqfQQlQ7kUX1yxDnuZyP7lXrZNYY3lewOPnAU4NxPd2dAUEOtEhx8AyxXjHiIESTe91X6H6oWaDxB0-RXLqz2vnQycI6J91A.jpg",
-                "cover_urls": ["https://cdn4.telesco.pe/file/tOLBCDU7mnYD38QX_hXWQbD4hBppYFkDQIGnaNf8uSJMALMPlozccQqHZgcveRP9bMDem8wSDvUuABWyM7g-yFevQXVS_aq87WaP_H5RoliTwzCzB20g0n5fGncc-bYn1Rc430M16bKmyMDgFVhCy4J3nHNNRQM8UWd_j38u9AFgdLJf62C7dIubZBUBMMKmtxa5YFJLVX98TsBW2nBpixTKAd-FpjFbq2cPVlwInaz-opmqr23vb-CqfQQlQ7kUX1yxDnuZyP7lXrZNYY3lewOPnAU4NxPd2dAUEOtEhx8AyxXjHiIESTe91X6H6oWaDxB0-RXLqz2vnQycI6J91A.jpg"],
+                "published_date": "",
+                "latest_post": "[https://github.com/chinesehuazhou/python-weekly](https://github.com/chinesehuazhou/python-weekly)",
+                "cover_url": "",
+                "cover_urls": [],
                 "issues": [{"title":"Vercel 现已支持 Python 3.15","url":"https://t.me/pythontrendingweekly/745","published_date":"2026-12-16T00:49:40.000Z","excerpt":"Vercel 的开发流程与 Functions 现已支持 Python 3.15，想切过去只要在 pyproject.toml 里把 requires-python 设为 ==3.15.* 再重新部署，不设置则默认沿用 Python 3.1…"},{"title":"最近一周里，AI 圈发生了什么？答案是丰富多彩！下面几份周刊为你梳理了一遍，角度各不相同，祝你阅读愉快～","url":"https://t.me/pythontrendingweekly/744","published_date":"2026-12-16T00:00:39.000Z","excerpt":"时间：2026.12.07 - 2026.12.16 ① 歸藏的 AIGC 周刊 #201 ② Import AI 484: Semi-autonomous AI research; Google’s cell LLM; and a lov…"},{"title":"AI Gateway 生产流量指数，2026 年 11 月","url":"https://t.me/pythontrendingweekly/743","published_date":"2026-12-15T15:55:43.000Z","excerpt":"Vercel 的 AI Gateway 每月转发超 100 万亿 token，这份 11 月生产指数给出真实流向。决策模型六周涨到占四分之一请求、却只占总花费的 0.53%，其中 Jev 一家的请求量接近 Anthropic 全部的四倍；语…"},{"title":"我们如何把 Opik 数据集与实验写入提速 30 倍","url":"https://t.me/pythontrendingweekly/742","published_date":"2026-12-15T15:55:05.000Z","excerpt":"LLM 评测平台 Opik 之前跑不动大规模周期评测，10 万条小数据集上传要吃 72 GB 内存，3 万条大体积条目上传耗 40 分钟，结果回读 4 分半且并发读直接报 500。Comet 工程团队先逐段测量客户端与 ClickHouse…"},{"title":"自由线程构建也能用稳定 ABI","url":"https://t.me/pythontrendingweekly/741","published_date":"2026-12-15T15:53:36.000Z","excerpt":"基于 PEP 803 的 abi3t 讲清自由线程版 CPython 下扩展模块怎么少受 ABI 变动牵连，源码不重写，二进制一次编译就能跨多个小版本。文章先以 Point 类的字段布局和隐式字典为例，说明 API 和 ABI 的差别，再落…"}],
                 "link": "[https://github.com/chinesehuazhou/python-weekly](https://github.com/chinesehuazhou/python-weekly)"
             }
@@ -100,8 +100,8 @@
             {
                 "name": "Rust中文社区新闻",
                 "desc": "Rust语言中文社区新闻和日报",
-                "published_date": "2026-12-13T05:02:00Z",
-                "latest_post": "[【Rust日报】2026-12-12 Keal - 用 Lean 4 验证 Rust 项目](https://rustcc.cn/article?id=168afaa6-2a2c-4ea9-8608-42377c0082c8)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
+                "published_date": "",
+                "latest_post": "[https://rustcc.cn/](https://rustcc.cn/)",
                 "cover_url": "",
                 "cover_urls": [],
                 "issues": [{"title":"【Rust日报】2026-12-12 Keal - 用 Lean 4 验证 Rust 项目","url":"https://rustcc.cn/article?id=168afaa6-2a2c-4ea9-8608-42377c0082c8","published_date":"2026-12-13T05:02:00.000Z","excerpt":""},{"title":"【Rust日报】2026-12-11 Servo - 0.9.0 支持 popover、改进表单与 CSS，并提升性能","url":"https://rustcc.cn/article?id=f8b80674-7cc8-4b3f-8cbb-93417420d4c9","published_date":"2026-12-13T05:02:00.000Z","excerpt":""},{"title":"【Rust日报】2026-12-10 Carbon 与后量子密码 - 从经典程序合成量子算法，Rust 生态加快迁移","url":"https://rustcc.cn/article?id=be64a8a4-24eb-4845-95ea-76168f4f4af8","published_date":"2026-12-11T08:06:00.000Z","excerpt":""},{"title":"【Rust日报】2026-12-09 Anneal - 用 Lean 4 形式化验证 unsafe Rust 代码","url":"https://rustcc.cn/article?id=9df51bf1-229c-4280-96ae-bf16bc266bed","published_date":"2026-12-11T08:05:00.000Z","excerpt":""},{"title":"【Rust日报】2026-12-08 Vortex - 用可扩展编码压缩 Arrow 的 Rust 库","url":"https://rustcc.cn/article?id=118c9e3b-65f3-4527-ab64-870ef5cac5ff","published_date":"2026-12-09T15:38:00.000Z","excerpt":""}],
@@ -130,8 +130,8 @@
             {
                 "name": "云原生周刊",
                 "desc": "云原生周刊",
-                "published_date": "2025-10-30T09:49:33Z",
-                "latest_post": "[Fluid 正式入驻青云 KubeSphere Marketplace，共建云原生数据加速新生态](https://blog.csdn.net/zpf17671624050/article/details/154134413)",
+                "published_date": "",
+                "latest_post": "[https://ask.kubesphere.io/forum/t/Cloud-Native-Weekly](https://ask.kubesphere.io/forum/t/Cloud-Native-Weekly)",
                 "cover_url": "",
                 "cover_urls": [],
                 "issues": [{"title":"Fluid 正式入驻青云 KubeSphere Marketplace，共建云原生数据加速新生态","url":"https://blog.csdn.net/zpf17671624050/article/details/154134413","published_date":"2025-10-30T09:49:33.000Z","excerpt":""},{"title":"云原生周刊：Helm 十年，成就 Kubernetes 的生态中枢","url":"https://blog.csdn.net/zpf17671624050/article/details/153693899","published_date":"2025-10-21T09:04:56.000Z","excerpt":""},{"title":"HolmesGPT 正式上线 丨 KubeSphere 助力云原生智能排障新体验","url":"https://blog.csdn.net/zpf17671624050/article/details/153412099","published_date":"2025-10-16T08:59:38.000Z","excerpt":""},{"title":"云原生周刊：K8s 故障排查秘籍","url":"https://blog.csdn.net/zpf17671624050/article/details/152130810","published_date":"2025-09-26T09:39:06.000Z","excerpt":""},{"title":"KubeSphere 社区版即将发布：开启云原生新篇章","url":"https://blog.csdn.net/zpf17671624050/article/details/152039962","published_date":"2025-09-24T06:41:05.000Z","excerpt":""}],
@@ -260,11 +260,11 @@
             {
                 "name": "Hacker News 每日摘要",
                 "desc": "Hacker News 每日摘要",
-                "published_date": "2026-12-15T01:10:24Z",
-                "latest_post": "[2026-12-15 Hacker News Top Stories](https://supertechfans.com/cn/post/2026-12-15-HackerNews/)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
+                "published_date": "2026-12-16T00:55:07Z",
+                "latest_post": "[2026-12-16 Hacker News Top Stories](https://supertechfans.com/cn/post/2026-12-16-HackerNews/)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
                 "cover_url": "",
                 "cover_urls": [],
-                "issues": [{"title":"2026-12-15 Hacker News Top Stories","url":"https://supertechfans.com/cn/post/2026-12-15-HackerNews/","published_date":"2026-12-15T01:10:24.000Z","excerpt":"# DeepSeek 用英伟达 GPU 和昇腾 950DT 联合训练 V4.1-Flash-1214，网页、App 和 API 同步切换，调用方式和价格不变。 开源开发者 Tadhg Lewis 记录了逾 5,553 澳元未付或严重迟付的 …"},{"title":"2026-12-14 Hacker News Top Stories","url":"https://supertechfans.com/cn/post/2026-12-14-HackerNews/","published_date":"2026-12-14T00:00:42.000Z","excerpt":"# Casey Handmer 用 GPU 比对约 8.6 万张开放获取的论文图片，报告在所选 200 个高引用研究团队中的 17 个发现图像复用，但不能仅凭匹配判定造假。 OpenAI 发布 abc 猜想预印本，为任意正 ε 给出显式上界…"},{"title":"2026-12-13 Hacker News Top Stories","url":"https://supertechfans.com/cn/post/2026-12-13-HackerNews/","published_date":"2026-12-13T01:21:53.000Z","excerpt":"# OpenAI 发布 GPT‑6.3 Astra，将 Plus、Pro 和 Business 的 Astra 用量上限提高到上一代的三倍，并为长任务加入最长按 24 小时评测的持续推理模式。 Dan Shapiro 测试 11 个模型的 …"},{"title":"2026-12-12 Hacker News Top Stories","url":"https://supertechfans.com/cn/post/2026-12-12-HackerNews/","published_date":"2026-12-12T00:17:51.000Z","excerpt":"# 美国众议员 Josh Gottheimer 和 John Moolenaar 提出的 TRACE Act 拟要求分发平台记录特定境外来源模型的上传和下载者，但现有材料不足以证实 Dario Amodei 主导提案。 一篇仿写 2001 …"},{"title":"2026-12-11 Hacker News Top Stories","url":"https://supertechfans.com/cn/post/2026-12-11-HackerNews/","published_date":"2026-12-11T00:14:58.000Z","excerpt":"# OpenFreeMap 核账发现，一笔 1,000 美元赞助只到账 60 美元；GitHub 团队随后称该漏洞影响不到 20 名维护者、合计略低于 2 万美元，修复正在部署。 Christopher Soghoian 建议，后量子迁移除…"}],
+                "issues": [{"title":"2026-12-16 Hacker News Top Stories","url":"https://supertechfans.com/cn/post/2026-12-16-HackerNews/","published_date":"2026-12-16T00:55:07.000Z","excerpt":"# OpenAI 推出 Skydive，让用户边说边调整 Mac 上的操作。在 OSWorld 2.1 测试中，同一模型完成一项任务的用时从约 11 分钟降至 2 分钟。 Jon Palmisc 表示，收到下架通知后，他与 Arm 取得联系…"},{"title":"2026-12-15 Hacker News Top Stories","url":"https://supertechfans.com/cn/post/2026-12-15-HackerNews/","published_date":"2026-12-15T01:10:24.000Z","excerpt":"# DeepSeek 用英伟达 GPU 和昇腾 950DT 联合训练 V4.1-Flash-1214，网页、App 和 API 同步切换，调用方式和价格不变。 开源开发者 Tadhg Lewis 记录了逾 5,553 澳元未付或严重迟付的 …"},{"title":"2026-12-14 Hacker News Top Stories","url":"https://supertechfans.com/cn/post/2026-12-14-HackerNews/","published_date":"2026-12-14T00:00:42.000Z","excerpt":"# Casey Handmer 用 GPU 比对约 8.6 万张开放获取的论文图片，报告在所选 200 个高引用研究团队中的 17 个发现图像复用，但不能仅凭匹配判定造假。 OpenAI 发布 abc 猜想预印本，为任意正 ε 给出显式上界…"},{"title":"2026-12-13 Hacker News Top Stories","url":"https://supertechfans.com/cn/post/2026-12-13-HackerNews/","published_date":"2026-12-13T01:21:53.000Z","excerpt":"# OpenAI 发布 GPT‑6.3 Astra，将 Plus、Pro 和 Business 的 Astra 用量上限提高到上一代的三倍，并为长任务加入最长按 24 小时评测的持续推理模式。 Dan Shapiro 测试 11 个模型的 …"},{"title":"2026-12-12 Hacker News Top Stories","url":"https://supertechfans.com/cn/post/2026-12-12-HackerNews/","published_date":"2026-12-12T00:17:51.000Z","excerpt":"# 美国众议员 Josh Gottheimer 和 John Moolenaar 提出的 TRACE Act 拟要求分发平台记录特定境外来源模型的上传和下载者，但现有材料不足以证实 Dario Amodei 主导提案。 一篇仿写 2001 …"}],
                 "link": "[https://supertechfans.com/cn](https://supertechfans.com/cn)"
             },
             {
@@ -335,8 +335,8 @@
             {
                 "name": "前端食堂技术周刊",
                 "desc": "前端食堂技术周刊",
-                "published_date": "2026-11-29T21:05:21Z",
-                "latest_post": "[【工具自荐】Whizi，一个订阅使用 GPT、Claude、Gemini 等 280+ 个 AI 模型](https://github.com/Geekhyt/weekly/issues/166)",
+                "published_date": "",
+                "latest_post": "[https://github.com/Geekhyt/weekly](https://github.com/Geekhyt/weekly)",
                 "cover_url": "",
                 "cover_urls": [],
                 "issues": [{"title":"【工具自荐】Whizi，一个订阅使用 GPT、Claude、Gemini 等 280+ 个 AI 模型","url":"https://github.com/Geekhyt/weekly/issues/166","published_date":"2026-11-29T21:05:21.000Z","excerpt":"名称：Whizi 网址：https://whizi.io/ 一句话介绍：一个订阅使用 GPT、Claude、Gemini、Grok、DeepSeek 等 280+ 个 AI 模型，对话中可随时切换模型。 主要功能： 280+ 个模型放在同一…"},{"title":"【工具自荐】StagePeek：201 座全球演唱会场馆 2D 选座图与 3D 舞台视角模拟器","url":"https://github.com/Geekhyt/weekly/issues/165","published_date":"2026-11-26T21:39:41.000Z","excerpt":"项目名称 StagePeek — 201 座全球演唱会场馆 2D 选座图与 3D 舞台视角模拟器 官网：https://stagepeek.live 中文版入口：https://stagepeek.live/zh-CN/ 可嵌入 3D 预览…"},{"title":"【开源自荐】QuotaPanel：基于 Wails 的 AI 订阅额度管理桌面工具，支持 16 种额度来源、数据全部本地","url":"https://github.com/Geekhyt/weekly/issues/163","published_date":"2026-10-31T02:37:56.000Z","excerpt":"项目名称 QuotaPanel —— 一款开源的桌面端 AI 订阅额度管理工具，基于 Go + Wails + Vue3 开发，支持 macOS / Windows / Linux。 开源仓库：https://github.com/open…"},{"title":"【工具自荐】涟漪 (Ripple) v0.1.5：支持只关微信视频号与 Shorts、带单调时钟冷静期与防卸载的 Android / iOS 自控工具","url":"https://github.com/Geekhyt/weekly/issues/162","published_date":"2026-10-28T14:21:56.000Z","excerpt":"项目名称 涟漪（Ripple）v0.1.5 — 支持 Android 8.0+ 与 iOS 16.0+（Screen Time API）的本地自控与防冲动卸载工具 官方网站（中文）：https://ripplefocus.github.io…"},{"title":"【开源自荐】A11yKit：15 款免费纯前端 Web 无障碍与 WCAG 2.2 合规工具箱","url":"https://github.com/Geekhyt/weekly/issues/160","published_date":"2026-09-08T02:40:58.000Z","excerpt":"项目介绍 项目名称：A11yKit 官方网址：https://a11ykit.site 开源仓库：https://github.com/gstar-byte/a11ykit 开发者生态： NPM: https://www.npmjs.com…"}],
@@ -385,8 +385,8 @@
             {
                 "name": "《痞子衡嵌入式半月刊》",
                 "desc": "《痞子衡嵌入式半月刊》 ",
-                "published_date": "2026-08-07T07:15:00Z",
-                "latest_post": "[痞子衡嵌入式：如果你嫌MCU板卡工厂验收测试麻烦，不妨试试FATestSuite](https://blog.csdn.net/Henjay724/article/details/163578601)",
+                "published_date": "",
+                "latest_post": "[https://blog.csdn.net/Henjay724/article](https://blog.csdn.net/Henjay724/article)",
                 "cover_url": "",
                 "cover_urls": [],
                 "issues": [{"title":"痞子衡嵌入式：如果你嫌MCU板卡工厂验收测试麻烦，不妨试试FATestSuite","url":"https://blog.csdn.net/Henjay724/article/details/163578601","published_date":"2026-08-07T07:15:00.000Z","excerpt":""},{"title":"痞子衡嵌入式：大话双核i.MXRT1180之XIP应用里借助MU实现可靠Flash IAP的方法","url":"https://blog.csdn.net/Henjay724/article/details/160290493","published_date":"2026-04-17T14:21:00.000Z","excerpt":""},{"title":"痞子衡嵌入式：大话双核i.MXRT1180之XIP应用里实现可靠Flash IAP的方法","url":"https://blog.csdn.net/Henjay724/article/details/160262916","published_date":"2026-04-17T14:20:00.000Z","excerpt":""},{"title":"痞子衡嵌入式：turbo-spiboot - 一种基于MCUBoot协议的二级SPI加载APP提速方案","url":"https://blog.csdn.net/Henjay724/article/details/159276048","published_date":"2026-03-19T08:29:00.000Z","excerpt":"大家好，我是痞子衡，是正经搞技术的痞子。今天痞子衡给大家介绍的是一种基于MCUBoot协议的二级SPI加载APP提速方案。 在开始本文内容之前，有必要先介绍一下 MCUBoot 概念，这里并不是指 Zephyr RTOS 配套的那个 OTA…"},{"title":"痞子衡嵌入式：如果你在找针对i.MX RT系列的OTA参考设计，可以持续关注Tiny OTA","url":"https://blog.csdn.net/Henjay724/article/details/157154497","published_date":"2026-01-19T13:56:00.000Z","excerpt":""}],
