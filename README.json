@@ -70,8 +70,8 @@
             {
                 "name": "Go语言爱好者周刊",
                 "desc": "Go语言爱好者周刊",
-                "published_date": "",
-                "latest_post": "[https://studygolang.com/go/weekly](https://studygolang.com/go/weekly)",
+                "published_date": "2026-01-06T01:58:24Z",
+                "latest_post": "[Golang 用不到2000行代码实现一个零拷贝的消息队列](https://studygolang.com/topics/18661)",
                 "cover_url": "",
                 "cover_urls": [],
                 "issues": [{"title":"Golang 用不到2000行代码实现一个零拷贝的消息队列","url":"https://studygolang.com/topics/18661","published_date":"2026-01-06T01:58:24.000Z","excerpt":"极致性能：明确标注单机 140,000+ msg/s 的吞吐量。 技术亮点： Zero-Copy：强调 Protobuf 二进制直存，消除序列化开销。 Global Signal Hub：介绍基于 PSubscribe 的单连接唤醒引擎，亚…"},{"title":"Go语言爱好者周刊：第 205 期","url":"https://studygolang.com/topics/17049","published_date":"2023-12-17T14:20:36.000Z","excerpt":"这里记录每周值得分享的 Go 语言相关内容，周日发布。本周刊开源（GitHub：polaris1119/golangweekly），欢迎投稿，推荐或自荐文章/软件/资源等，请提交 issue 。 鉴于一些人可能没法坚持把英文文章看完，因此，…"},{"title":"Go语言爱好者周刊：第 204 期","url":"https://studygolang.com/topics/16914","published_date":"2023-11-12T12:52:59.000Z","excerpt":"这里记录每周值得分享的 Go 语言相关内容，周日发布。本周刊开源（GitHub：polaris1119/golangweekly），欢迎投稿，推荐或自荐文章/软件/资源等，请提交 issue 。 鉴于一些人可能没法坚持把英文文章看完，因此，…"},{"title":"Go语言爱好者周刊：第 203 期","url":"https://studygolang.com/topics/16877","published_date":"2023-10-29T13:47:56.000Z","excerpt":"这里记录每周值得分享的 Go 语言相关内容，周日发布。本周刊开源（GitHub：polaris1119/golangweekly），欢迎投稿，推荐或自荐文章/软件/资源等，请提交 issue 。 鉴于一些人可能没法坚持把英文文章看完，因此，…"},{"title":"Go语言爱好者周刊：第 202 期","url":"https://studygolang.com/topics/16850","published_date":"2023-10-22T13:52:21.000Z","excerpt":"这里记录每周值得分享的 Go 语言相关内容，周日发布。本周刊开源（GitHub：polaris1119/golangweekly），欢迎投稿，推荐或自荐文章/软件/资源等，请提交 issue 。 鉴于一些人可能没法坚持把英文文章看完，因此，…"}],
@@ -100,8 +100,8 @@
             {
                 "name": "Rust中文社区新闻",
                 "desc": "Rust语言中文社区新闻和日报",
-                "published_date": "",
-                "latest_post": "[https://rustcc.cn/](https://rustcc.cn/)",
+                "published_date": "2026-12-16T16:22:00Z",
+                "latest_post": "[【Rust日报】2026-12-15 GPUI - Zed 团队用 Rust 编写的 GPU 加速 UI 框架](https://rustcc.cn/article?id=e1509292-63fa-45d6-822e-0a7a96289b6a)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
                 "cover_url": "",
                 "cover_urls": [],
                 "issues": [{"title":"【Rust日报】2026-12-15 GPUI - Zed 团队用 Rust 编写的 GPU 加速 UI 框架","url":"https://rustcc.cn/article?id=e1509292-63fa-45d6-822e-0a7a96289b6a","published_date":"2026-12-16T16:22:00.000Z","excerpt":""},{"title":"【Rust日报】2026-12-14 ecdsa - P-521 的 prehash 签名会复用 RFC 6979 nonce 并泄露私钥","url":"https://rustcc.cn/article?id=6fa9b01d-d619-4d3f-86a0-3184c3c07b3c","published_date":"2026-12-16T16:22:00.000Z","excerpt":""},{"title":"【Rust日报】2026-12-12 Keal - 用 Lean 4 验证 Rust 项目","url":"https://rustcc.cn/article?id=168afaa6-2a2c-4ea9-8608-42377c0082c8","published_date":"2026-12-13T05:02:00.000Z","excerpt":""},{"title":"【Rust日报】2026-12-11 Servo - 0.9.0 支持 popover、改进表单与 CSS，并提升性能","url":"https://rustcc.cn/article?id=f8b80674-7cc8-4b3f-8cbb-93417420d4c9","published_date":"2026-12-13T05:02:00.000Z","excerpt":""},{"title":"【Rust日报】2026-12-10 Carbon 与后量子密码 - 从经典程序合成量子算法，Rust 生态加快迁移","url":"https://rustcc.cn/article?id=be64a8a4-24eb-4845-95ea-76168f4f4af8","published_date":"2026-12-11T08:06:00.000Z","excerpt":""}],
@@ -130,11 +130,11 @@
             {
                 "name": "云原生周刊",
                 "desc": "云原生周刊",
-                "published_date": "",
-                "latest_post": "[https://ask.kubesphere.io/forum/t/Cloud-Native-Weekly](https://ask.kubesphere.io/forum/t/Cloud-Native-Weekly)",
+                "published_date": "2025-10-30T09:49:33Z",
+                "latest_post": "[Fluid 正式入驻青云 KubeSphere Marketplace，共建云原生数据加速新生态](https://blog.csdn.net/zpf17671624050/article/details/154134413)",
                 "cover_url": "",
                 "cover_urls": [],
-                "issues": [{"title":"Fluid 正式入驻青云 KubeSphere Marketplace，共建云原生数据加速新生态","url":"https://blog.csdn.net/zpf17671624050/article/details/154134413","published_date":"2025-10-30T09:49:33.000Z","excerpt":""},{"title":"云原生周刊：Helm 十年，成就 Kubernetes 的生态中枢","url":"https://blog.csdn.net/zpf17671624050/article/details/153693899","published_date":"2025-10-21T09:04:56.000Z","excerpt":""},{"title":"HolmesGPT 正式上线 丨 KubeSphere 助力云原生智能排障新体验","url":"https://blog.csdn.net/zpf17671624050/article/details/153412099","published_date":"2025-10-16T08:59:38.000Z","excerpt":"在云原生环境中，排障往往像一场侦探游戏。日志、监控、事件、配置……每个线索都藏着真相，但分析起来耗时又费脑。 现在，HolmesGPT 来了——一个基于大语言模型（LLM）的智能排障助手。它能理解上下文、自动分析问题、给出修复建议，让排障这…"},{"title":"云原生周刊：K8s 故障排查秘籍","url":"https://blog.csdn.net/zpf17671624050/article/details/152130810","published_date":"2025-09-26T09:39:06.000Z","excerpt":""},{"title":"KubeSphere 社区版即将发布：开启云原生新篇章","url":"https://blog.csdn.net/zpf17671624050/article/details/152039962","published_date":"2025-09-24T06:41:05.000Z","excerpt":""}],
+                "issues": [{"title":"Fluid 正式入驻青云 KubeSphere Marketplace，共建云原生数据加速新生态","url":"https://blog.csdn.net/zpf17671624050/article/details/154134413","published_date":"2025-10-30T09:49:33.000Z","excerpt":""},{"title":"云原生周刊：Helm 十年，成就 Kubernetes 的生态中枢","url":"https://blog.csdn.net/zpf17671624050/article/details/153693899","published_date":"2025-10-21T09:04:56.000Z","excerpt":""},{"title":"HolmesGPT 正式上线 丨 KubeSphere 助力云原生智能排障新体验","url":"https://blog.csdn.net/zpf17671624050/article/details/153412099","published_date":"2025-10-16T08:59:38.000Z","excerpt":""},{"title":"云原生周刊：K8s 故障排查秘籍","url":"https://blog.csdn.net/zpf17671624050/article/details/152130810","published_date":"2025-09-26T09:39:06.000Z","excerpt":""},{"title":"KubeSphere 社区版即将发布：开启云原生新篇章","url":"https://blog.csdn.net/zpf17671624050/article/details/152039962","published_date":"2025-09-24T06:41:05.000Z","excerpt":""}],
                 "link": "[https://ask.kubesphere.io/forum/t/Cloud-Native-Weekly](https://ask.kubesphere.io/forum/t/Cloud-Native-Weekly)"
             }
         ]
@@ -389,7 +389,7 @@
                 "latest_post": "[痞子衡嵌入式：如果你嫌MCU板卡工厂验收测试麻烦，不妨试试FATestSuite](https://blog.csdn.net/Henjay724/article/details/163578601)",
                 "cover_url": "",
                 "cover_urls": [],
-                "issues": [{"title":"痞子衡嵌入式：如果你嫌MCU板卡工厂验收测试麻烦，不妨试试FATestSuite","url":"https://blog.csdn.net/Henjay724/article/details/163578601","published_date":"2026-08-07T07:15:00.000Z","excerpt":""},{"title":"痞子衡嵌入式：大话双核i.MXRT1180之XIP应用里借助MU实现可靠Flash IAP的方法","url":"https://blog.csdn.net/Henjay724/article/details/160290493","published_date":"2026-04-17T14:21:00.000Z","excerpt":""},{"title":"痞子衡嵌入式：大话双核i.MXRT1180之XIP应用里实现可靠Flash IAP的方法","url":"https://blog.csdn.net/Henjay724/article/details/160262916","published_date":"2026-04-17T14:20:00.000Z","excerpt":"大家好，我是痞子衡，是正经搞技术的痞子。今天痞子衡给大家介绍的是双核i.MXRT1180下XIP应用里实现可靠Flash IAP的方法。 近期有一个 RT1180 客户在咨询关于双核应用下 Flash IAP 实现的问题，其应用场景是：主核…"},{"title":"痞子衡嵌入式：turbo-spiboot - 一种基于MCUBoot协议的二级SPI加载APP提速方案","url":"https://blog.csdn.net/Henjay724/article/details/159276048","published_date":"2026-03-19T08:29:00.000Z","excerpt":""},{"title":"痞子衡嵌入式：如果你在找针对i.MX RT系列的OTA参考设计，可以持续关注Tiny OTA","url":"https://blog.csdn.net/Henjay724/article/details/157154497","published_date":"2026-01-19T13:56:00.000Z","excerpt":"Tiny OTA 是一个针对 i.MX RT 系列的 OTA 参考设计，其包含 MCU 端固件(tota_sbl 和 tota_app)和 PC 端 GUI 工具(MCU-TinyOtaUtility)两部分。 tota_sbl 是示例 b…"}],
+                "issues": [{"title":"痞子衡嵌入式：如果你嫌MCU板卡工厂验收测试麻烦，不妨试试FATestSuite","url":"https://blog.csdn.net/Henjay724/article/details/163578601","published_date":"2026-08-07T07:15:00.000Z","excerpt":""},{"title":"痞子衡嵌入式：大话双核i.MXRT1180之XIP应用里借助MU实现可靠Flash IAP的方法","url":"https://blog.csdn.net/Henjay724/article/details/160290493","published_date":"2026-04-17T14:21:00.000Z","excerpt":""},{"title":"痞子衡嵌入式：大话双核i.MXRT1180之XIP应用里实现可靠Flash IAP的方法","url":"https://blog.csdn.net/Henjay724/article/details/160262916","published_date":"2026-04-17T14:20:00.000Z","excerpt":""},{"title":"痞子衡嵌入式：turbo-spiboot - 一种基于MCUBoot协议的二级SPI加载APP提速方案","url":"https://blog.csdn.net/Henjay724/article/details/159276048","published_date":"2026-03-19T08:29:00.000Z","excerpt":""},{"title":"痞子衡嵌入式：如果你在找针对i.MX RT系列的OTA参考设计，可以持续关注Tiny OTA","url":"https://blog.csdn.net/Henjay724/article/details/157154497","published_date":"2026-01-19T13:56:00.000Z","excerpt":""}],
                 "link": "[https://blog.csdn.net/Henjay724/article](https://blog.csdn.net/Henjay724/article)"
             }
         ]
@@ -410,10 +410,10 @@
             {
                 "name": "软件测试周刊",
                 "desc": "软件测试及周边的行业动态，周五发布",
-                "published_date": "2023-04-25T00:33:52Z",
-                "latest_post": "[软件测试周刊（第103期）：太阳虽好，总要诸君亲自去晒，旁人却替你晒不来。](https://www.yuque.com/hixf/testingweekly/dmo99wugx2gzykdg)",
-                "cover_url": "https://cdn.nlark.com/yuque/0/2021/png/1243769/1616598962126-88283423-0948-4323-9727-c93d0c177ef0.png",
-                "cover_urls": ["https://cdn.nlark.com/yuque/0/2021/png/1243769/1616598962126-88283423-0948-4323-9727-c93d0c177ef0.png"],
+                "published_date": "",
+                "latest_post": "[https://www.yuque.com/hixf/testingweekly](https://www.yuque.com/hixf/testingweekly)",
+                "cover_url": "",
+                "cover_urls": [],
                 "issues": [{"title":"软件测试周刊（第103期）：太阳虽好，总要诸君亲自去晒，旁人却替你晒不来。","url":"https://www.yuque.com/hixf/testingweekly/dmo99wugx2gzykdg","published_date":"2023-04-25T00:33:52.000Z","excerpt":"欢迎来到第 103 期！这里记录过去一周我们看到的软件测试及周边的行业动态，周日发布。 · 阅读愉快! 🐞 软件测试 1、优酷服务端精准测试体系 面对需要快速上线的功能，测试资源无法参与每个变更的交付过程，变更要不要测、要怎么测？成为服务端…"},{"title":"软件测试周刊（第102期）：经验就是每个人为自己犯的错误起的名字","url":"https://www.yuque.com/hixf/testingweekly/wumputbs3oe8k8gh","published_date":"2023-04-25T00:32:14.000Z","excerpt":"欢迎来到第 102 期！这里记录过去一周我们看到的软件测试及周边的行业动态，周日发布，不要错过。 · 阅读愉快! 🐞 软件测试 1、五种时间旅行测试方法 本文介绍了五种时间旅行测试方法，帮助软件测试人员更有效地验证系统在不同日期和时间条件下…"},{"title":"软件测试周刊（第101期）：答案在路上，自由在风里。​找不到答案的时候找自己。 ​​​","url":"https://www.yuque.com/hixf/testingweekly/tvpck3gfzxicglxp","published_date":"2023-04-25T00:29:39.000Z","excerpt":"欢迎来到第 101 期！这里记录过去一周我们看到的软件测试及周边的行业动态，周日发布。 · 阅读愉快! 🐞 软件测试 1、从用户体验的角度，聊聊软件测试在数字化转型中的重要性 数字转型的步伐是由客户体验和期望所驱动的，软件质量是这种数字体验…"},{"title":"软件测试周刊（第100期）： 只有好点子足够多，你才能从中选择出更好的。","url":"https://www.yuque.com/hixf/testingweekly/qizwxn","published_date":"2022-12-09T11:36:29.000Z","excerpt":"欢迎来到第 100 期！这里记录过去一周我们看到的软件测试及周边的行业动态，周五发布。 从 2021 年年初的一个想法开始，到今天的第 100 期，测试周刊几乎是每周五都准时与大家见面，能坚持下来实属不易。年底了，也忙了（借口），这第 10…"},{"title":"软件测试周刊（第99期）：专注在那些你喜欢自己的特质上，吸引力法则将会带来更多你自身美好的东西。","url":"https://www.yuque.com/hixf/testingweekly/bcyb2g","published_date":"2022-12-02T00:38:10.000Z","excerpt":"欢迎来到第 99 期！这里记录过去一周我们看到的软件测试及周边的行业动态，周五发布。 本期看点：深入了解内存泄漏检测工具 LeakCanary； 聊聊集体缺陷大扫除；一个漏测 Bug 能让你想到多少？去哪儿的常态化容量保障是怎么做的？基于 …"}],
                 "link": "[https://www.yuque.com/hixf/testingweekly](https://www.yuque.com/hixf/testingweekly)"
             }
