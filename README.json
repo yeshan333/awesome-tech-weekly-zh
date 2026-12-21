@@ -70,8 +70,8 @@
             {
                 "name": "Go语言爱好者周刊",
                 "desc": "Go语言爱好者周刊",
-                "published_date": "",
-                "latest_post": "[https://studygolang.com/go/weekly](https://studygolang.com/go/weekly)",
+                "published_date": "2026-01-06T01:58:24Z",
+                "latest_post": "[Golang 用不到2000行代码实现一个零拷贝的消息队列](https://studygolang.com/topics/18661)",
                 "cover_url": "",
                 "cover_urls": [],
                 "issues": [{"title":"Golang 用不到2000行代码实现一个零拷贝的消息队列","url":"https://studygolang.com/topics/18661","published_date":"2026-01-06T01:58:24.000Z","excerpt":"极致性能：明确标注单机 140,000+ msg/s 的吞吐量。 技术亮点： Zero-Copy：强调 Protobuf 二进制直存，消除序列化开销。 Global Signal Hub：介绍基于 PSubscribe 的单连接唤醒引擎，亚…"},{"title":"Go语言爱好者周刊：第 205 期","url":"https://studygolang.com/topics/17049","published_date":"2023-12-17T14:20:36.000Z","excerpt":"这里记录每周值得分享的 Go 语言相关内容，周日发布。本周刊开源（GitHub：polaris1119/golangweekly），欢迎投稿，推荐或自荐文章/软件/资源等，请提交 issue 。 鉴于一些人可能没法坚持把英文文章看完，因此，…"},{"title":"Go语言爱好者周刊：第 204 期","url":"https://studygolang.com/topics/16914","published_date":"2023-11-12T12:52:59.000Z","excerpt":"这里记录每周值得分享的 Go 语言相关内容，周日发布。本周刊开源（GitHub：polaris1119/golangweekly），欢迎投稿，推荐或自荐文章/软件/资源等，请提交 issue 。 鉴于一些人可能没法坚持把英文文章看完，因此，…"},{"title":"Go语言爱好者周刊：第 203 期","url":"https://studygolang.com/topics/16877","published_date":"2023-10-29T13:47:56.000Z","excerpt":"这里记录每周值得分享的 Go 语言相关内容，周日发布。本周刊开源（GitHub：polaris1119/golangweekly），欢迎投稿，推荐或自荐文章/软件/资源等，请提交 issue 。 鉴于一些人可能没法坚持把英文文章看完，因此，…"},{"title":"Go语言爱好者周刊：第 202 期","url":"https://studygolang.com/topics/16850","published_date":"2023-10-22T13:52:21.000Z","excerpt":"这里记录每周值得分享的 Go 语言相关内容，周日发布。本周刊开源（GitHub：polaris1119/golangweekly），欢迎投稿，推荐或自荐文章/软件/资源等，请提交 issue 。 鉴于一些人可能没法坚持把英文文章看完，因此，…"}],
@@ -100,8 +100,8 @@
             {
                 "name": "Rust中文社区新闻",
                 "desc": "Rust语言中文社区新闻和日报",
-                "published_date": "",
-                "latest_post": "[https://rustcc.cn/](https://rustcc.cn/)",
+                "published_date": "2026-12-16T16:22:00Z",
+                "latest_post": "[【Rust日报】2026-12-15 GPUI - Zed 团队用 Rust 编写的 GPU 加速 UI 框架](https://rustcc.cn/article?id=e1509292-63fa-45d6-822e-0a7a96289b6a)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
                 "cover_url": "",
                 "cover_urls": [],
                 "issues": [{"title":"【Rust日报】2026-12-15 GPUI - Zed 团队用 Rust 编写的 GPU 加速 UI 框架","url":"https://rustcc.cn/article?id=e1509292-63fa-45d6-822e-0a7a96289b6a","published_date":"2026-12-16T16:22:00.000Z","excerpt":""},{"title":"【Rust日报】2026-12-14 ecdsa - P-521 的 prehash 签名会复用 RFC 6979 nonce 并泄露私钥","url":"https://rustcc.cn/article?id=6fa9b01d-d619-4d3f-86a0-3184c3c07b3c","published_date":"2026-12-16T16:22:00.000Z","excerpt":""},{"title":"【Rust日报】2026-12-12 Keal - 用 Lean 4 验证 Rust 项目","url":"https://rustcc.cn/article?id=168afaa6-2a2c-4ea9-8608-42377c0082c8","published_date":"2026-12-13T05:02:00.000Z","excerpt":""},{"title":"【Rust日报】2026-12-11 Servo - 0.9.0 支持 popover、改进表单与 CSS，并提升性能","url":"https://rustcc.cn/article?id=f8b80674-7cc8-4b3f-8cbb-93417420d4c9","published_date":"2026-12-13T05:02:00.000Z","excerpt":""},{"title":"【Rust日报】2026-12-10 Carbon 与后量子密码 - 从经典程序合成量子算法，Rust 生态加快迁移","url":"https://rustcc.cn/article?id=be64a8a4-24eb-4845-95ea-76168f4f4af8","published_date":"2026-12-11T08:06:00.000Z","excerpt":""}],
@@ -130,10 +130,10 @@
             {
                 "name": "云原生周刊",
                 "desc": "云原生周刊",
-                "published_date": "",
-                "latest_post": "[https://ask.kubesphere.io/forum/t/Cloud-Native-Weekly](https://ask.kubesphere.io/forum/t/Cloud-Native-Weekly)",
-                "cover_url": "",
-                "cover_urls": [],
+                "published_date": "2025-10-30T09:49:33Z",
+                "latest_post": "[Fluid 正式入驻青云 KubeSphere Marketplace，共建云原生数据加速新生态](https://blog.csdn.net/zpf17671624050/article/details/154134413)",
+                "cover_url": "https://i-blog.csdnimg.cn/img_convert/ba69103d11fbe407c473e4fd01d48425.png",
+                "cover_urls": ["https://i-blog.csdnimg.cn/img_convert/ba69103d11fbe407c473e4fd01d48425.png","https://i-blog.csdnimg.cn/img_convert/8b66cab127a68433572244eecd0eaa8a.png","https://i-blog.csdnimg.cn/img_convert/23ee26108c3488bf5a0d72a98ea7f5af.png","https://i-blog.csdnimg.cn/img_convert/0b309062c0401d882b259cd634f7aa84.png"],
                 "issues": [{"title":"Fluid 正式入驻青云 KubeSphere Marketplace，共建云原生数据加速新生态","url":"https://blog.csdn.net/zpf17671624050/article/details/154134413","published_date":"2025-10-30T09:49:33.000Z","excerpt":"随着企业数字化转型的深入推进，云原生架构 已成为现代应用构建的主流选择。 在大数据处理、AI 大模型训推等业务场景中，如何实现高效弹性数据资源管理与调度，已成为云原生落地的关键挑战之一。 近日，云原生数据编排与加速平台 Fluid 正式入驻…"},{"title":"云原生周刊：Helm 十年，成就 Kubernetes 的生态中枢","url":"https://blog.csdn.net/zpf17671624050/article/details/153693899","published_date":"2025-10-21T09:04:56.000Z","excerpt":""},{"title":"HolmesGPT 正式上线 丨 KubeSphere 助力云原生智能排障新体验","url":"https://blog.csdn.net/zpf17671624050/article/details/153412099","published_date":"2025-10-16T08:59:38.000Z","excerpt":"在云原生环境中，排障往往像一场侦探游戏。日志、监控、事件、配置……每个线索都藏着真相，但分析起来耗时又费脑。 现在，HolmesGPT 来了——一个基于大语言模型（LLM）的智能排障助手。它能理解上下文、自动分析问题、给出修复建议，让排障这…"},{"title":"云原生周刊：K8s 故障排查秘籍","url":"https://blog.csdn.net/zpf17671624050/article/details/152130810","published_date":"2025-09-26T09:39:06.000Z","excerpt":""},{"title":"KubeSphere 社区版即将发布：开启云原生新篇章","url":"https://blog.csdn.net/zpf17671624050/article/details/152039962","published_date":"2025-09-24T06:41:05.000Z","excerpt":""}],
                 "link": "[https://ask.kubesphere.io/forum/t/Cloud-Native-Weekly](https://ask.kubesphere.io/forum/t/Cloud-Native-Weekly)"
             }
@@ -205,11 +205,11 @@
             {
                 "name": "三号设计周刊",
                 "desc": "每周整理设计、品牌、工具与 AI 领域的观察、案例和灵感。",
-                "published_date": "2026-12-13T14:32:02Z",
-                "latest_post": "[三号设计周刊 Vol.49](https://sanhao-design-weekly.pages.dev/?issue=49)",
-                "cover_url": "https://sanhao-design-weekly.pages.dev/assets/vol49-app-recap.png",
-                "cover_urls": ["https://sanhao-design-weekly.pages.dev/assets/vol49-app-recap.png"],
-                "issues": [{"title":"三号设计周刊 Vol.49","url":"https://sanhao-design-weekly.pages.dev/?issue=49","published_date":"2026-12-13T14:32:02.000Z","excerpt":"年末的设计灵感，正在陆续上线。本期整理 8 个 App 年度报告案例和 13 条设计分享， 从 BBC 的圣诞定格动画、辣椒油做的标志，到 Figma 的原型工具和可以开车探索的作品集。"},{"title":"三号设计周刊 Vol.48","url":"https://sanhao-design-weekly.pages.dev/?issue=48","published_date":"2026-12-06T13:56:37.000Z","excerpt":"本期整理 16 条年度报告观察、视觉品牌、AI 产品与设计研究， 关注 Spotify Wrapped、Apple Replay、Pantone Aqua Splash、手工创意与年度精选。"},{"title":"三号设计周刊 Vol.47","url":"https://sanhao-design-weekly.pages.dev/?issue=47","published_date":"2026-11-29T21:23:59.000Z","excerpt":"本期整理 13 条行业观察、AI 工具、品牌创意与设计研究，关注 Zero 品牌、 手工感设计、Adobe Agent、Canva 趋势、定格动画和设计草稿。"},{"title":"三号设计周刊 Vol.46","url":"https://sanhao-design-weekly.pages.dev/?issue=46","published_date":"2026-11-23T00:09:12.000Z","excerpt":"本期整理 15 条设计、AI、产品体验与创意资源，关注 Figma Specs、Onlook、 Sketch 组件变体、Stitch Loop、有趣网站、品牌案例和老三的两篇文章。"},{"title":"三号设计周刊 Vol.45","url":"https://sanhao-design-weekly.pages.dev/?issue=45","published_date":"2026-11-16T02:13:48.000Z","excerpt":"本期关注 Figma 3D Transform 与 Motion、Adobe MAX、Framer、Google A2UI、 产品研究与品牌案例，并新增三条「三哥直聘」招聘与合作信息。"}],
+                "published_date": "2026-12-21T03:46:44Z",
+                "latest_post": "[三号设计周刊 Vol.50](https://sanhao-design-weekly.pages.dev/?issue=50)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
+                "cover_url": "https://sanhao-design-weekly.pages.dev/assets/vol50-gala-identity.png",
+                "cover_urls": ["https://sanhao-design-weekly.pages.dev/assets/vol50-gala-identity.png"],
+                "issues": [{"title":"三号设计周刊 Vol.50","url":"https://sanhao-design-weekly.pages.dev/?issue=50","published_date":"2026-12-21T03:46:44.000Z","excerpt":"央视羊年春晚主视觉来了，今年的设计怎么样？本期回顾近五年的春晚主标识， 还收录了 App 年度报告设计合集、设计行业报告、AI 工作流和交互动效工具。"},{"title":"三号设计周刊 Vol.49","url":"https://sanhao-design-weekly.pages.dev/?issue=49","published_date":"2026-12-13T14:32:02.000Z","excerpt":"年末的设计灵感，正在陆续上线。本期整理 8 个 App 年度报告案例和 13 条设计分享， 从 BBC 的圣诞定格动画、辣椒油做的标志，到 Figma 的原型工具和可以开车探索的作品集。"},{"title":"三号设计周刊 Vol.48","url":"https://sanhao-design-weekly.pages.dev/?issue=48","published_date":"2026-12-06T13:56:37.000Z","excerpt":"本期整理 16 条年度报告观察、视觉品牌、AI 产品与设计研究， 关注 Spotify Wrapped、Apple Replay、Pantone Aqua Splash、手工创意与年度精选。"},{"title":"三号设计周刊 Vol.47","url":"https://sanhao-design-weekly.pages.dev/?issue=47","published_date":"2026-11-29T21:23:59.000Z","excerpt":"本期整理 13 条行业观察、AI 工具、品牌创意与设计研究，关注 Zero 品牌、 手工感设计、Adobe Agent、Canva 趋势、定格动画和设计草稿。"},{"title":"三号设计周刊 Vol.46","url":"https://sanhao-design-weekly.pages.dev/?issue=46","published_date":"2026-11-23T00:09:12.000Z","excerpt":"本期整理 15 条设计、AI、产品体验与创意资源，关注 Figma Specs、Onlook、 Sketch 组件变体、Stitch Loop、有趣网站、品牌案例和老三的两篇文章。"}],
                 "link": "[https://sanhao-design-weekly.pages.dev/](https://sanhao-design-weekly.pages.dev/)"
             }
         ]
