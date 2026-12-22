@@ -70,8 +70,8 @@
             {
                 "name": "Go语言爱好者周刊",
                 "desc": "Go语言爱好者周刊",
-                "published_date": "",
-                "latest_post": "[https://studygolang.com/go/weekly](https://studygolang.com/go/weekly)",
+                "published_date": "2026-01-06T01:58:24Z",
+                "latest_post": "[Golang 用不到2000行代码实现一个零拷贝的消息队列](https://studygolang.com/topics/18661)",
                 "cover_url": "",
                 "cover_urls": [],
                 "issues": [{"title":"Golang 用不到2000行代码实现一个零拷贝的消息队列","url":"https://studygolang.com/topics/18661","published_date":"2026-01-06T01:58:24.000Z","excerpt":"极致性能：明确标注单机 140,000+ msg/s 的吞吐量。 技术亮点： Zero-Copy：强调 Protobuf 二进制直存，消除序列化开销。 Global Signal Hub：介绍基于 PSubscribe 的单连接唤醒引擎，亚…"},{"title":"Go语言爱好者周刊：第 205 期","url":"https://studygolang.com/topics/17049","published_date":"2023-12-17T14:20:36.000Z","excerpt":"这里记录每周值得分享的 Go 语言相关内容，周日发布。本周刊开源（GitHub：polaris1119/golangweekly），欢迎投稿，推荐或自荐文章/软件/资源等，请提交 issue 。 鉴于一些人可能没法坚持把英文文章看完，因此，…"},{"title":"Go语言爱好者周刊：第 204 期","url":"https://studygolang.com/topics/16914","published_date":"2023-11-12T12:52:59.000Z","excerpt":"这里记录每周值得分享的 Go 语言相关内容，周日发布。本周刊开源（GitHub：polaris1119/golangweekly），欢迎投稿，推荐或自荐文章/软件/资源等，请提交 issue 。 鉴于一些人可能没法坚持把英文文章看完，因此，…"},{"title":"Go语言爱好者周刊：第 203 期","url":"https://studygolang.com/topics/16877","published_date":"2023-10-29T13:47:56.000Z","excerpt":"这里记录每周值得分享的 Go 语言相关内容，周日发布。本周刊开源（GitHub：polaris1119/golangweekly），欢迎投稿，推荐或自荐文章/软件/资源等，请提交 issue 。 鉴于一些人可能没法坚持把英文文章看完，因此，…"},{"title":"Go语言爱好者周刊：第 202 期","url":"https://studygolang.com/topics/16850","published_date":"2023-10-22T13:52:21.000Z","excerpt":"这里记录每周值得分享的 Go 语言相关内容，周日发布。本周刊开源（GitHub：polaris1119/golangweekly），欢迎投稿，推荐或自荐文章/软件/资源等，请提交 issue 。 鉴于一些人可能没法坚持把英文文章看完，因此，…"}],
@@ -130,8 +130,8 @@
             {
                 "name": "云原生周刊",
                 "desc": "云原生周刊",
-                "published_date": "2025-10-30T09:49:33Z",
-                "latest_post": "[Fluid 正式入驻青云 KubeSphere Marketplace，共建云原生数据加速新生态](https://blog.csdn.net/zpf17671624050/article/details/154134413)",
+                "published_date": "",
+                "latest_post": "[https://ask.kubesphere.io/forum/t/Cloud-Native-Weekly](https://ask.kubesphere.io/forum/t/Cloud-Native-Weekly)",
                 "cover_url": "",
                 "cover_urls": [],
                 "issues": [{"title":"Fluid 正式入驻青云 KubeSphere Marketplace，共建云原生数据加速新生态","url":"https://blog.csdn.net/zpf17671624050/article/details/154134413","published_date":"2025-10-30T09:49:33.000Z","excerpt":""},{"title":"云原生周刊：Helm 十年，成就 Kubernetes 的生态中枢","url":"https://blog.csdn.net/zpf17671624050/article/details/153693899","published_date":"2025-10-21T09:04:56.000Z","excerpt":""},{"title":"HolmesGPT 正式上线 丨 KubeSphere 助力云原生智能排障新体验","url":"https://blog.csdn.net/zpf17671624050/article/details/153412099","published_date":"2025-10-16T08:59:38.000Z","excerpt":""},{"title":"云原生周刊：K8s 故障排查秘籍","url":"https://blog.csdn.net/zpf17671624050/article/details/152130810","published_date":"2025-09-26T09:39:06.000Z","excerpt":""},{"title":"KubeSphere 社区版即将发布：开启云原生新篇章","url":"https://blog.csdn.net/zpf17671624050/article/details/152039962","published_date":"2025-09-24T06:41:05.000Z","excerpt":""}],
@@ -335,8 +335,8 @@
             {
                 "name": "前端食堂技术周刊",
                 "desc": "前端食堂技术周刊",
-                "published_date": "",
-                "latest_post": "[https://github.com/Geekhyt/weekly](https://github.com/Geekhyt/weekly)",
+                "published_date": "2026-12-18T01:30:23Z",
+                "latest_post": "[【开源自荐】ai-panel：开源自托管 AI API 网关 / Token 中转站系统（Go + React，MIT）](https://github.com/Geekhyt/weekly/issues/168)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
                 "cover_url": "",
                 "cover_urls": [],
                 "issues": [{"title":"【开源自荐】ai-panel：开源自托管 AI API 网关 / Token 中转站系统（Go + React，MIT）","url":"https://github.com/Geekhyt/weekly/issues/168","published_date":"2026-12-18T01:30:23.000Z","excerpt":"项目名称：ai-panel（开源自托管 AI API 网关 / Token 中转站系统） 项目地址： https://github.com/ai-dashboad/ai-panel 官网： https://ai.dtok.io 文档： ht…"},{"title":"【工具自荐】Whizi，一个订阅使用 GPT、Claude、Gemini 等 280+ 个 AI 模型","url":"https://github.com/Geekhyt/weekly/issues/166","published_date":"2026-11-29T21:05:21.000Z","excerpt":"名称：Whizi 网址：https://whizi.io/ 一句话介绍：一个订阅使用 GPT、Claude、Gemini、Grok、DeepSeek 等 280+ 个 AI 模型，对话中可随时切换模型。 主要功能： 280+ 个模型放在同一…"},{"title":"【工具自荐】StagePeek：201 座全球演唱会场馆 2D 选座图与 3D 舞台视角模拟器","url":"https://github.com/Geekhyt/weekly/issues/165","published_date":"2026-11-26T21:39:41.000Z","excerpt":"项目名称 StagePeek — 201 座全球演唱会场馆 2D 选座图与 3D 舞台视角模拟器 官网：https://stagepeek.live 中文版入口：https://stagepeek.live/zh-CN/ 可嵌入 3D 预览…"},{"title":"【开源自荐】QuotaPanel：基于 Wails 的 AI 订阅额度管理桌面工具，支持 16 种额度来源、数据全部本地","url":"https://github.com/Geekhyt/weekly/issues/163","published_date":"2026-10-31T02:37:56.000Z","excerpt":"项目名称 QuotaPanel —— 一款开源的桌面端 AI 订阅额度管理工具，基于 Go + Wails + Vue3 开发，支持 macOS / Windows / Linux。 开源仓库：https://github.com/open…"},{"title":"【工具自荐】涟漪 (Ripple) v0.1.5：支持只关微信视频号与 Shorts、带单调时钟冷静期与防卸载的 Android / iOS 自控工具","url":"https://github.com/Geekhyt/weekly/issues/162","published_date":"2026-10-28T14:21:56.000Z","excerpt":"项目名称 涟漪（Ripple）v0.1.5 — 支持 Android 8.0+ 与 iOS 16.0+（Screen Time API）的本地自控与防冲动卸载工具 官方网站（中文）：https://ripplefocus.github.io…"}],
@@ -385,8 +385,8 @@
             {
                 "name": "《痞子衡嵌入式半月刊》",
                 "desc": "《痞子衡嵌入式半月刊》 ",
-                "published_date": "",
-                "latest_post": "[https://blog.csdn.net/Henjay724/article](https://blog.csdn.net/Henjay724/article)",
+                "published_date": "2026-08-07T07:15:00Z",
+                "latest_post": "[痞子衡嵌入式：如果你嫌MCU板卡工厂验收测试麻烦，不妨试试FATestSuite](https://blog.csdn.net/Henjay724/article/details/163578601)",
                 "cover_url": "",
                 "cover_urls": [],
                 "issues": [{"title":"痞子衡嵌入式：如果你嫌MCU板卡工厂验收测试麻烦，不妨试试FATestSuite","url":"https://blog.csdn.net/Henjay724/article/details/163578601","published_date":"2026-08-07T07:15:00.000Z","excerpt":""},{"title":"痞子衡嵌入式：大话双核i.MXRT1180之XIP应用里借助MU实现可靠Flash IAP的方法","url":"https://blog.csdn.net/Henjay724/article/details/160290493","published_date":"2026-04-17T14:21:00.000Z","excerpt":""},{"title":"痞子衡嵌入式：大话双核i.MXRT1180之XIP应用里实现可靠Flash IAP的方法","url":"https://blog.csdn.net/Henjay724/article/details/160262916","published_date":"2026-04-17T14:20:00.000Z","excerpt":""},{"title":"痞子衡嵌入式：turbo-spiboot - 一种基于MCUBoot协议的二级SPI加载APP提速方案","url":"https://blog.csdn.net/Henjay724/article/details/159276048","published_date":"2026-03-19T08:29:00.000Z","excerpt":""},{"title":"痞子衡嵌入式：如果你在找针对i.MX RT系列的OTA参考设计，可以持续关注Tiny OTA","url":"https://blog.csdn.net/Henjay724/article/details/157154497","published_date":"2026-01-19T13:56:00.000Z","excerpt":""}],
