@@ -54,8 +54,8 @@ Go:
 Python:
   - name: "Python 潮流周刊"
     desc: "Python 潮流周刊精心筛选国内外最值得分享的文章、教程、开源项目、软件工具、播客和视频、热门话题等内容。"
-    published_date: ""
-    latest_post: "[https://github.com/chinesehuazhou/python-weekly](https://github.com/chinesehuazhou/python-weekly)"
+    published_date: "2026-12-24T13:50:22Z"
+    latest_post: "[gpt-instruct：Codex 破甲越狱提示词与测试包](https://t.me/pythontrendingweekly/840)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)"
     link: "[https://github.com/chinesehuazhou/python-weekly](https://github.com/chinesehuazhou/python-weekly)"
 
 
@@ -64,8 +64,8 @@ Python:
 Rust:
   - name: "Rust中文社区新闻"
     desc: "Rust语言中文社区新闻和日报"
-    published_date: ""
-    latest_post: "[https://rustcc.cn/](https://rustcc.cn/)"
+    published_date: "2026-12-23T06:04:00Z"
+    latest_post: "[【Rust日报】2026-12-22 VROOOM - Google 正在开发的 CPU 端 Rust Vulkan 驱动](https://rustcc.cn/article?id=6ed1b8c5-3cfd-4df8-bbeb-1836f4efc351)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)"
     link: "[https://rustcc.cn/](https://rustcc.cn/)"
 
 
@@ -84,8 +84,8 @@ iOS:
 云原生:
   - name: "云原生周刊"
     desc: "云原生周刊"
-    published_date: ""
-    latest_post: "[https://ask.kubesphere.io/forum/t/Cloud-Native-Weekly](https://ask.kubesphere.io/forum/t/Cloud-Native-Weekly)"
+    published_date: "2025-10-30T09:49:33Z"
+    latest_post: "[Fluid 正式入驻青云 KubeSphere Marketplace，共建云原生数据加速新生态](https://blog.csdn.net/zpf17671624050/article/details/154134413)"
     link: "[https://ask.kubesphere.io/forum/t/Cloud-Native-Weekly](https://ask.kubesphere.io/forum/t/Cloud-Native-Weekly)"
 
 
@@ -99,13 +99,13 @@ iOS:
     link: "[https://www.yuque.com/hhhhuazi/gwyv4u/ksbqit](https://www.yuque.com/hhhhuazi/gwyv4u/ksbqit)"
   - name: "PH今日热榜"
     desc: "Product Hunt 今日热榜 - 每日精选 Product Hunt 上最热门的产品"
-    published_date: "2026-12-23T07:00:00Z"
-    latest_post: "[PH今日热榜   2026-12-23](https://decohack.com/producthunt-daily-2026-12-23/)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)"
+    published_date: "2026-12-24T07:00:00Z"
+    latest_post: "[PH今日热榜   2026-12-24](https://decohack.com/producthunt-daily-2026-12-24/)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)"
     link: "[https://decohack.com/category/producthunt/](https://decohack.com/category/producthunt/)"
   - name: "DEX 周刊"
     desc: "一份关于产品、设计、前端、软件等内容的精华资讯邮件周刊。"
-    published_date: "2026-12-18T07:07:34Z"
-    latest_post: "[#376 SkyDive](https://quaily.com/dingyi/p/376)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)"
+    published_date: "2026-12-24T16:55:45Z"
+    latest_post: "[#377 Arc已死](https://quaily.com/dingyi/p/377)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)"
     link: "[https://quaily.com/dingyi](https://quaily.com/dingyi)"
   - name: "体验碎周报"
     desc: "体验碎周报"
@@ -139,8 +139,8 @@ iOS:
     link: "[https://ameow.xyz/categories/weekly](https://ameow.xyz/categories/weekly)"
   - name: "独立开发变现周刊"
     desc: "独立开发变现周刊"
-    published_date: "2026-12-15T00:00:00Z"
-    latest_post: "[独立开发变现周刊（第170期） : 邮件工具2个月收入7773美元](https://www.ezindie.com/weekly/issue-170)"
+    published_date: "2026-12-25T00:00:00Z"
+    latest_post: "[独立开发变现周刊（第171期） : 一句提示生成落地页，月入5万美元](https://www.ezindie.com/weekly/issue-171)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)"
     link: "[https://www.ezindie.com](https://www.ezindie.com)"
   - name: "HelloGitHub 月刊"
     desc: "HelloGitHub 月刊"
@@ -194,8 +194,8 @@ iOS:
 前端:
   - name: "前端食堂技术周刊"
     desc: "前端食堂技术周刊"
-    published_date: "2026-12-18T01:30:23Z"
-    latest_post: "[【开源自荐】ai-panel：开源自托管 AI API 网关 / Token 中转站系统（Go + React，MIT）](https://github.com/Geekhyt/weekly/issues/168)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)"
+    published_date: "2026-12-24T15:11:36Z"
+    latest_post: "[【开源自荐】Word Atlas（词光）：6,239★ CC BY 4.0 插画英语词库 + 免登网页版与原生离线 FSRS-6 iOS App](https://github.com/Geekhyt/weekly/issues/169)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)"
     link: "[https://github.com/Geekhyt/weekly](https://github.com/Geekhyt/weekly)"
   - name: "前端精读周刊"
     desc: "前端精读周刊。帮你理解最前沿、实用的技术。"
@@ -239,8 +239,8 @@ iOS:
     link: "[https://softwaretestingweekly.com/issues](https://softwaretestingweekly.com/issues)"
   - name: "软件测试周刊"
     desc: "软件测试及周边的行业动态，周五发布"
-    published_date: ""
-    latest_post: "[https://www.yuque.com/hixf/testingweekly](https://www.yuque.com/hixf/testingweekly)"
+    published_date: "2023-04-25T00:33:52Z"
+    latest_post: "[软件测试周刊（第103期）：太阳虽好，总要诸君亲自去晒，旁人却替你晒不来。](https://www.yuque.com/hixf/testingweekly/dmo99wugx2gzykdg)"
     link: "[https://www.yuque.com/hixf/testingweekly](https://www.yuque.com/hixf/testingweekly)"
 
 
