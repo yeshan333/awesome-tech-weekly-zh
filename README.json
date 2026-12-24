@@ -70,8 +70,8 @@
             {
                 "name": "Go语言爱好者周刊",
                 "desc": "Go语言爱好者周刊",
-                "published_date": "2026-01-06T01:58:24Z",
-                "latest_post": "[Golang 用不到2000行代码实现一个零拷贝的消息队列](https://studygolang.com/topics/18661)",
+                "published_date": "",
+                "latest_post": "[https://studygolang.com/go/weekly](https://studygolang.com/go/weekly)",
                 "cover_url": "",
                 "cover_urls": [],
                 "issues": [{"title":"Golang 用不到2000行代码实现一个零拷贝的消息队列","url":"https://studygolang.com/topics/18661","published_date":"2026-01-06T01:58:24.000Z","excerpt":"极致性能：明确标注单机 140,000+ msg/s 的吞吐量。 技术亮点： Zero-Copy：强调 Protobuf 二进制直存，消除序列化开销。 Global Signal Hub：介绍基于 PSubscribe 的单连接唤醒引擎，亚…"},{"title":"Go语言爱好者周刊：第 205 期","url":"https://studygolang.com/topics/17049","published_date":"2023-12-17T14:20:36.000Z","excerpt":"这里记录每周值得分享的 Go 语言相关内容，周日发布。本周刊开源（GitHub：polaris1119/golangweekly），欢迎投稿，推荐或自荐文章/软件/资源等，请提交 issue 。 鉴于一些人可能没法坚持把英文文章看完，因此，…"},{"title":"Go语言爱好者周刊：第 204 期","url":"https://studygolang.com/topics/16914","published_date":"2023-11-12T12:52:59.000Z","excerpt":"这里记录每周值得分享的 Go 语言相关内容，周日发布。本周刊开源（GitHub：polaris1119/golangweekly），欢迎投稿，推荐或自荐文章/软件/资源等，请提交 issue 。 鉴于一些人可能没法坚持把英文文章看完，因此，…"},{"title":"Go语言爱好者周刊：第 203 期","url":"https://studygolang.com/topics/16877","published_date":"2023-10-29T13:47:56.000Z","excerpt":"这里记录每周值得分享的 Go 语言相关内容，周日发布。本周刊开源（GitHub：polaris1119/golangweekly），欢迎投稿，推荐或自荐文章/软件/资源等，请提交 issue 。 鉴于一些人可能没法坚持把英文文章看完，因此，…"},{"title":"Go语言爱好者周刊：第 202 期","url":"https://studygolang.com/topics/16850","published_date":"2023-10-22T13:52:21.000Z","excerpt":"这里记录每周值得分享的 Go 语言相关内容，周日发布。本周刊开源（GitHub：polaris1119/golangweekly），欢迎投稿，推荐或自荐文章/软件/资源等，请提交 issue 。 鉴于一些人可能没法坚持把英文文章看完，因此，…"}],
@@ -85,10 +85,10 @@
             {
                 "name": "Python 潮流周刊",
                 "desc": "Python 潮流周刊精心筛选国内外最值得分享的文章、教程、开源项目、软件工具、播客和视频、热门话题等内容。",
-                "published_date": "2026-12-23T11:35:59Z",
-                "latest_post": "[你还应该读 AI 生成的代码吗](https://t.me/pythontrendingweekly/828)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
-                "cover_url": "https://cdn4.telesco.pe/file/kkfRdJcod8njPeIvgEmmpRehV09kO_6UIVp2VIPNDCBN3oWHYn_KigAZuvQO4zUoLtnz_QGlEKCEk2vrI2BGDCQclsgJ-ccp10rgEL4JA_Q1xwBtzY642OwjAuRNyr561NsC7XMy5EYEanfsXtRi3d30d2dLQmU5PNZmeTxAUDTFyd_fil_c9fZooQoGI2oQNQD_Q3rObwYvBSAv8NLpMe56L7LqsJ5XpmbNxHAMTb1YCjgndYcvht1wWG6-_gDVIlP5lGUnbgKD-nekpuc-8yhvxVc2QZ2JtYCnMFa_KtJ_bJ4WednBr0Kx-JylnFhR9qUafkLIJU2MVR-DCUqpOQ.jpg",
-                "cover_urls": ["https://cdn4.telesco.pe/file/kkfRdJcod8njPeIvgEmmpRehV09kO_6UIVp2VIPNDCBN3oWHYn_KigAZuvQO4zUoLtnz_QGlEKCEk2vrI2BGDCQclsgJ-ccp10rgEL4JA_Q1xwBtzY642OwjAuRNyr561NsC7XMy5EYEanfsXtRi3d30d2dLQmU5PNZmeTxAUDTFyd_fil_c9fZooQoGI2oQNQD_Q3rObwYvBSAv8NLpMe56L7LqsJ5XpmbNxHAMTb1YCjgndYcvht1wWG6-_gDVIlP5lGUnbgKD-nekpuc-8yhvxVc2QZ2JtYCnMFa_KtJ_bJ4WednBr0Kx-JylnFhR9qUafkLIJU2MVR-DCUqpOQ.jpg"],
+                "published_date": "",
+                "latest_post": "[https://github.com/chinesehuazhou/python-weekly](https://github.com/chinesehuazhou/python-weekly)",
+                "cover_url": "",
+                "cover_urls": [],
                 "issues": [{"title":"你还应该读 AI 生成的代码吗","url":"https://t.me/pythontrendingweekly/828","published_date":"2026-12-23T11:35:59.000Z","excerpt":"这篇长文用文艺复兴画坊的比喻讨论 AI 智能体写代码时人是否还要读懂代码，提出产物质量等于对问题的理解乘以构建能力，任一为零则全盘归零。文章认为两种未来并存，做够用的原型可以不管代码，但想做出像 Linear 那样打磨多年的产品，理解与动手…"},{"title":"AI 时代为什么还要用开源","url":"https://t.me/pythontrendingweekly/827","published_date":"2026-12-23T11:34:11.000Z","excerpt":"从自建提词器的例子出发回答 AI 时代为何还要开源。商业提词器每月只给十分钟录制额度，用几次提示词就能让 AI 拼出一个凑合能用的本地替代品，自己用完全够。但一旦要发布给别人，边界场景、质量取舍和后续维护都得自己拍板，而采用开源等于买下别人…"},{"title":"Publii：带图形界面的静态站点管理工具","url":"https://t.me/pythontrendingweekly/826","published_date":"2026-12-23T11:33:50.000Z","excerpt":"在 WordPress 漏洞频出的背景下，用带图形管理界面的桌面应用管理并发布静态站点，免去维护公开可访问 CMS 的安全负担。它是 GPLv3 授权的 Electron 应用，由 TidyCustoms 的两名开发者主导，提供块编辑、Ma…"},{"title":"AI 背后的物理技术，从电网到芯片逐层带出处","url":"https://t.me/pythontrendingweekly/825","published_date":"2026-12-23T11:32:10.000Z","excerpt":"把 AI 算力的物理栈逐层建档，从电网、土地、冷却到芯片、机柜、云报价，每条数据都附出处与来源。档案收录 83 座设施、482 个 GPU 集群与 2935 条价格观测，同代 H100 每卡时报价 4.57 至 18.37 美元相差 4 倍…"},{"title":"scikit-learn 核心贡献者访谈：HTML 估计器展示的演变","url":"https://t.me/pythontrendingweekly/824","published_date":"2026-12-23T11:31:54.000Z","excerpt":"一篇 scikit-learn 核心贡献者访谈，讲清 rich HTML estimator display 如何从 1.6 前只展示 pipeline 基本信息，演进到如今在 Jupyter 里点开参数与文档的工具提示、一键复制 fitt…"}],
                 "link": "[https://github.com/chinesehuazhou/python-weekly](https://github.com/chinesehuazhou/python-weekly)"
             }
@@ -100,8 +100,8 @@
             {
                 "name": "Rust中文社区新闻",
                 "desc": "Rust语言中文社区新闻和日报",
-                "published_date": "2026-12-23T06:04:00Z",
-                "latest_post": "[【Rust日报】2026-12-22 VROOOM - Google 正在开发的 CPU 端 Rust Vulkan 驱动](https://rustcc.cn/article?id=6ed1b8c5-3cfd-4df8-bbeb-1836f4efc351)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
+                "published_date": "",
+                "latest_post": "[https://rustcc.cn/](https://rustcc.cn/)",
                 "cover_url": "",
                 "cover_urls": [],
                 "issues": [{"title":"【Rust日报】2026-12-22 VROOOM - Google 正在开发的 CPU 端 Rust Vulkan 驱动","url":"https://rustcc.cn/article?id=6ed1b8c5-3cfd-4df8-bbeb-1836f4efc351","published_date":"2026-12-23T06:04:00.000Z","excerpt":""},{"title":"【Rust日报】2026-12-21 ryft - 在 Rust 里组合自动微分、批处理与即时编译","url":"https://rustcc.cn/article?id=429c0c12-dc2a-4f86-8e95-442f79c56f8c","published_date":"2026-12-23T06:02:00.000Z","excerpt":""},{"title":"【Rust日报】2026-12-20 pgrust - 大量借助 LLM、用 Rust 重新实现 Postgres","url":"https://rustcc.cn/article?id=d6caf05f-4b12-4e72-8664-27f29609f604","published_date":"2026-12-23T06:01:00.000Z","excerpt":""},{"title":"【Rust日报】2026-12-18 Rattle - 把正确性证明做到可执行文件字节的类 Rust 语言","url":"https://rustcc.cn/article?id=b068171e-5179-46c9-b456-7f4b94de9275","published_date":"2026-12-23T05:57:00.000Z","excerpt":""},{"title":"【Rust日报】2026-12-17 anthropic - Claude 官方 Rust SDK 进入公开测试","url":"https://rustcc.cn/article?id=bdbef7e9-aede-4051-acac-5cc8a82c3181","published_date":"2026-12-23T05:54:00.000Z","excerpt":""}],
@@ -130,8 +130,8 @@
             {
                 "name": "云原生周刊",
                 "desc": "云原生周刊",
-                "published_date": "2025-10-30T09:49:33Z",
-                "latest_post": "[Fluid 正式入驻青云 KubeSphere Marketplace，共建云原生数据加速新生态](https://blog.csdn.net/zpf17671624050/article/details/154134413)",
+                "published_date": "",
+                "latest_post": "[https://ask.kubesphere.io/forum/t/Cloud-Native-Weekly](https://ask.kubesphere.io/forum/t/Cloud-Native-Weekly)",
                 "cover_url": "",
                 "cover_urls": [],
                 "issues": [{"title":"Fluid 正式入驻青云 KubeSphere Marketplace，共建云原生数据加速新生态","url":"https://blog.csdn.net/zpf17671624050/article/details/154134413","published_date":"2025-10-30T09:49:33.000Z","excerpt":""},{"title":"云原生周刊：Helm 十年，成就 Kubernetes 的生态中枢","url":"https://blog.csdn.net/zpf17671624050/article/details/153693899","published_date":"2025-10-21T09:04:56.000Z","excerpt":""},{"title":"HolmesGPT 正式上线 丨 KubeSphere 助力云原生智能排障新体验","url":"https://blog.csdn.net/zpf17671624050/article/details/153412099","published_date":"2025-10-16T08:59:38.000Z","excerpt":""},{"title":"云原生周刊：K8s 故障排查秘籍","url":"https://blog.csdn.net/zpf17671624050/article/details/152130810","published_date":"2025-09-26T09:39:06.000Z","excerpt":"云原生热点 Perses v0.52.0 发布 Perses 是一个面向可观测性（observability）的开源仪表盘 / 可视化工具，作为 CNCF 的 Sandbox 级别项目。 近日，Perses 宣布了其 0.52.0 版本的发…"},{"title":"KubeSphere 社区版即将发布：开启云原生新篇章","url":"https://blog.csdn.net/zpf17671624050/article/details/152039962","published_date":"2025-09-24T06:41:05.000Z","excerpt":""}],
@@ -175,11 +175,11 @@
             {
                 "name": "体验碎周报",
                 "desc": "体验碎周报",
-                "published_date": "2026-12-07T13:09:04Z",
-                "latest_post": "[体验碎周报第300期(2026.12.7)](https://www.ftium4.com/ux-weekly-300.html)",
-                "cover_url": "https://www.ftium4.com/attachments/%E4%BD%93%E9%AA%8C%E7%A2%8E%E5%91%A8%E6%8A%A5/ux-weekly-300-cover-v3.jpg",
-                "cover_urls": ["https://www.ftium4.com/attachments/%E4%BD%93%E9%AA%8C%E7%A2%8E%E5%91%A8%E6%8A%A5/ux-weekly-300-cover-v3.jpg"],
-                "issues": [{"title":"体验碎周报第300期(2026.12.7)","url":"https://www.ftium4.com/ux-weekly-300.html","published_date":"2026-12-07T13:09:04.000Z","excerpt":"系统的知识来源于对碎片的整理和思考，为了更好地输出系统知识，记录本周我发现的体验设计和思考，为构建系统知识做准备。"},{"title":"体验碎周报第299期(2026.11.30)","url":"https://www.ftium4.com/ux-weekly-299.html","published_date":"2026-11-29T17:22:16.000Z","excerpt":"系统的知识来源于对碎片的整理和思考，为了更好地输出系统知识，记录本周我发现的体验设计和思考，为构建系统知识做准备。"},{"title":"体验碎周报第298期(2026.11.23)","url":"https://www.ftium4.com/ux-weekly-298.html","published_date":"2026-11-23T04:03:00.000Z","excerpt":"系统的知识来源于对碎片的整理和思考，为了更好地输出系统知识，记录本周我发现的体验设计和思考，为构建系统知识做准备。"},{"title":"体验碎周报第297期(2026.11.9)","url":"https://www.ftium4.com/ux-weekly-297.html","published_date":"2026-11-09T04:39:58.000Z","excerpt":"系统的知识来源于对碎片的整理和思考，为了更好地输出系统知识，记录本周我发现的体验设计和思考，为构建系统知识做准备。"},{"title":"体验碎周报第296期(2026.10.26)","url":"https://www.ftium4.com/ux-weekly-296.html","published_date":"2026-10-26T01:24:58.000Z","excerpt":"系统的知识来源于对碎片的整理和思考，为了更好地输出系统知识，记录本周我发现的体验设计和思考，为构建系统知识做准备。"}],
+                "published_date": "2026-12-21T13:34:03Z",
+                "latest_post": "[体验碎周报第301期(2026.12.21)](https://www.ftium4.com/ux-weekly-301.html)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
+                "cover_url": "https://www.ftium4.com/attachments/%E4%BD%93%E9%AA%8C%E7%A2%8E%E5%91%A8%E6%8A%A5/ux-weekly-301-cover.jpg",
+                "cover_urls": ["https://www.ftium4.com/attachments/%E4%BD%93%E9%AA%8C%E7%A2%8E%E5%91%A8%E6%8A%A5/ux-weekly-301-cover.jpg"],
+                "issues": [{"title":"体验碎周报第301期(2026.12.21)","url":"https://www.ftium4.com/ux-weekly-301.html","published_date":"2026-12-21T13:34:03.000Z","excerpt":"系统的知识来源于对碎片的整理和思考，为了更好地输出系统知识，记录本周我发现的体验设计和思考，为构建系统知识做准备。"},{"title":"体验碎周报第300期(2026.12.7)","url":"https://www.ftium4.com/ux-weekly-300.html","published_date":"2026-12-07T13:09:04.000Z","excerpt":"系统的知识来源于对碎片的整理和思考，为了更好地输出系统知识，记录本周我发现的体验设计和思考，为构建系统知识做准备。"},{"title":"体验碎周报第299期(2026.11.30)","url":"https://www.ftium4.com/ux-weekly-299.html","published_date":"2026-11-29T17:22:16.000Z","excerpt":"系统的知识来源于对碎片的整理和思考，为了更好地输出系统知识，记录本周我发现的体验设计和思考，为构建系统知识做准备。"},{"title":"体验碎周报第298期(2026.11.23)","url":"https://www.ftium4.com/ux-weekly-298.html","published_date":"2026-11-23T04:03:00.000Z","excerpt":"系统的知识来源于对碎片的整理和思考，为了更好地输出系统知识，记录本周我发现的体验设计和思考，为构建系统知识做准备。"},{"title":"体验碎周报第297期(2026.11.9)","url":"https://www.ftium4.com/ux-weekly-297.html","published_date":"2026-11-09T04:39:58.000Z","excerpt":"系统的知识来源于对碎片的整理和思考，为了更好地输出系统知识，记录本周我发现的体验设计和思考，为构建系统知识做准备。"}],
                 "link": "[https://www.ftium4.com/categories/体验碎周报/](https://www.ftium4.com/categories/%E4%BD%93%E9%AA%8C%E7%A2%8E%E5%91%A8%E6%8A%A5/)"
             },
             {
@@ -389,7 +389,7 @@
                 "latest_post": "[痞子衡嵌入式：如果你嫌MCU板卡工厂验收测试麻烦，不妨试试FATestSuite](https://blog.csdn.net/Henjay724/article/details/163578601)",
                 "cover_url": "",
                 "cover_urls": [],
-                "issues": [{"title":"痞子衡嵌入式：如果你嫌MCU板卡工厂验收测试麻烦，不妨试试FATestSuite","url":"https://blog.csdn.net/Henjay724/article/details/163578601","published_date":"2026-08-07T07:15:00.000Z","excerpt":""},{"title":"痞子衡嵌入式：大话双核i.MXRT1180之XIP应用里借助MU实现可靠Flash IAP的方法","url":"https://blog.csdn.net/Henjay724/article/details/160290493","published_date":"2026-04-17T14:21:00.000Z","excerpt":""},{"title":"痞子衡嵌入式：大话双核i.MXRT1180之XIP应用里实现可靠Flash IAP的方法","url":"https://blog.csdn.net/Henjay724/article/details/160262916","published_date":"2026-04-17T14:20:00.000Z","excerpt":""},{"title":"痞子衡嵌入式：turbo-spiboot - 一种基于MCUBoot协议的二级SPI加载APP提速方案","url":"https://blog.csdn.net/Henjay724/article/details/159276048","published_date":"2026-03-19T08:29:00.000Z","excerpt":""},{"title":"痞子衡嵌入式：如果你在找针对i.MX RT系列的OTA参考设计，可以持续关注Tiny OTA","url":"https://blog.csdn.net/Henjay724/article/details/157154497","published_date":"2026-01-19T13:56:00.000Z","excerpt":""}],
+                "issues": [{"title":"痞子衡嵌入式：如果你嫌MCU板卡工厂验收测试麻烦，不妨试试FATestSuite","url":"https://blog.csdn.net/Henjay724/article/details/163578601","published_date":"2026-08-07T07:15:00.000Z","excerpt":""},{"title":"痞子衡嵌入式：大话双核i.MXRT1180之XIP应用里借助MU实现可靠Flash IAP的方法","url":"https://blog.csdn.net/Henjay724/article/details/160290493","published_date":"2026-04-17T14:21:00.000Z","excerpt":"大家好，我是痞子衡，是正经搞技术的痞子。今天痞子衡给大家介绍的是双核i.MXRT1180下XIP应用里实现可靠Flash IAP的方法。 近期有一个 RT1180 客户在咨询关于双核应用下 Flash IAP 实现的问题，其应用场景是：主核…"},{"title":"痞子衡嵌入式：大话双核i.MXRT1180之XIP应用里实现可靠Flash IAP的方法","url":"https://blog.csdn.net/Henjay724/article/details/160262916","published_date":"2026-04-17T14:20:00.000Z","excerpt":"大家好，我是痞子衡，是正经搞技术的痞子。今天痞子衡给大家介绍的是双核i.MXRT1180下XIP应用里实现可靠Flash IAP的方法。 近期有一个 RT1180 客户在咨询关于双核应用下 Flash IAP 实现的问题，其应用场景是：主核…"},{"title":"痞子衡嵌入式：turbo-spiboot - 一种基于MCUBoot协议的二级SPI加载APP提速方案","url":"https://blog.csdn.net/Henjay724/article/details/159276048","published_date":"2026-03-19T08:29:00.000Z","excerpt":""},{"title":"痞子衡嵌入式：如果你在找针对i.MX RT系列的OTA参考设计，可以持续关注Tiny OTA","url":"https://blog.csdn.net/Henjay724/article/details/157154497","published_date":"2026-01-19T13:56:00.000Z","excerpt":""}],
                 "link": "[https://blog.csdn.net/Henjay724/article](https://blog.csdn.net/Henjay724/article)"
             }
         ]
