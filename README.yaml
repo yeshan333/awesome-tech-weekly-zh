@@ -179,8 +179,8 @@ iOS:
     link: "[https://echosoar.github.io/weekly/](https://echosoar.github.io/weekly/)"
   - name: "科技爱好者周刊"
     desc: "阮一峰的科技爱好者周刊"
-    published_date: "2026-12-18T00:12:18Z"
-    latest_post: "[科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)"
+    published_date: "2026-12-25T00:21:46Z"
+    latest_post: "[科技爱好者周刊（第 425 期）：数学末日](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)"
     link: "[https://www.ruanyifeng.com/blog/](https://www.ruanyifeng.com/blog/)"
   - name: "肖恩技术周刊"
     desc: "记录有价值的技术内容，对周内阅读的技术内容精品进行总结"
@@ -249,7 +249,7 @@ iOS:
 运维:
   - name: "eryajf 的运维技术周刊"
     desc: "周刊内容以运维技术和 Go 语言周边为主"
-    published_date: "2026-11-26T15:37:01Z"
-    latest_post: "[学习周刊-总第291期-2026年第48周](https://wiki.eryajf.net/pages/fe434c/)"
+    published_date: "2026-12-24T14:18:35Z"
+    latest_post: "[学习周刊-总第293期-2026年第50周](https://wiki.eryajf.net/pages/102f96/)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)"
     link: "[https://github.com/eryajf/learning-weekly](https://github.com/eryajf/learning-weekly)"
 
