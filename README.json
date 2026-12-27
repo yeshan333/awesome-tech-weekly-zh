@@ -70,8 +70,8 @@
             {
                 "name": "Go语言爱好者周刊",
                 "desc": "Go语言爱好者周刊",
-                "published_date": "",
-                "latest_post": "[https://studygolang.com/go/weekly](https://studygolang.com/go/weekly)",
+                "published_date": "2026-01-06T01:58:24Z",
+                "latest_post": "[Golang 用不到2000行代码实现一个零拷贝的消息队列](https://studygolang.com/topics/18661)",
                 "cover_url": "",
                 "cover_urls": [],
                 "issues": [{"title":"Golang 用不到2000行代码实现一个零拷贝的消息队列","url":"https://studygolang.com/topics/18661","published_date":"2026-01-06T01:58:24.000Z","excerpt":"极致性能：明确标注单机 140,000+ msg/s 的吞吐量。 技术亮点： Zero-Copy：强调 Protobuf 二进制直存，消除序列化开销。 Global Signal Hub：介绍基于 PSubscribe 的单连接唤醒引擎，亚…"},{"title":"Go语言爱好者周刊：第 205 期","url":"https://studygolang.com/topics/17049","published_date":"2023-12-17T14:20:36.000Z","excerpt":"这里记录每周值得分享的 Go 语言相关内容，周日发布。本周刊开源（GitHub：polaris1119/golangweekly），欢迎投稿，推荐或自荐文章/软件/资源等，请提交 issue 。 鉴于一些人可能没法坚持把英文文章看完，因此，…"},{"title":"Go语言爱好者周刊：第 204 期","url":"https://studygolang.com/topics/16914","published_date":"2023-11-12T12:52:59.000Z","excerpt":"这里记录每周值得分享的 Go 语言相关内容，周日发布。本周刊开源（GitHub：polaris1119/golangweekly），欢迎投稿，推荐或自荐文章/软件/资源等，请提交 issue 。 鉴于一些人可能没法坚持把英文文章看完，因此，…"},{"title":"Go语言爱好者周刊：第 203 期","url":"https://studygolang.com/topics/16877","published_date":"2023-10-29T13:47:56.000Z","excerpt":"这里记录每周值得分享的 Go 语言相关内容，周日发布。本周刊开源（GitHub：polaris1119/golangweekly），欢迎投稿，推荐或自荐文章/软件/资源等，请提交 issue 。 鉴于一些人可能没法坚持把英文文章看完，因此，…"},{"title":"Go语言爱好者周刊：第 202 期","url":"https://studygolang.com/topics/16850","published_date":"2023-10-22T13:52:21.000Z","excerpt":"这里记录每周值得分享的 Go 语言相关内容，周日发布。本周刊开源（GitHub：polaris1119/golangweekly），欢迎投稿，推荐或自荐文章/软件/资源等，请提交 issue 。 鉴于一些人可能没法坚持把英文文章看完，因此，…"}],
@@ -100,8 +100,8 @@
             {
                 "name": "Rust中文社区新闻",
                 "desc": "Rust语言中文社区新闻和日报",
-                "published_date": "",
-                "latest_post": "[https://rustcc.cn/](https://rustcc.cn/)",
+                "published_date": "2026-12-25T06:46:00Z",
+                "latest_post": "[【Rust日报】2026-12-24 Rattle - Anthropic 的类 Rust 语言虽有已验证解析器，规格仍有三处偏差](https://rustcc.cn/article?id=19ffddee-231a-448f-af58-5a20183b62c6)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
                 "cover_url": "",
                 "cover_urls": [],
                 "issues": [{"title":"【Rust日报】2026-12-24 Rattle - Anthropic 的类 Rust 语言虽有已验证解析器，规格仍有三处偏差","url":"https://rustcc.cn/article?id=19ffddee-231a-448f-af58-5a20183b62c6","published_date":"2026-12-25T06:46:00.000Z","excerpt":""},{"title":"【Rust日报】2026-12-22 VROOOM - Google 正在开发的 CPU 端 Rust Vulkan 驱动","url":"https://rustcc.cn/article?id=6ed1b8c5-3cfd-4df8-bbeb-1836f4efc351","published_date":"2026-12-23T06:04:00.000Z","excerpt":""},{"title":"【Rust日报】2026-12-21 ryft - 在 Rust 里组合自动微分、批处理与即时编译","url":"https://rustcc.cn/article?id=429c0c12-dc2a-4f86-8e95-442f79c56f8c","published_date":"2026-12-23T06:02:00.000Z","excerpt":""},{"title":"【Rust日报】2026-12-20 pgrust - 大量借助 LLM、用 Rust 重新实现 Postgres","url":"https://rustcc.cn/article?id=d6caf05f-4b12-4e72-8664-27f29609f604","published_date":"2026-12-23T06:01:00.000Z","excerpt":""},{"title":"【Rust日报】2026-12-18 Rattle - 把正确性证明做到可执行文件字节的类 Rust 语言","url":"https://rustcc.cn/article?id=b068171e-5179-46c9-b456-7f4b94de9275","published_date":"2026-12-23T05:57:00.000Z","excerpt":""}],
@@ -130,11 +130,11 @@
             {
                 "name": "云原生周刊",
                 "desc": "云原生周刊",
-                "published_date": "",
-                "latest_post": "[https://ask.kubesphere.io/forum/t/Cloud-Native-Weekly](https://ask.kubesphere.io/forum/t/Cloud-Native-Weekly)",
+                "published_date": "2025-10-30T09:49:33Z",
+                "latest_post": "[Fluid 正式入驻青云 KubeSphere Marketplace，共建云原生数据加速新生态](https://blog.csdn.net/zpf17671624050/article/details/154134413)",
                 "cover_url": "",
                 "cover_urls": [],
-                "issues": [{"title":"Fluid 正式入驻青云 KubeSphere Marketplace，共建云原生数据加速新生态","url":"https://blog.csdn.net/zpf17671624050/article/details/154134413","published_date":"2025-10-30T09:49:33.000Z","excerpt":""},{"title":"云原生周刊：Helm 十年，成就 Kubernetes 的生态中枢","url":"https://blog.csdn.net/zpf17671624050/article/details/153693899","published_date":"2025-10-21T09:04:56.000Z","excerpt":""},{"title":"HolmesGPT 正式上线 丨 KubeSphere 助力云原生智能排障新体验","url":"https://blog.csdn.net/zpf17671624050/article/details/153412099","published_date":"2025-10-16T08:59:38.000Z","excerpt":""},{"title":"云原生周刊：K8s 故障排查秘籍","url":"https://blog.csdn.net/zpf17671624050/article/details/152130810","published_date":"2025-09-26T09:39:06.000Z","excerpt":""},{"title":"KubeSphere 社区版即将发布：开启云原生新篇章","url":"https://blog.csdn.net/zpf17671624050/article/details/152039962","published_date":"2025-09-24T06:41:05.000Z","excerpt":"各位社区朋友，大家好。最近 KubeSphere 社区版的消息引发了不少讨论。KubeSphere 社区版即将于国庆后和大家见面。今天，我们想先向大家介绍一下 KubeSphere 社区版。 为什么推出社区版 云原生技术发展至今，Kuber…"}],
+                "issues": [{"title":"Fluid 正式入驻青云 KubeSphere Marketplace，共建云原生数据加速新生态","url":"https://blog.csdn.net/zpf17671624050/article/details/154134413","published_date":"2025-10-30T09:49:33.000Z","excerpt":""},{"title":"云原生周刊：Helm 十年，成就 Kubernetes 的生态中枢","url":"https://blog.csdn.net/zpf17671624050/article/details/153693899","published_date":"2025-10-21T09:04:56.000Z","excerpt":""},{"title":"HolmesGPT 正式上线 丨 KubeSphere 助力云原生智能排障新体验","url":"https://blog.csdn.net/zpf17671624050/article/details/153412099","published_date":"2025-10-16T08:59:38.000Z","excerpt":"在云原生环境中，排障往往像一场侦探游戏。日志、监控、事件、配置……每个线索都藏着真相，但分析起来耗时又费脑。 现在，HolmesGPT 来了——一个基于大语言模型（LLM）的智能排障助手。它能理解上下文、自动分析问题、给出修复建议，让排障这…"},{"title":"云原生周刊：K8s 故障排查秘籍","url":"https://blog.csdn.net/zpf17671624050/article/details/152130810","published_date":"2025-09-26T09:39:06.000Z","excerpt":""},{"title":"KubeSphere 社区版即将发布：开启云原生新篇章","url":"https://blog.csdn.net/zpf17671624050/article/details/152039962","published_date":"2025-09-24T06:41:05.000Z","excerpt":""}],
                 "link": "[https://ask.kubesphere.io/forum/t/Cloud-Native-Weekly](https://ask.kubesphere.io/forum/t/Cloud-Native-Weekly)"
             }
         ]
@@ -260,11 +260,11 @@
             {
                 "name": "Hacker News 每日摘要",
                 "desc": "Hacker News 每日摘要",
-                "published_date": "2026-12-26T23:10:46Z",
-                "latest_post": "[2026-12-27 Hacker News Top Stories](https://supertechfans.com/cn/post/2026-12-27-HackerNews/)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
+                "published_date": "2026-12-27T23:10:10Z",
+                "latest_post": "[2026-12-28 Hacker News Top Stories](https://supertechfans.com/cn/post/2026-12-28-HackerNews/)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
                 "cover_url": "",
                 "cover_urls": [],
-                "issues": [{"title":"2026-12-27 Hacker News Top Stories","url":"https://supertechfans.com/cn/post/2026-12-27-HackerNews/","published_date":"2026-12-26T23:10:46.000Z","excerpt":"# Freenet 发布 1.0，承诺已部署的应用合约将继续兼容，网络扩容后的表现仍待验证。 HN 用户 thelamer 认为小众社区里潜在用户都忙着自制工具，提议让参与者把部分 AI 用量投给共同项目。 Broadcasts 开发者称借…"},{"title":"2026-12-26 Hacker News Top Stories","url":"https://supertechfans.com/cn/post/2026-12-26-HackerNews/","published_date":"2026-12-25T23:10:00.000Z","excerpt":"# Fang Wu 称，团队抽查 Proteo-R2 的训练样本时发现，Claude Opus 删去了完整蛋白质序列，却没有提示数据发生了变化。 开发者 kyzo 称，Opus 5.6 在项目文档里另列反对意见，还把未经同意的业务规则写进了…"},{"title":"2026-12-25 Hacker News Top Stories","url":"https://supertechfans.com/cn/post/2026-12-25-HackerNews/","published_date":"2026-12-24T23:09:15.000Z","excerpt":"# Shellvetica 利用 TrueType 字形排版模拟类 Unix 命令行，用户在文档里改写早先的命令，后面的输出也会跟着变。 Offlimits 和 The Firewall 申请的临时禁令获准，阿姆斯特丹地方法院要求 Meta…"},{"title":"2026-12-24 Hacker News Top Stories","url":"https://supertechfans.com/cn/post/2026-12-24-HackerNews/","published_date":"2026-12-23T23:10:08.000Z","excerpt":"# SpaceX 在星舰第 16 次试飞中部署了 24 颗第三代星链卫星，并首次在同一次任务中用塔架接回助推器和飞船。 开发者 cik 称 Claude 的多个模型都拒绝协助对自研协议和电路板做模糊测试，他因此开始考虑开放权重模型。 HN …"},{"title":"2026-12-23 Hacker News Top Stories","url":"https://supertechfans.com/cn/post/2026-12-23-HackerNews/","published_date":"2026-12-22T23:09:48.000Z","excerpt":"# Isaacus 的研究者称 Claude 拒绝编写分词器，其他用户用 Opus 5.6 测试时，有人复现了拒答，也有人拿到了代码。 Comentr 站长 Ian 称 Claude 要求他取得 Defense Access 才能完成自家网…"}],
+                "issues": [{"title":"2026-12-28 Hacker News Top Stories","url":"https://supertechfans.com/cn/post/2026-12-28-HackerNews/","published_date":"2026-12-27T23:10:10.000Z","excerpt":"# Epoch AI 比较自 2024 年初以来的综合评测纪录，发现能装进 48GB MacBook Pro 的开放权重模型平均晚 11.2 个月达到此前的前沿水平。 Josh Strange 以自己的浏览器助手拒绝在亚马逊比价为例，质疑模…"},{"title":"2026-12-27 Hacker News Top Stories","url":"https://supertechfans.com/cn/post/2026-12-27-HackerNews/","published_date":"2026-12-26T23:10:46.000Z","excerpt":"# Freenet 发布 1.0，承诺已部署的应用合约将继续兼容，网络扩容后的表现仍待验证。 HN 用户 thelamer 认为小众社区里潜在用户都忙着自制工具，提议让参与者把部分 AI 用量投给共同项目。 Broadcasts 开发者称借…"},{"title":"2026-12-26 Hacker News Top Stories","url":"https://supertechfans.com/cn/post/2026-12-26-HackerNews/","published_date":"2026-12-25T23:10:00.000Z","excerpt":"# Fang Wu 称，团队抽查 Proteo-R2 的训练样本时发现，Claude Opus 删去了完整蛋白质序列，却没有提示数据发生了变化。 开发者 kyzo 称，Opus 5.6 在项目文档里另列反对意见，还把未经同意的业务规则写进了…"},{"title":"2026-12-25 Hacker News Top Stories","url":"https://supertechfans.com/cn/post/2026-12-25-HackerNews/","published_date":"2026-12-24T23:09:15.000Z","excerpt":"# Shellvetica 利用 TrueType 字形排版模拟类 Unix 命令行，用户在文档里改写早先的命令，后面的输出也会跟着变。 Offlimits 和 The Firewall 申请的临时禁令获准，阿姆斯特丹地方法院要求 Meta…"},{"title":"2026-12-24 Hacker News Top Stories","url":"https://supertechfans.com/cn/post/2026-12-24-HackerNews/","published_date":"2026-12-23T23:10:08.000Z","excerpt":"# SpaceX 在星舰第 16 次试飞中部署了 24 颗第三代星链卫星，并首次在同一次任务中用塔架接回助推器和飞船。 开发者 cik 称 Claude 的多个模型都拒绝协助对自研协议和电路板做模糊测试，他因此开始考虑开放权重模型。 HN …"}],
                 "link": "[https://supertechfans.com/cn](https://supertechfans.com/cn)"
             },
             {
@@ -335,8 +335,8 @@
             {
                 "name": "前端食堂技术周刊",
                 "desc": "前端食堂技术周刊",
-                "published_date": "",
-                "latest_post": "[https://github.com/Geekhyt/weekly](https://github.com/Geekhyt/weekly)",
+                "published_date": "2026-12-24T15:11:36Z",
+                "latest_post": "[【开源自荐】Word Atlas（词光）：6,239★ CC BY 4.0 插画英语词库 + 免登网页版与原生离线 FSRS-6 iOS App](https://github.com/Geekhyt/weekly/issues/169)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
                 "cover_url": "",
                 "cover_urls": [],
                 "issues": [{"title":"【开源自荐】Word Atlas（词光）：6,239★ CC BY 4.0 插画英语词库 + 免登网页版与原生离线 FSRS-6 iOS App","url":"https://github.com/Geekhyt/weekly/issues/169","published_date":"2026-12-24T15:11:36.000Z","excerpt":"祝站长与各位读者平安夜安康、圣诞快乐！🎄 自荐一个开源数据 + 本地优先 iOS 学习工具 Word Atlas（词光）： 开源仓库（6,239+ ★ / 1,306+ Forks，MIT 代码 + CC BY 4.0 数据）：https:…"},{"title":"【开源自荐】ai-panel：开源自托管 AI API 网关 / Token 中转站系统（Go + React，MIT）","url":"https://github.com/Geekhyt/weekly/issues/168","published_date":"2026-12-18T01:30:23.000Z","excerpt":"项目名称：ai-panel（开源自托管 AI API 网关 / Token 中转站系统） 项目地址： https://github.com/ai-dashboad/ai-panel 官网： https://ai.dtok.io 文档： ht…"},{"title":"【工具自荐】Whizi，一个订阅使用 GPT、Claude、Gemini 等 280+ 个 AI 模型","url":"https://github.com/Geekhyt/weekly/issues/166","published_date":"2026-11-29T21:05:21.000Z","excerpt":"名称：Whizi 网址：https://whizi.io/ 一句话介绍：一个订阅使用 GPT、Claude、Gemini、Grok、DeepSeek 等 280+ 个 AI 模型，对话中可随时切换模型。 主要功能： 280+ 个模型放在同一…"},{"title":"【工具自荐】StagePeek：201 座全球演唱会场馆 2D 选座图与 3D 舞台视角模拟器","url":"https://github.com/Geekhyt/weekly/issues/165","published_date":"2026-11-26T21:39:41.000Z","excerpt":"项目名称 StagePeek — 201 座全球演唱会场馆 2D 选座图与 3D 舞台视角模拟器 官网：https://stagepeek.live 中文版入口：https://stagepeek.live/zh-CN/ 可嵌入 3D 预览…"},{"title":"【开源自荐】QuotaPanel：基于 Wails 的 AI 订阅额度管理桌面工具，支持 16 种额度来源、数据全部本地","url":"https://github.com/Geekhyt/weekly/issues/163","published_date":"2026-10-31T02:37:56.000Z","excerpt":"项目名称 QuotaPanel —— 一款开源的桌面端 AI 订阅额度管理工具，基于 Go + Wails + Vue3 开发，支持 macOS / Windows / Linux。 开源仓库：https://github.com/open…"}],
@@ -385,8 +385,8 @@
             {
                 "name": "《痞子衡嵌入式半月刊》",
                 "desc": "《痞子衡嵌入式半月刊》 ",
-                "published_date": "",
-                "latest_post": "[https://blog.csdn.net/Henjay724/article](https://blog.csdn.net/Henjay724/article)",
+                "published_date": "2026-08-07T07:15:00Z",
+                "latest_post": "[痞子衡嵌入式：如果你嫌MCU板卡工厂验收测试麻烦，不妨试试FATestSuite](https://blog.csdn.net/Henjay724/article/details/163578601)",
                 "cover_url": "",
                 "cover_urls": [],
                 "issues": [{"title":"痞子衡嵌入式：如果你嫌MCU板卡工厂验收测试麻烦，不妨试试FATestSuite","url":"https://blog.csdn.net/Henjay724/article/details/163578601","published_date":"2026-08-07T07:15:00.000Z","excerpt":""},{"title":"痞子衡嵌入式：大话双核i.MXRT1180之XIP应用里借助MU实现可靠Flash IAP的方法","url":"https://blog.csdn.net/Henjay724/article/details/160290493","published_date":"2026-04-17T14:21:00.000Z","excerpt":""},{"title":"痞子衡嵌入式：大话双核i.MXRT1180之XIP应用里实现可靠Flash IAP的方法","url":"https://blog.csdn.net/Henjay724/article/details/160262916","published_date":"2026-04-17T14:20:00.000Z","excerpt":""},{"title":"痞子衡嵌入式：turbo-spiboot - 一种基于MCUBoot协议的二级SPI加载APP提速方案","url":"https://blog.csdn.net/Henjay724/article/details/159276048","published_date":"2026-03-19T08:29:00.000Z","excerpt":""},{"title":"痞子衡嵌入式：如果你在找针对i.MX RT系列的OTA参考设计，可以持续关注Tiny OTA","url":"https://blog.csdn.net/Henjay724/article/details/157154497","published_date":"2026-01-19T13:56:00.000Z","excerpt":""}],
