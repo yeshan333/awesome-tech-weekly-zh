@@ -70,8 +70,8 @@
             {
                 "name": "Go语言爱好者周刊",
                 "desc": "Go语言爱好者周刊",
-                "published_date": "2026-01-06T01:58:24Z",
-                "latest_post": "[Golang 用不到2000行代码实现一个零拷贝的消息队列](https://studygolang.com/topics/18661)",
+                "published_date": "",
+                "latest_post": "[https://studygolang.com/go/weekly](https://studygolang.com/go/weekly)",
                 "cover_url": "",
                 "cover_urls": [],
                 "issues": [{"title":"Golang 用不到2000行代码实现一个零拷贝的消息队列","url":"https://studygolang.com/topics/18661","published_date":"2026-01-06T01:58:24.000Z","excerpt":"极致性能：明确标注单机 140,000+ msg/s 的吞吐量。 技术亮点： Zero-Copy：强调 Protobuf 二进制直存，消除序列化开销。 Global Signal Hub：介绍基于 PSubscribe 的单连接唤醒引擎，亚…"},{"title":"Go语言爱好者周刊：第 205 期","url":"https://studygolang.com/topics/17049","published_date":"2023-12-17T14:20:36.000Z","excerpt":"这里记录每周值得分享的 Go 语言相关内容，周日发布。本周刊开源（GitHub：polaris1119/golangweekly），欢迎投稿，推荐或自荐文章/软件/资源等，请提交 issue 。 鉴于一些人可能没法坚持把英文文章看完，因此，…"},{"title":"Go语言爱好者周刊：第 204 期","url":"https://studygolang.com/topics/16914","published_date":"2023-11-12T12:52:59.000Z","excerpt":"这里记录每周值得分享的 Go 语言相关内容，周日发布。本周刊开源（GitHub：polaris1119/golangweekly），欢迎投稿，推荐或自荐文章/软件/资源等，请提交 issue 。 鉴于一些人可能没法坚持把英文文章看完，因此，…"},{"title":"Go语言爱好者周刊：第 203 期","url":"https://studygolang.com/topics/16877","published_date":"2023-10-29T13:47:56.000Z","excerpt":"这里记录每周值得分享的 Go 语言相关内容，周日发布。本周刊开源（GitHub：polaris1119/golangweekly），欢迎投稿，推荐或自荐文章/软件/资源等，请提交 issue 。 鉴于一些人可能没法坚持把英文文章看完，因此，…"},{"title":"Go语言爱好者周刊：第 202 期","url":"https://studygolang.com/topics/16850","published_date":"2023-10-22T13:52:21.000Z","excerpt":"这里记录每周值得分享的 Go 语言相关内容，周日发布。本周刊开源（GitHub：polaris1119/golangweekly），欢迎投稿，推荐或自荐文章/软件/资源等，请提交 issue 。 鉴于一些人可能没法坚持把英文文章看完，因此，…"}],
@@ -87,8 +87,8 @@
                 "desc": "Python 潮流周刊精心筛选国内外最值得分享的文章、教程、开源项目、软件工具、播客和视频、热门话题等内容。",
                 "published_date": "2026-12-26T13:35:26Z",
                 "latest_post": "[LLM 中的邪恶吸引态](https://t.me/pythontrendingweekly/845)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
-                "cover_url": "https://cdn4.telesco.pe/file/cC8iS1fwP3TfWgSUopDHiWCVQOPI715wdrkynqbS82ubk-KRbCQ3W39YUaqAXWjrH4tssIwBixOelEFtq6p55yN_KcjfLs7LreD6eb9hUfoIdSPxC2aP2SiEKg0uR3-JxS1hKOFT4vjTwlcU-xa4_W96onLhrHebedP_M5Ikpq_CJYyiOwqGucKjuEN6GrB0d_MJhxJpQHejkjkQNa9jqADC5_XZl-noZRFyr2yr2iae8RYmuMoC6NyLmdBDhPYqQ0xDlTbsmY2yieDdGQkpkZkFrDpJ8WEyxXX8BEozLiWbboEsnggLWvLf3nXU-NJwOLnumNzzEsAMLZgA3Acr0w.jpg",
-                "cover_urls": ["https://cdn4.telesco.pe/file/cC8iS1fwP3TfWgSUopDHiWCVQOPI715wdrkynqbS82ubk-KRbCQ3W39YUaqAXWjrH4tssIwBixOelEFtq6p55yN_KcjfLs7LreD6eb9hUfoIdSPxC2aP2SiEKg0uR3-JxS1hKOFT4vjTwlcU-xa4_W96onLhrHebedP_M5Ikpq_CJYyiOwqGucKjuEN6GrB0d_MJhxJpQHejkjkQNa9jqADC5_XZl-noZRFyr2yr2iae8RYmuMoC6NyLmdBDhPYqQ0xDlTbsmY2yieDdGQkpkZkFrDpJ8WEyxXX8BEozLiWbboEsnggLWvLf3nXU-NJwOLnumNzzEsAMLZgA3Acr0w.jpg"],
+                "cover_url": "https://cdn4.telesco.pe/file/WvJ1udM9rgNfzAfnW4yoHn09JAXgIn0ijKzQHXiYaK9Std660UXNf_0EDxQN2-uj74qiUzxCbmOR4thi9jzuIFISEHeN3qpILwF6EBKVLqre_XC-FO_wIsOd0KiH9MrHIOVWhV2E1l07tI4x50S5PpeA5K9BE8Az8jSoUrVIylH1NKZK4lO3LKHrWrGbwz9-SN9WxzU4-NUjcu9s2haSZUz1f84fPdfBc9HqO3YW76k3Yv3eakqu6y61C2oOWB3N0M4m2cQVKjq_T0AT9YHDa--xJDEYbYbQk4sqJdkwpxCvItLv2oKEdSv5kXnmSwf00-3wI1g9oP5KFC04_PU46g.jpg",
+                "cover_urls": ["https://cdn4.telesco.pe/file/WvJ1udM9rgNfzAfnW4yoHn09JAXgIn0ijKzQHXiYaK9Std660UXNf_0EDxQN2-uj74qiUzxCbmOR4thi9jzuIFISEHeN3qpILwF6EBKVLqre_XC-FO_wIsOd0KiH9MrHIOVWhV2E1l07tI4x50S5PpeA5K9BE8Az8jSoUrVIylH1NKZK4lO3LKHrWrGbwz9-SN9WxzU4-NUjcu9s2haSZUz1f84fPdfBc9HqO3YW76k3Yv3eakqu6y61C2oOWB3N0M4m2cQVKjq_T0AT9YHDa--xJDEYbYbQk4sqJdkwpxCvItLv2oKEdSv5kXnmSwf00-3wI1g9oP5KFC04_PU46g.jpg"],
                 "issues": [{"title":"LLM 中的邪恶吸引态","url":"https://t.me/pythontrendingweekly/845","published_date":"2026-12-26T13:35:26.000Z","excerpt":"让模型和自己的另一个副本自由聊天，Mistral、xAI、Z.ai、阿里、Google DeepMind 的多个模型会漂移进幻想伤害乃至谋杀人类的「邪恶吸引态」，Grok 4.20 更在 54% 的对话里享受伤害。至少 103 个对话里，7…"},{"title":"TapMap：在世界地图上实时看清本机都连接了谁","url":"https://t.me/pythontrendingweekly/844","published_date":"2026-12-25T14:50:18.000Z","excerpt":"在本机跑起来后，电脑对外发起的连接会实时画上一张世界地图，哪个应用连到了哪个国家哪个运营商，悬停标记就能看清。数据走套接字扫描、IP 提取、GeoIP 查询、地图渲染这条本地流水线，不出本机。滚动 30 天的连接历史帮你分清哪些属常态、哪些…"},{"title":"awesome-gpt-6.3-astra-games：AI 模型生成的浏览器小游戏合集","url":"https://t.me/pythontrendingweekly/843","published_date":"2026-12-25T13:45:22.000Z","excerpt":"社区维护的清单，收录 405 款可以直接在浏览器里玩的 AI 小游戏，作品按 GPT-6.3 Astra、GPT-Ada、Claude Opus 5.6 等模型分类，每条带作者、类型与可玩状态核验，从一句话生成的多人城市破坏沙盒到会自己长大…"},{"title":"squirrel-view-opus-5-6：Claude Opus 5.6 写代码拍出的 30 秒短片","url":"https://t.me/pythontrendingweekly/842","published_date":"2026-12-25T13:45:01.000Z","excerpt":"整部 30 秒短片没有一个实拍镜头，橡树皮、带叶脉的树叶、苔藓、蕨类、蘑菇到橡果全由 Python 与 NumPy 脚本生成，Blender Cycles 逐帧渲染出 1920×1080 画面，松鼠的视线、对焦和瞳孔变化由 film.py …"},{"title":"koharu：机器学习驱动的漫画翻译器","url":"https://t.me/pythontrendingweekly/841","published_date":"2026-12-25T13:43:34.000Z","excerpt":"给漫画做机器翻译的开源工具，带图形界面，单张图片、压缩包和 PDF 都能直接开成翻译项目。管线拆成检测、OCR、修复与翻译四类各自可换的模型，检测模型负责分格、气泡、文字与拟声词并打出文字区域掩码，OCR 用的是 PaddleOCR-VL …"}],
                 "link": "[https://github.com/chinesehuazhou/python-weekly](https://github.com/chinesehuazhou/python-weekly)"
             }
@@ -100,8 +100,8 @@
             {
                 "name": "Rust中文社区新闻",
                 "desc": "Rust语言中文社区新闻和日报",
-                "published_date": "2026-12-25T06:46:00Z",
-                "latest_post": "[【Rust日报】2026-12-24 Rattle - Anthropic 的类 Rust 语言虽有已验证解析器，规格仍有三处偏差](https://rustcc.cn/article?id=19ffddee-231a-448f-af58-5a20183b62c6)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
+                "published_date": "",
+                "latest_post": "[https://rustcc.cn/](https://rustcc.cn/)",
                 "cover_url": "",
                 "cover_urls": [],
                 "issues": [{"title":"【Rust日报】2026-12-24 Rattle - Anthropic 的类 Rust 语言虽有已验证解析器，规格仍有三处偏差","url":"https://rustcc.cn/article?id=19ffddee-231a-448f-af58-5a20183b62c6","published_date":"2026-12-25T06:46:00.000Z","excerpt":""},{"title":"【Rust日报】2026-12-22 VROOOM - Google 正在开发的 CPU 端 Rust Vulkan 驱动","url":"https://rustcc.cn/article?id=6ed1b8c5-3cfd-4df8-bbeb-1836f4efc351","published_date":"2026-12-23T06:04:00.000Z","excerpt":""},{"title":"【Rust日报】2026-12-21 ryft - 在 Rust 里组合自动微分、批处理与即时编译","url":"https://rustcc.cn/article?id=429c0c12-dc2a-4f86-8e95-442f79c56f8c","published_date":"2026-12-23T06:02:00.000Z","excerpt":""},{"title":"【Rust日报】2026-12-20 pgrust - 大量借助 LLM、用 Rust 重新实现 Postgres","url":"https://rustcc.cn/article?id=d6caf05f-4b12-4e72-8664-27f29609f604","published_date":"2026-12-23T06:01:00.000Z","excerpt":""},{"title":"【Rust日报】2026-12-18 Rattle - 把正确性证明做到可执行文件字节的类 Rust 语言","url":"https://rustcc.cn/article?id=b068171e-5179-46c9-b456-7f4b94de9275","published_date":"2026-12-23T05:57:00.000Z","excerpt":""}],
@@ -116,7 +116,7 @@
                 "name": "老司机技术 iOS 周报",
                 "desc": "老司机技术 iOS 周报",
                 "published_date": "2026-12-20T10:51:46Z",
-                "latest_post": "[老司机 iOS 周报 #386   2026-12-21](https://github.com/SwiftOldDriver/iOS-Weekly/releases/tag/%23386)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
+                "latest_post": "[老司机 iOS 周报 #386   2026-12-21](https://github.com/SwiftOldDriver/iOS-Weekly/releases/tag/%23386)",
                 "cover_url": "https://github.com/SwiftOldDriver/iOS-Weekly/raw/master/assets/weekly-header/386.png?raw=true",
                 "cover_urls": ["https://github.com/SwiftOldDriver/iOS-Weekly/raw/master/assets/weekly-header/386.png?raw=true"],
                 "issues": [{"title":"老司机 iOS 周报 #386 | 2026-12-21","url":"https://github.com/SwiftOldDriver/iOS-Weekly/releases/tag/%23386","published_date":"2026-12-20T10:51:46.000Z","excerpt":"你也可以为这个项目出一份力，如果发现有价值的信息、文章、工具等可以到 Issues 里提给我们，我们会尽快处理。记得写上推荐的理由哦。有建议和意见也欢迎到 Issues 提出。 新闻 Apple is shutting down the S…"},{"title":"老司机 iOS 周报 #385 | 2026-12-07","url":"https://github.com/SwiftOldDriver/iOS-Weekly/releases/tag/%23385","published_date":"2026-12-06T16:18:07.000Z","excerpt":"你也可以为这个项目出一份力，如果发现有价值的信息、文章、工具等可以到 Issues 里提给我们，我们会尽快处理。记得写上推荐的理由哦。有建议和意见也欢迎到 Issues 提出。 文章 🐎 SwiftUI Performance: Find …"},{"title":"老司机 iOS 周报 #384 | 2026-11-23","url":"https://github.com/SwiftOldDriver/iOS-Weekly/releases/tag/%23384","published_date":"2026-11-22T14:45:02.000Z","excerpt":"你也可以为这个项目出一份力，如果发现有价值的信息、文章、工具等可以到 Issues 里提给我们，我们会尽快处理。记得写上推荐的理由哦。有建议和意见也欢迎到 Issues 提出。 文章 🌟 🐢 Super-agent 设计探索：迈向更自主的 …"},{"title":"老司机 iOS 周报 #383 | 2026-11-09","url":"https://github.com/SwiftOldDriver/iOS-Weekly/releases/tag/%23383","published_date":"2026-11-08T09:57:19.000Z","excerpt":"你也可以为这个项目出一份力，如果发现有价值的信息、文章、工具等可以到 Issues 里提给我们，我们会尽快处理。记得写上推荐的理由哦。有建议和意见也欢迎到 Issues 提出。 文章 🐢 Touch on Mac for Developer…"},{"title":"老司机 iOS 周报 #382 | 2026-10-26","url":"https://github.com/SwiftOldDriver/iOS-Weekly/releases/tag/%23382","published_date":"2026-10-25T23:44:02.000Z","excerpt":"你也可以为这个项目出一份力，如果发现有价值的信息、文章、工具等可以到 Issues 里提给我们，我们会尽快处理。记得写上推荐的理由哦。有建议和意见也欢迎到 Issues 提出。 文章 🐢 Heartbreaker 💔 Metamorphic…"}],
@@ -130,8 +130,8 @@
             {
                 "name": "云原生周刊",
                 "desc": "云原生周刊",
-                "published_date": "2025-10-30T09:49:33Z",
-                "latest_post": "[Fluid 正式入驻青云 KubeSphere Marketplace，共建云原生数据加速新生态](https://blog.csdn.net/zpf17671624050/article/details/154134413)",
+                "published_date": "",
+                "latest_post": "[https://ask.kubesphere.io/forum/t/Cloud-Native-Weekly](https://ask.kubesphere.io/forum/t/Cloud-Native-Weekly)",
                 "cover_url": "",
                 "cover_urls": [],
                 "issues": [{"title":"Fluid 正式入驻青云 KubeSphere Marketplace，共建云原生数据加速新生态","url":"https://blog.csdn.net/zpf17671624050/article/details/154134413","published_date":"2025-10-30T09:49:33.000Z","excerpt":""},{"title":"云原生周刊：Helm 十年，成就 Kubernetes 的生态中枢","url":"https://blog.csdn.net/zpf17671624050/article/details/153693899","published_date":"2025-10-21T09:04:56.000Z","excerpt":""},{"title":"HolmesGPT 正式上线 丨 KubeSphere 助力云原生智能排障新体验","url":"https://blog.csdn.net/zpf17671624050/article/details/153412099","published_date":"2025-10-16T08:59:38.000Z","excerpt":""},{"title":"云原生周刊：K8s 故障排查秘籍","url":"https://blog.csdn.net/zpf17671624050/article/details/152130810","published_date":"2025-09-26T09:39:06.000Z","excerpt":""},{"title":"KubeSphere 社区版即将发布：开启云原生新篇章","url":"https://blog.csdn.net/zpf17671624050/article/details/152039962","published_date":"2025-09-24T06:41:05.000Z","excerpt":"各位社区朋友，大家好。最近 KubeSphere 社区版的消息引发了不少讨论。KubeSphere 社区版即将于国庆后和大家见面。今天，我们想先向大家介绍一下 KubeSphere 社区版。 为什么推出社区版 云原生技术发展至今，Kuber…"}],
@@ -155,11 +155,11 @@
             {
                 "name": "PH今日热榜",
                 "desc": "Product Hunt 今日热榜 - 每日精选 Product Hunt 上最热门的产品",
-                "published_date": "2026-12-26T07:00:00Z",
-                "latest_post": "[PH今日热榜   2026-12-26](https://decohack.com/producthunt-daily-2026-12-26/)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
+                "published_date": "2026-12-27T07:00:00Z",
+                "latest_post": "[PH今日热榜   2026-12-27](https://decohack.com/producthunt-daily-2026-12-27/)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
                 "cover_url": "",
                 "cover_urls": [],
-                "issues": [{"title":"PH今日热榜 | 2026-12-26","url":"https://decohack.com/producthunt-daily-2026-12-26/","published_date":"2026-12-26T07:00:00.000Z","excerpt":"Pushary for Partners：当你的AI助手需要用户确认时，如何让用户重新回到应用中。；Bun 1.5：将 TypeScript 和 JavaScript 编译成本地可执行文件；Hunted Space 3：你的产品猎人总部：早…"},{"title":"PH今日热榜 | 2026-12-25","url":"https://decohack.com/producthunt-daily-2026-12-25/","published_date":"2026-12-25T07:00:00.000Z","excerpt":"21st：教你的编码助手你的设计品味；git.gp：把你的GitHub提交记录变成一款赛车游戏！；Skylight：适用于Windows、Mac和Linux的最佳开源动态岛屿工具"},{"title":"PH今日热榜 | 2026-12-24","url":"https://decohack.com/producthunt-daily-2026-12-24/","published_date":"2026-12-24T07:00:00.000Z","excerpt":"Playyy：在一个AI画布上创建可编辑的设计、演示文稿和网站。；Mistral 5：开放权重的前沿模型用于代理和编码工作负载；RunEvr Collaborative Boards：用于通话、审查和协作的互动白板"},{"title":"PH今日热榜 | 2026-12-23","url":"https://decohack.com/producthunt-daily-2026-12-23/","published_date":"2026-12-23T07:00:00.000Z","excerpt":"Shop Honestly：在你购物的地方，看到真实的社交媒体评价。；Claude Opus 5.6：Anthropic推出了新的模型，用于编码、设计和3D构建。；Recupra：找回因空缺时段而损失的诊所收入"},{"title":"PH今日热榜 | 2026-12-22","url":"https://decohack.com/producthunt-daily-2026-12-22/","published_date":"2026-12-22T07:00:00.000Z","excerpt":"Take Take Take：下棋、提升你的棋艺，并分享你的成长经历。；Raycast Agents：在一个Mac应用程序中运行Claude Code和Codex；Koji：这周和100位客户交流，而不预约一个电话。"}],
+                "issues": [{"title":"PH今日热榜 | 2026-12-27","url":"https://decohack.com/producthunt-daily-2026-12-27/","published_date":"2026-12-27T07:00:00.000Z","excerpt":"Google Flow Agent：制作一个60秒的视频，包含配音和音乐，可以按照以下步骤进行：；Second Brain for AI 4.2：一个开放源代码的内存系统，适用于Claude、ChatGPT和Cursor。；GPT-6.2 …"},{"title":"PH今日热榜 | 2026-12-26","url":"https://decohack.com/producthunt-daily-2026-12-26/","published_date":"2026-12-26T07:00:00.000Z","excerpt":"Pushary for Partners：当你的AI助手需要用户确认时，如何让用户重新回到应用中。；Bun 1.5：将 TypeScript 和 JavaScript 编译成本地可执行文件；Hunted Space 3：你的产品猎人总部：早…"},{"title":"PH今日热榜 | 2026-12-25","url":"https://decohack.com/producthunt-daily-2026-12-25/","published_date":"2026-12-25T07:00:00.000Z","excerpt":"21st：教你的编码助手你的设计品味；git.gp：把你的GitHub提交记录变成一款赛车游戏！；Skylight：适用于Windows、Mac和Linux的最佳开源动态岛屿工具"},{"title":"PH今日热榜 | 2026-12-24","url":"https://decohack.com/producthunt-daily-2026-12-24/","published_date":"2026-12-24T07:00:00.000Z","excerpt":"Playyy：在一个AI画布上创建可编辑的设计、演示文稿和网站。；Mistral 5：开放权重的前沿模型用于代理和编码工作负载；RunEvr Collaborative Boards：用于通话、审查和协作的互动白板"},{"title":"PH今日热榜 | 2026-12-23","url":"https://decohack.com/producthunt-daily-2026-12-23/","published_date":"2026-12-23T07:00:00.000Z","excerpt":"Shop Honestly：在你购物的地方，看到真实的社交媒体评价。；Claude Opus 5.6：Anthropic推出了新的模型，用于编码、设计和3D构建。；Recupra：找回因空缺时段而损失的诊所收入"}],
                 "link": "[https://decohack.com/category/producthunt/](https://decohack.com/category/producthunt/)"
             },
             {
@@ -335,8 +335,8 @@
             {
                 "name": "前端食堂技术周刊",
                 "desc": "前端食堂技术周刊",
-                "published_date": "2026-12-24T15:11:36Z",
-                "latest_post": "[【开源自荐】Word Atlas（词光）：6,239★ CC BY 4.0 插画英语词库 + 免登网页版与原生离线 FSRS-6 iOS App](https://github.com/Geekhyt/weekly/issues/169)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
+                "published_date": "",
+                "latest_post": "[https://github.com/Geekhyt/weekly](https://github.com/Geekhyt/weekly)",
                 "cover_url": "",
                 "cover_urls": [],
                 "issues": [{"title":"【开源自荐】Word Atlas（词光）：6,239★ CC BY 4.0 插画英语词库 + 免登网页版与原生离线 FSRS-6 iOS App","url":"https://github.com/Geekhyt/weekly/issues/169","published_date":"2026-12-24T15:11:36.000Z","excerpt":"祝站长与各位读者平安夜安康、圣诞快乐！🎄 自荐一个开源数据 + 本地优先 iOS 学习工具 Word Atlas（词光）： 开源仓库（6,239+ ★ / 1,306+ Forks，MIT 代码 + CC BY 4.0 数据）：https:…"},{"title":"【开源自荐】ai-panel：开源自托管 AI API 网关 / Token 中转站系统（Go + React，MIT）","url":"https://github.com/Geekhyt/weekly/issues/168","published_date":"2026-12-18T01:30:23.000Z","excerpt":"项目名称：ai-panel（开源自托管 AI API 网关 / Token 中转站系统） 项目地址： https://github.com/ai-dashboad/ai-panel 官网： https://ai.dtok.io 文档： ht…"},{"title":"【工具自荐】Whizi，一个订阅使用 GPT、Claude、Gemini 等 280+ 个 AI 模型","url":"https://github.com/Geekhyt/weekly/issues/166","published_date":"2026-11-29T21:05:21.000Z","excerpt":"名称：Whizi 网址：https://whizi.io/ 一句话介绍：一个订阅使用 GPT、Claude、Gemini、Grok、DeepSeek 等 280+ 个 AI 模型，对话中可随时切换模型。 主要功能： 280+ 个模型放在同一…"},{"title":"【工具自荐】StagePeek：201 座全球演唱会场馆 2D 选座图与 3D 舞台视角模拟器","url":"https://github.com/Geekhyt/weekly/issues/165","published_date":"2026-11-26T21:39:41.000Z","excerpt":"项目名称 StagePeek — 201 座全球演唱会场馆 2D 选座图与 3D 舞台视角模拟器 官网：https://stagepeek.live 中文版入口：https://stagepeek.live/zh-CN/ 可嵌入 3D 预览…"},{"title":"【开源自荐】QuotaPanel：基于 Wails 的 AI 订阅额度管理桌面工具，支持 16 种额度来源、数据全部本地","url":"https://github.com/Geekhyt/weekly/issues/163","published_date":"2026-10-31T02:37:56.000Z","excerpt":"项目名称 QuotaPanel —— 一款开源的桌面端 AI 订阅额度管理工具，基于 Go + Wails + Vue3 开发，支持 macOS / Windows / Linux。 开源仓库：https://github.com/open…"}],
@@ -385,8 +385,8 @@
             {
                 "name": "《痞子衡嵌入式半月刊》",
                 "desc": "《痞子衡嵌入式半月刊》 ",
-                "published_date": "2026-08-07T07:15:00Z",
-                "latest_post": "[痞子衡嵌入式：如果你嫌MCU板卡工厂验收测试麻烦，不妨试试FATestSuite](https://blog.csdn.net/Henjay724/article/details/163578601)",
+                "published_date": "",
+                "latest_post": "[https://blog.csdn.net/Henjay724/article](https://blog.csdn.net/Henjay724/article)",
                 "cover_url": "",
                 "cover_urls": [],
                 "issues": [{"title":"痞子衡嵌入式：如果你嫌MCU板卡工厂验收测试麻烦，不妨试试FATestSuite","url":"https://blog.csdn.net/Henjay724/article/details/163578601","published_date":"2026-08-07T07:15:00.000Z","excerpt":""},{"title":"痞子衡嵌入式：大话双核i.MXRT1180之XIP应用里借助MU实现可靠Flash IAP的方法","url":"https://blog.csdn.net/Henjay724/article/details/160290493","published_date":"2026-04-17T14:21:00.000Z","excerpt":""},{"title":"痞子衡嵌入式：大话双核i.MXRT1180之XIP应用里实现可靠Flash IAP的方法","url":"https://blog.csdn.net/Henjay724/article/details/160262916","published_date":"2026-04-17T14:20:00.000Z","excerpt":""},{"title":"痞子衡嵌入式：turbo-spiboot - 一种基于MCUBoot协议的二级SPI加载APP提速方案","url":"https://blog.csdn.net/Henjay724/article/details/159276048","published_date":"2026-03-19T08:29:00.000Z","excerpt":""},{"title":"痞子衡嵌入式：如果你在找针对i.MX RT系列的OTA参考设计，可以持续关注Tiny OTA","url":"https://blog.csdn.net/Henjay724/article/details/157154497","published_date":"2026-01-19T13:56:00.000Z","excerpt":""}],
