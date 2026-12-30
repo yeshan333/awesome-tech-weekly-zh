@@ -9,8 +9,8 @@ AI:
     link: "[https://modelwatch.dev](https://modelwatch.dev)"
   - name: "AIGC Weekly"
     desc: "每周一更新，主要介绍上周AIGC领域发布的一些产品以及值得关注的研究成果"
-    published_date: "2026-12-22T16:15:33Z"
-    latest_post: "[AIGC Weekly #202](https://quaily.com/op7418/p/aigc-weekly-dcmxvlma)"
+    published_date: "2026-12-30T06:25:29Z"
+    latest_post: "[AIGC Weekly #203](https://quaily.com/op7418/p/aigc-weekly-n98mgtri)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)"
     link: "[https://quail.ink/op7418](https://quail.ink/op7418)"
   - name: "无限自然"
     desc: "《无限自然》对优质信息源/AI自动化提效有足够的好奇心，关注AIGC对产品设计的影响。通过逐步建立良好的系统，无限接近自然的状态。"
@@ -44,8 +44,8 @@ Elixir:
 Go:
   - name: "Go语言爱好者周刊"
     desc: "Go语言爱好者周刊"
-    published_date: ""
-    latest_post: "[https://studygolang.com/go/weekly](https://studygolang.com/go/weekly)"
+    published_date: "2026-01-06T01:58:24Z"
+    latest_post: "[Golang 用不到2000行代码实现一个零拷贝的消息队列](https://studygolang.com/topics/18661)"
     link: "[https://studygolang.com/go/weekly](https://studygolang.com/go/weekly)"
 
 
@@ -54,8 +54,8 @@ Go:
 Python:
   - name: "Python 潮流周刊"
     desc: "Python 潮流周刊精心筛选国内外最值得分享的文章、教程、开源项目、软件工具、播客和视频、热门话题等内容。"
-    published_date: "2026-12-30T00:00:38Z"
-    latest_post: "[最近一周里，AI 圈发生了什么？答案是丰富多彩！下面几份周刊为你梳理了一遍，角度各不相同，祝你阅读愉快～](https://t.me/pythontrendingweekly/851)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)"
+    published_date: "2026-12-30T12:19:13Z"
+    latest_post: "[Pagekin：书童 AI 小说写作软件](https://t.me/pythontrendingweekly/861)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)"
     link: "[https://github.com/chinesehuazhou/python-weekly](https://github.com/chinesehuazhou/python-weekly)"
 
 
@@ -99,8 +99,8 @@ iOS:
     link: "[https://www.yuque.com/hhhhuazi/gwyv4u/ksbqit](https://www.yuque.com/hhhhuazi/gwyv4u/ksbqit)"
   - name: "PH今日热榜"
     desc: "Product Hunt 今日热榜 - 每日精选 Product Hunt 上最热门的产品"
-    published_date: "2026-12-29T07:00:00Z"
-    latest_post: "[PH今日热榜   2026-12-29](https://decohack.com/producthunt-daily-2026-12-29/)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)"
+    published_date: "2026-12-30T07:00:00Z"
+    latest_post: "[PH今日热榜   2026-12-30](https://decohack.com/producthunt-daily-2026-12-30/)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)"
     link: "[https://decohack.com/category/producthunt/](https://decohack.com/category/producthunt/)"
   - name: "DEX 周刊"
     desc: "一份关于产品、设计、前端、软件等内容的精华资讯邮件周刊。"
@@ -139,8 +139,8 @@ iOS:
     link: "[https://ameow.xyz/categories/weekly](https://ameow.xyz/categories/weekly)"
   - name: "独立开发变现周刊"
     desc: "独立开发变现周刊"
-    published_date: "2026-12-25T00:00:00Z"
-    latest_post: "[独立开发变现周刊（第171期） : 一句提示生成落地页，月入5万美元](https://www.ezindie.com/weekly/issue-171)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)"
+    published_date: "2026-12-30T00:00:00Z"
+    latest_post: "[独立开发变现周刊（第172期） : 一款关键词工具，收入接近3万美元](https://www.ezindie.com/weekly/issue-172)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)"
     link: "[https://www.ezindie.com](https://www.ezindie.com)"
   - name: "HelloGitHub 月刊"
     desc: "HelloGitHub 月刊"
