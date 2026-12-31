@@ -85,10 +85,10 @@
             {
                 "name": "Python 潮流周刊",
                 "desc": "Python 潮流周刊精心筛选国内外最值得分享的文章、教程、开源项目、软件工具、播客和视频、热门话题等内容。",
-                "published_date": "2026-12-30T12:19:13Z",
-                "latest_post": "[Pagekin：书童 AI 小说写作软件](https://t.me/pythontrendingweekly/861)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
-                "cover_url": "https://cdn4.telesco.pe/file/bZ1Zvu6U5dM9nSvsF8EEzTfmzsrddtZErqr6nP8hEYTT_Oa_unGQ2NpObgdPucs_xplbFeHvYR_r5UCuVnFw6FvmXv9ByBm4dKpG4_A3fb5vOyatfazG6tETXVgnt0tn9d5pgqg56cXYuzZzTrnaye8GqtWPTd5JqjthcFqbA0rYwv0ynelRVoT2VYzXe7CTXFQaBVr7oKMRN8B_mc2KFe8b57IkpYsBenWVRz3n1JoW0uUXXkGZBD6XecNW1FQLUimeTxda7zis-67ztTDvsqPmqsMxxubr94lSbps9lQFNyYFHKOKqeeavEqMAmSTJvVDD266ApMEC7MfKQk00Bw.jpg",
-                "cover_urls": ["https://cdn4.telesco.pe/file/bZ1Zvu6U5dM9nSvsF8EEzTfmzsrddtZErqr6nP8hEYTT_Oa_unGQ2NpObgdPucs_xplbFeHvYR_r5UCuVnFw6FvmXv9ByBm4dKpG4_A3fb5vOyatfazG6tETXVgnt0tn9d5pgqg56cXYuzZzTrnaye8GqtWPTd5JqjthcFqbA0rYwv0ynelRVoT2VYzXe7CTXFQaBVr7oKMRN8B_mc2KFe8b57IkpYsBenWVRz3n1JoW0uUXXkGZBD6XecNW1FQLUimeTxda7zis-67ztTDvsqPmqsMxxubr94lSbps9lQFNyYFHKOKqeeavEqMAmSTJvVDD266ApMEC7MfKQk00Bw.jpg"],
+                "published_date": "",
+                "latest_post": "[https://github.com/chinesehuazhou/python-weekly](https://github.com/chinesehuazhou/python-weekly)",
+                "cover_url": "",
+                "cover_urls": [],
                 "issues": [{"title":"Pagekin：书童 AI 小说写作软件","url":"https://t.me/pythontrendingweekly/861","published_date":"2026-12-30T12:19:13.000Z","excerpt":"专为长篇小说和网文连载做的桌面写作软件，用章节蓝图、人物时间线和伏笔追踪把几十万字的设定与进度串起来，续写、审稿、修稿都在同一套结构里完成。作品只存在本机，模型由自己配置，标签里点名了 DeepSeek，适合在意稿件隐私的长篇作者。（sta…"},{"title":"stem-fission：音乐音源分离新模型","url":"https://t.me/pythontrendingweekly/860","published_date":"2026-12-30T12:15:59.000Z","excerpt":"Meta 开源的音乐音源分离模型，输入一首歌就能拆出人声、鼓、贝斯和其他乐器四条音轨，仓库简介称其达到当前最优水平，采用 MIT 许可，在 Hacker News 的 Show HN 亮相。上一代知名分离模型 Demucs 同样出自 Met…"},{"title":"StarDive：原生语音桌面 AI 智能体","url":"https://t.me/pythontrendingweekly/859","published_date":"2026-12-30T12:15:40.000Z","excerpt":"在 macOS 与 Windows 上用语音和屏幕操作电脑的原生智能体，后台模式通过辅助功能接口动手、鼠标仍归用户，需要时再切到前台接管真实键鼠，连按两次 Esc 随时中止任务与语音传输。支持 BYOK、Ollama 本地模型与 MCP，可…"},{"title":"kalino：10 MB 开源桌面语音智能体","url":"https://t.me/pythontrendingweekly/858","published_date":"2026-12-30T12:05:32.000Z","excerpt":"对着电脑说话，它就会在你的应用里点击、打字、打开东西，对标 OpenAI 的 Skydive，整包只有约 10 MB。全双工语音识别始终在本机跑，对话中途改需求会立刻重新规划，后端模型可在 ChatGPT、Claude、DeepSeek 与…"},{"title":"nb3-pixel-craft：不会画画也能做像素游戏","url":"https://t.me/pythontrendingweekly/857","published_date":"2026-12-30T12:03:28.000Z","excerpt":"装进 Claude Code、Cursor、Codex 等 AI 智能体后，丢一张照片、一幅画或一句话，就能生成每个动作里长相一致的像素角色和会动的宠物、场景，不会画画也能给独立游戏凑齐 2D 素材。它靠 12 套风格起步模板和 CC0 的…"}],
                 "link": "[https://github.com/chinesehuazhou/python-weekly](https://github.com/chinesehuazhou/python-weekly)"
             }
@@ -130,10 +130,10 @@
             {
                 "name": "云原生周刊",
                 "desc": "云原生周刊",
-                "published_date": "2025-10-30T09:49:33Z",
-                "latest_post": "[Fluid 正式入驻青云 KubeSphere Marketplace，共建云原生数据加速新生态](https://blog.csdn.net/zpf17671624050/article/details/154134413)",
-                "cover_url": "https://i-blog.csdnimg.cn/img_convert/ba69103d11fbe407c473e4fd01d48425.png",
-                "cover_urls": ["https://i-blog.csdnimg.cn/img_convert/ba69103d11fbe407c473e4fd01d48425.png","https://i-blog.csdnimg.cn/img_convert/8b66cab127a68433572244eecd0eaa8a.png","https://i-blog.csdnimg.cn/img_convert/23ee26108c3488bf5a0d72a98ea7f5af.png","https://i-blog.csdnimg.cn/img_convert/0b309062c0401d882b259cd634f7aa84.png"],
+                "published_date": "",
+                "latest_post": "[https://ask.kubesphere.io/forum/t/Cloud-Native-Weekly](https://ask.kubesphere.io/forum/t/Cloud-Native-Weekly)",
+                "cover_url": "",
+                "cover_urls": [],
                 "issues": [{"title":"Fluid 正式入驻青云 KubeSphere Marketplace，共建云原生数据加速新生态","url":"https://blog.csdn.net/zpf17671624050/article/details/154134413","published_date":"2025-10-30T09:49:33.000Z","excerpt":"随着企业数字化转型的深入推进，云原生架构 已成为现代应用构建的主流选择。 在大数据处理、AI 大模型训推等业务场景中，如何实现高效弹性数据资源管理与调度，已成为云原生落地的关键挑战之一。 近日，云原生数据编排与加速平台 Fluid 正式入驻…"},{"title":"云原生周刊：Helm 十年，成就 Kubernetes 的生态中枢","url":"https://blog.csdn.net/zpf17671624050/article/details/153693899","published_date":"2025-10-21T09:04:56.000Z","excerpt":"云原生热点 Helm 十年，成就 Kubernetes 的生态中枢 Helm 项目起源于 2015 年 Kubernetes 1.1 发布后的一次黑客松，其首个提交标志着一个包管理工具的诞生。随着时间推移，Helm 从早期的 “helm-c…"},{"title":"HolmesGPT 正式上线 丨 KubeSphere 助力云原生智能排障新体验","url":"https://blog.csdn.net/zpf17671624050/article/details/153412099","published_date":"2025-10-16T08:59:38.000Z","excerpt":""},{"title":"云原生周刊：K8s 故障排查秘籍","url":"https://blog.csdn.net/zpf17671624050/article/details/152130810","published_date":"2025-09-26T09:39:06.000Z","excerpt":"云原生热点 Perses v0.52.0 发布 Perses 是一个面向可观测性（observability）的开源仪表盘 / 可视化工具，作为 CNCF 的 Sandbox 级别项目。 近日，Perses 宣布了其 0.52.0 版本的发…"},{"title":"KubeSphere 社区版即将发布：开启云原生新篇章","url":"https://blog.csdn.net/zpf17671624050/article/details/152039962","published_date":"2025-09-24T06:41:05.000Z","excerpt":"各位社区朋友，大家好。最近 KubeSphere 社区版的消息引发了不少讨论。KubeSphere 社区版即将于国庆后和大家见面。今天，我们想先向大家介绍一下 KubeSphere 社区版。 为什么推出社区版 云原生技术发展至今，Kuber…"}],
                 "link": "[https://ask.kubesphere.io/forum/t/Cloud-Native-Weekly](https://ask.kubesphere.io/forum/t/Cloud-Native-Weekly)"
             }
@@ -175,11 +175,11 @@
             {
                 "name": "体验碎周报",
                 "desc": "体验碎周报",
-                "published_date": "2026-12-21T13:34:03Z",
-                "latest_post": "[体验碎周报第301期(2026.12.21)](https://www.ftium4.com/ux-weekly-301.html)",
-                "cover_url": "https://www.ftium4.com/attachments/%E4%BD%93%E9%AA%8C%E7%A2%8E%E5%91%A8%E6%8A%A5/ux-weekly-301-cover.jpg",
-                "cover_urls": ["https://www.ftium4.com/attachments/%E4%BD%93%E9%AA%8C%E7%A2%8E%E5%91%A8%E6%8A%A5/ux-weekly-301-cover.jpg"],
-                "issues": [{"title":"体验碎周报第301期(2026.12.21)","url":"https://www.ftium4.com/ux-weekly-301.html","published_date":"2026-12-21T13:34:03.000Z","excerpt":"系统的知识来源于对碎片的整理和思考，为了更好地输出系统知识，记录本周我发现的体验设计和思考，为构建系统知识做准备。"},{"title":"体验碎周报第300期(2026.12.7)","url":"https://www.ftium4.com/ux-weekly-300.html","published_date":"2026-12-07T13:09:04.000Z","excerpt":"系统的知识来源于对碎片的整理和思考，为了更好地输出系统知识，记录本周我发现的体验设计和思考，为构建系统知识做准备。"},{"title":"体验碎周报第299期(2026.11.30)","url":"https://www.ftium4.com/ux-weekly-299.html","published_date":"2026-11-29T17:22:16.000Z","excerpt":"系统的知识来源于对碎片的整理和思考，为了更好地输出系统知识，记录本周我发现的体验设计和思考，为构建系统知识做准备。"},{"title":"体验碎周报第298期(2026.11.23)","url":"https://www.ftium4.com/ux-weekly-298.html","published_date":"2026-11-23T04:03:00.000Z","excerpt":"系统的知识来源于对碎片的整理和思考，为了更好地输出系统知识，记录本周我发现的体验设计和思考，为构建系统知识做准备。"},{"title":"体验碎周报第297期(2026.11.9)","url":"https://www.ftium4.com/ux-weekly-297.html","published_date":"2026-11-09T04:39:58.000Z","excerpt":"系统的知识来源于对碎片的整理和思考，为了更好地输出系统知识，记录本周我发现的体验设计和思考，为构建系统知识做准备。"}],
+                "published_date": "2026-12-28T02:01:24Z",
+                "latest_post": "[体验碎周报第302期(2026.12.28)](https://www.ftium4.com/ux-weekly-302.html)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
+                "cover_url": "https://www.ftium4.com/attachments/%E4%BD%93%E9%AA%8C%E7%A2%8E%E5%91%A8%E6%8A%A5/ux-weekly-302-cover.jpg",
+                "cover_urls": ["https://www.ftium4.com/attachments/%E4%BD%93%E9%AA%8C%E7%A2%8E%E5%91%A8%E6%8A%A5/ux-weekly-302-cover.jpg"],
+                "issues": [{"title":"体验碎周报第302期(2026.12.28)","url":"https://www.ftium4.com/ux-weekly-302.html","published_date":"2026-12-28T02:01:24.000Z","excerpt":"系统的知识来源于对碎片的整理和思考，为了更好地输出系统知识，记录本周我发现的体验设计和思考，为构建系统知识做准备。"},{"title":"体验碎周报第301期(2026.12.21)","url":"https://www.ftium4.com/ux-weekly-301.html","published_date":"2026-12-21T13:34:03.000Z","excerpt":"系统的知识来源于对碎片的整理和思考，为了更好地输出系统知识，记录本周我发现的体验设计和思考，为构建系统知识做准备。"},{"title":"体验碎周报第300期(2026.12.7)","url":"https://www.ftium4.com/ux-weekly-300.html","published_date":"2026-12-07T13:09:04.000Z","excerpt":"系统的知识来源于对碎片的整理和思考，为了更好地输出系统知识，记录本周我发现的体验设计和思考，为构建系统知识做准备。"},{"title":"体验碎周报第299期(2026.11.30)","url":"https://www.ftium4.com/ux-weekly-299.html","published_date":"2026-11-29T17:22:16.000Z","excerpt":"系统的知识来源于对碎片的整理和思考，为了更好地输出系统知识，记录本周我发现的体验设计和思考，为构建系统知识做准备。"},{"title":"体验碎周报第298期(2026.11.23)","url":"https://www.ftium4.com/ux-weekly-298.html","published_date":"2026-11-23T04:03:00.000Z","excerpt":"系统的知识来源于对碎片的整理和思考，为了更好地输出系统知识，记录本周我发现的体验设计和思考，为构建系统知识做准备。"}],
                 "link": "[https://www.ftium4.com/categories/体验碎周报/](https://www.ftium4.com/categories/%E4%BD%93%E9%AA%8C%E7%A2%8E%E5%91%A8%E6%8A%A5/)"
             },
             {
@@ -335,8 +335,8 @@
             {
                 "name": "前端食堂技术周刊",
                 "desc": "前端食堂技术周刊",
-                "published_date": "2026-12-24T15:11:36Z",
-                "latest_post": "[【开源自荐】Word Atlas（词光）：6,239★ CC BY 4.0 插画英语词库 + 免登网页版与原生离线 FSRS-6 iOS App](https://github.com/Geekhyt/weekly/issues/169)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
+                "published_date": "",
+                "latest_post": "[https://github.com/Geekhyt/weekly](https://github.com/Geekhyt/weekly)",
                 "cover_url": "",
                 "cover_urls": [],
                 "issues": [{"title":"【开源自荐】Word Atlas（词光）：6,239★ CC BY 4.0 插画英语词库 + 免登网页版与原生离线 FSRS-6 iOS App","url":"https://github.com/Geekhyt/weekly/issues/169","published_date":"2026-12-24T15:11:36.000Z","excerpt":"祝站长与各位读者平安夜安康、圣诞快乐！🎄 自荐一个开源数据 + 本地优先 iOS 学习工具 Word Atlas（词光）： 开源仓库（6,239+ ★ / 1,306+ Forks，MIT 代码 + CC BY 4.0 数据）：https:…"},{"title":"【开源自荐】ai-panel：开源自托管 AI API 网关 / Token 中转站系统（Go + React，MIT）","url":"https://github.com/Geekhyt/weekly/issues/168","published_date":"2026-12-18T01:30:23.000Z","excerpt":"项目名称：ai-panel（开源自托管 AI API 网关 / Token 中转站系统） 项目地址： https://github.com/ai-dashboad/ai-panel 官网： https://ai.dtok.io 文档： ht…"},{"title":"【工具自荐】Whizi，一个订阅使用 GPT、Claude、Gemini 等 280+ 个 AI 模型","url":"https://github.com/Geekhyt/weekly/issues/166","published_date":"2026-11-29T21:05:21.000Z","excerpt":"名称：Whizi 网址：https://whizi.io/ 一句话介绍：一个订阅使用 GPT、Claude、Gemini、Grok、DeepSeek 等 280+ 个 AI 模型，对话中可随时切换模型。 主要功能： 280+ 个模型放在同一…"},{"title":"【工具自荐】StagePeek：201 座全球演唱会场馆 2D 选座图与 3D 舞台视角模拟器","url":"https://github.com/Geekhyt/weekly/issues/165","published_date":"2026-11-26T21:39:41.000Z","excerpt":"项目名称 StagePeek — 201 座全球演唱会场馆 2D 选座图与 3D 舞台视角模拟器 官网：https://stagepeek.live 中文版入口：https://stagepeek.live/zh-CN/ 可嵌入 3D 预览…"},{"title":"【开源自荐】QuotaPanel：基于 Wails 的 AI 订阅额度管理桌面工具，支持 16 种额度来源、数据全部本地","url":"https://github.com/Geekhyt/weekly/issues/163","published_date":"2026-10-31T02:37:56.000Z","excerpt":"项目名称 QuotaPanel —— 一款开源的桌面端 AI 订阅额度管理工具，基于 Go + Wails + Vue3 开发，支持 macOS / Windows / Linux。 开源仓库：https://github.com/open…"}],
