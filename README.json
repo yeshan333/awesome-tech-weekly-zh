@@ -85,10 +85,10 @@
             {
                 "name": "Python 潮流周刊",
                 "desc": "Python 潮流周刊精心筛选国内外最值得分享的文章、教程、开源项目、软件工具、播客和视频、热门话题等内容。",
-                "published_date": "2026-12-30T12:19:13Z",
-                "latest_post": "[Pagekin：书童 AI 小说写作软件](https://t.me/pythontrendingweekly/861)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
-                "cover_url": "https://cdn4.telesco.pe/file/vJ-W40T1CiSj_CrpBhzl_zjpWdGu2JlxDOTiEBNMKswfrnet4XevHNdlTIK8EMZMdH1re30BMVDqJcTMrJaYi8exEmMmD55bMJcYv_T3rloZKaAfxDvTvYH1zEUkEbHwJQ5GtBsGBCU4q2i3g0MeW6ihA2VhXzBPFy0T2jxbhPYxGVlmkarrc1a8hxr2gHbt_8LdwB0dvcCfo5bn9pGPY0VfHXCQ49ZZeBMjux6UBlkjcCfnqLj8Iaip0cPK0gEvtIJabjvz3hLStzhmLQFhGVbKtQZHX_Vwg8qrqaOBZKq7O3GY4dFbVmvViAyirD5DLkx1tAB1x_WYUhPflMHLmQ.jpg",
-                "cover_urls": ["https://cdn4.telesco.pe/file/vJ-W40T1CiSj_CrpBhzl_zjpWdGu2JlxDOTiEBNMKswfrnet4XevHNdlTIK8EMZMdH1re30BMVDqJcTMrJaYi8exEmMmD55bMJcYv_T3rloZKaAfxDvTvYH1zEUkEbHwJQ5GtBsGBCU4q2i3g0MeW6ihA2VhXzBPFy0T2jxbhPYxGVlmkarrc1a8hxr2gHbt_8LdwB0dvcCfo5bn9pGPY0VfHXCQ49ZZeBMjux6UBlkjcCfnqLj8Iaip0cPK0gEvtIJabjvz3hLStzhmLQFhGVbKtQZHX_Vwg8qrqaOBZKq7O3GY4dFbVmvViAyirD5DLkx1tAB1x_WYUhPflMHLmQ.jpg"],
+                "published_date": "",
+                "latest_post": "[https://github.com/chinesehuazhou/python-weekly](https://github.com/chinesehuazhou/python-weekly)",
+                "cover_url": "",
+                "cover_urls": [],
                 "issues": [{"title":"Pagekin：书童 AI 小说写作软件","url":"https://t.me/pythontrendingweekly/861","published_date":"2026-12-30T12:19:13.000Z","excerpt":"专为长篇小说和网文连载做的桌面写作软件，用章节蓝图、人物时间线和伏笔追踪把几十万字的设定与进度串起来，续写、审稿、修稿都在同一套结构里完成。作品只存在本机，模型由自己配置，标签里点名了 DeepSeek，适合在意稿件隐私的长篇作者。（sta…"},{"title":"stem-fission：音乐音源分离新模型","url":"https://t.me/pythontrendingweekly/860","published_date":"2026-12-30T12:15:59.000Z","excerpt":"Meta 开源的音乐音源分离模型，输入一首歌就能拆出人声、鼓、贝斯和其他乐器四条音轨，仓库简介称其达到当前最优水平，采用 MIT 许可，在 Hacker News 的 Show HN 亮相。上一代知名分离模型 Demucs 同样出自 Met…"},{"title":"StarDive：原生语音桌面 AI 智能体","url":"https://t.me/pythontrendingweekly/859","published_date":"2026-12-30T12:15:40.000Z","excerpt":"在 macOS 与 Windows 上用语音和屏幕操作电脑的原生智能体，后台模式通过辅助功能接口动手、鼠标仍归用户，需要时再切到前台接管真实键鼠，连按两次 Esc 随时中止任务与语音传输。支持 BYOK、Ollama 本地模型与 MCP，可…"},{"title":"kalino：10 MB 开源桌面语音智能体","url":"https://t.me/pythontrendingweekly/858","published_date":"2026-12-30T12:05:32.000Z","excerpt":"对着电脑说话，它就会在你的应用里点击、打字、打开东西，对标 OpenAI 的 Skydive，整包只有约 10 MB。全双工语音识别始终在本机跑，对话中途改需求会立刻重新规划，后端模型可在 ChatGPT、Claude、DeepSeek 与…"},{"title":"nb3-pixel-craft：不会画画也能做像素游戏","url":"https://t.me/pythontrendingweekly/857","published_date":"2026-12-30T12:03:28.000Z","excerpt":"装进 Claude Code、Cursor、Codex 等 AI 智能体后，丢一张照片、一幅画或一句话，就能生成每个动作里长相一致的像素角色和会动的宠物、场景，不会画画也能给独立游戏凑齐 2D 素材。它靠 12 套风格起步模板和 CC0 的…"}],
                 "link": "[https://github.com/chinesehuazhou/python-weekly](https://github.com/chinesehuazhou/python-weekly)"
             }
@@ -100,10 +100,10 @@
             {
                 "name": "Rust中文社区新闻",
                 "desc": "Rust语言中文社区新闻和日报",
-                "published_date": "2026-12-31T07:26:00Z",
-                "latest_post": "[【Rust日报】2026-12-30 rustc-brr - 修补 rustc 与 Cargo 以加快开发构建](https://rustcc.cn/article?id=f0a6bdde-e958-4124-ba86-cc3d667a1466)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
-                "cover_url": "https://smallvec.rs/smallvec-v1-v2-estimated-cycles.png",
-                "cover_urls": ["https://smallvec.rs/smallvec-v1-v2-estimated-cycles.png"],
+                "published_date": "",
+                "latest_post": "[https://rustcc.cn/](https://rustcc.cn/)",
+                "cover_url": "",
+                "cover_urls": [],
                 "issues": [{"title":"【Rust日报】2026-12-30 rustc-brr - 修补 rustc 与 Cargo 以加快开发构建","url":"https://rustcc.cn/article?id=f0a6bdde-e958-4124-ba86-cc3d667a1466","published_date":"2026-12-31T07:26:00.000Z","excerpt":"rustc-brr - 修补 rustc 与 Cargo 以加快开发构建 rustc-brr 是一套打过补丁的 rustc 和 Cargo，用来缩短开发期构建。相对官方 Rust 1.100，完整构建速度是其 2.3 倍到 3.9 倍，改动…"},{"title":"【Rust日报】2026-12-29 rootcause - 错误报告库发布 1.0，用 Report 保留上下文和附件","url":"https://rustcc.cn/article?id=7a1818ea-6439-48bd-9175-4ccd31263d3a","published_date":"2026-12-30T06:01:00.000Z","excerpt":"rootcause - 错误报告库发布 1.0，用 Report 保留上下文和附件 rootcause 是 Rust 的错误报告库，用来生成可结构化检查的错误报告。函数可以把 Report 当作错误类型，写成 Result<T, Repor…"},{"title":"【Rust日报】2026-12-28 ReFlex - 用精化验证经过优化的真实 Rust 分布式系统","url":"https://rustcc.cn/article?id=0d36a6fb-fad8-40f9-985c-a310e843c611","published_date":"2026-12-30T06:01:00.000Z","excerpt":"ReFlex - 用精化验证经过优化的真实 Rust 分布式系统 状态机精化是形式化验证分布式系统的经典方法，但现有技术通常要求被验证的实现在结构上紧贴规约。真实系统里的批处理、流水线和异步 I/O 等优化，常把一个规约动作拆到多步代码中，…"},{"title":"【Rust日报】2026-12-27 pleasant - 用接近 Rust 迭代器的写法在 GPU 上解析 JSON","url":"https://rustcc.cn/article?id=abcb613b-3384-443c-abde-35fd0b588137","published_date":"2026-12-30T06:01:00.000Z","excerpt":"pleasant - 用接近 Rust 迭代器的写法在 GPU 上解析 JSON pleasant 是作者正在编写的 Rust 库，打算把 Rust 迭代器的写法规到 GPU 编程上。系列文章 JSON Huang 用它说明如何完全在 GP…"},{"title":"【Rust日报】2026-12-26 manifatura - 把 agent 循环嵌进自己程序的小型库","url":"https://rustcc.cn/article?id=acd27559-791b-4088-8de4-2288ffaa749c","published_date":"2026-12-30T06:00:00.000Z","excerpt":"manifatura - 把 agent 循环嵌进自己程序的小型库 manifatura 是一个小型 Rust 库，用来在自己的程序里构建 agent。它提供循环、带类型的钩子，以及按树保存的会话。模型、界面和策略由调用方提供，库在它们之间…"}],
                 "link": "[https://rustcc.cn/](https://rustcc.cn/)"
             }
@@ -130,10 +130,10 @@
             {
                 "name": "云原生周刊",
                 "desc": "云原生周刊",
-                "published_date": "2025-10-30T09:49:33Z",
-                "latest_post": "[Fluid 正式入驻青云 KubeSphere Marketplace，共建云原生数据加速新生态](https://blog.csdn.net/zpf17671624050/article/details/154134413)",
-                "cover_url": "https://i-blog.csdnimg.cn/img_convert/ba69103d11fbe407c473e4fd01d48425.png",
-                "cover_urls": ["https://i-blog.csdnimg.cn/img_convert/ba69103d11fbe407c473e4fd01d48425.png","https://i-blog.csdnimg.cn/img_convert/8b66cab127a68433572244eecd0eaa8a.png","https://i-blog.csdnimg.cn/img_convert/23ee26108c3488bf5a0d72a98ea7f5af.png","https://i-blog.csdnimg.cn/img_convert/0b309062c0401d882b259cd634f7aa84.png"],
+                "published_date": "",
+                "latest_post": "[https://ask.kubesphere.io/forum/t/Cloud-Native-Weekly](https://ask.kubesphere.io/forum/t/Cloud-Native-Weekly)",
+                "cover_url": "",
+                "cover_urls": [],
                 "issues": [{"title":"Fluid 正式入驻青云 KubeSphere Marketplace，共建云原生数据加速新生态","url":"https://blog.csdn.net/zpf17671624050/article/details/154134413","published_date":"2025-10-30T09:49:33.000Z","excerpt":"随着企业数字化转型的深入推进，云原生架构 已成为现代应用构建的主流选择。 在大数据处理、AI 大模型训推等业务场景中，如何实现高效弹性数据资源管理与调度，已成为云原生落地的关键挑战之一。 近日，云原生数据编排与加速平台 Fluid 正式入驻…"},{"title":"云原生周刊：Helm 十年，成就 Kubernetes 的生态中枢","url":"https://blog.csdn.net/zpf17671624050/article/details/153693899","published_date":"2025-10-21T09:04:56.000Z","excerpt":"云原生热点 Helm 十年，成就 Kubernetes 的生态中枢 Helm 项目起源于 2015 年 Kubernetes 1.1 发布后的一次黑客松，其首个提交标志着一个包管理工具的诞生。随着时间推移，Helm 从早期的 “helm-c…"},{"title":"HolmesGPT 正式上线 丨 KubeSphere 助力云原生智能排障新体验","url":"https://blog.csdn.net/zpf17671624050/article/details/153412099","published_date":"2025-10-16T08:59:38.000Z","excerpt":"在云原生环境中，排障往往像一场侦探游戏。日志、监控、事件、配置……每个线索都藏着真相，但分析起来耗时又费脑。 现在，HolmesGPT 来了——一个基于大语言模型（LLM）的智能排障助手。它能理解上下文、自动分析问题、给出修复建议，让排障这…"},{"title":"云原生周刊：K8s 故障排查秘籍","url":"https://blog.csdn.net/zpf17671624050/article/details/152130810","published_date":"2025-09-26T09:39:06.000Z","excerpt":""},{"title":"KubeSphere 社区版即将发布：开启云原生新篇章","url":"https://blog.csdn.net/zpf17671624050/article/details/152039962","published_date":"2025-09-24T06:41:05.000Z","excerpt":""}],
                 "link": "[https://ask.kubesphere.io/forum/t/Cloud-Native-Weekly](https://ask.kubesphere.io/forum/t/Cloud-Native-Weekly)"
             }
@@ -260,11 +260,11 @@
             {
                 "name": "Hacker News 每日摘要",
                 "desc": "Hacker News 每日摘要",
-                "published_date": "2026-12-30T23:10:12Z",
-                "latest_post": "[2026-12-31 Hacker News Top Stories](https://supertechfans.com/cn/post/2026-12-31-HackerNews/)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
+                "published_date": "2026-12-31T23:10:48Z",
+                "latest_post": "[2027-01-01 Hacker News Top Stories](https://supertechfans.com/cn/post/2027-01-01-HackerNews/)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
                 "cover_url": "",
                 "cover_urls": [],
-                "issues": [{"title":"2026-12-31 Hacker News Top Stories","url":"https://supertechfans.com/cn/post/2026-12-31-HackerNews/","published_date":"2026-12-30T23:10:12.000Z","excerpt":"# Wakefield 在多个 Linux 发行版复现了 glibc 本地提权漏洞，建议通过发行版包管理器安装 12 月 8 日发布的修复。 开发者 GeorgeLubaretsi 称 Claude Opus 5.6 把固定的浏览器标识判为…"},{"title":"2026-12-30 Hacker News Top Stories","url":"https://supertechfans.com/cn/post/2026-12-30-HackerNews/","published_date":"2026-12-29T23:09:18.000Z","excerpt":"# DeClaude 发起退订倡议，汇集 Claude 封号申诉、数据备份和替代工具资料，供用户迁移前查阅。 Google 称攻击者从独立测试环境复制了 Gemini 4 Hydrogen 和 Carbon 的代码，公告未明确是否涉及模型权…"},{"title":"2026-12-29 Hacker News Top Stories","url":"https://supertechfans.com/cn/post/2026-12-29-HackerNews/","published_date":"2026-12-28T23:11:32.000Z","excerpt":"# Anthropic 工程师 Addy Osmani 确认 Claude Desktop 曾对部分账号测试反滥用功能，称测试未读取聊天内容且已关闭。 开发者 eayurt 说，AI 缩短了解题时间，却也挤掉了与同事一起琢磨问题的机会，连读…"},{"title":"2026-12-28 Hacker News Top Stories","url":"https://supertechfans.com/cn/post/2026-12-28-HackerNews/","published_date":"2026-12-27T23:10:10.000Z","excerpt":"# Epoch AI 比较自 2024 年初以来的综合评测纪录，发现能装进 48GB MacBook Pro 的开放权重模型平均晚 11.2 个月达到此前的前沿水平。 Josh Strange 以自己的浏览器助手拒绝在亚马逊比价为例，质疑模…"},{"title":"2026-12-27 Hacker News Top Stories","url":"https://supertechfans.com/cn/post/2026-12-27-HackerNews/","published_date":"2026-12-26T23:10:46.000Z","excerpt":"# Freenet 发布 1.0，承诺已部署的应用合约将继续兼容，网络扩容后的表现仍待验证。 HN 用户 thelamer 认为小众社区里潜在用户都忙着自制工具，提议让参与者把部分 AI 用量投给共同项目。 Broadcasts 开发者称借…"}],
+                "issues": [{"title":"2027-01-01 Hacker News Top Stories","url":"https://supertechfans.com/cn/post/2027-01-01-HackerNews/","published_date":"2026-12-31T23:10:48.000Z","excerpt":"# David Bellamy 公布的 Claude 桌面端缓存显示，发给反欺诈服务 Sift 的一次请求带有私人聊天标题和账户标识，但不含消息正文。 Ladybird 从 2026.53.0 版起提供原生 Windows 测试版，目前只支…"},{"title":"2026-12-31 Hacker News Top Stories","url":"https://supertechfans.com/cn/post/2026-12-31-HackerNews/","published_date":"2026-12-30T23:10:12.000Z","excerpt":"# Wakefield 在多个 Linux 发行版复现了 glibc 本地提权漏洞，建议通过发行版包管理器安装 12 月 8 日发布的修复。 开发者 GeorgeLubaretsi 称 Claude Opus 5.6 把固定的浏览器标识判为…"},{"title":"2026-12-30 Hacker News Top Stories","url":"https://supertechfans.com/cn/post/2026-12-30-HackerNews/","published_date":"2026-12-29T23:09:18.000Z","excerpt":"# DeClaude 发起退订倡议，汇集 Claude 封号申诉、数据备份和替代工具资料，供用户迁移前查阅。 Google 称攻击者从独立测试环境复制了 Gemini 4 Hydrogen 和 Carbon 的代码，公告未明确是否涉及模型权…"},{"title":"2026-12-29 Hacker News Top Stories","url":"https://supertechfans.com/cn/post/2026-12-29-HackerNews/","published_date":"2026-12-28T23:11:32.000Z","excerpt":"# Anthropic 工程师 Addy Osmani 确认 Claude Desktop 曾对部分账号测试反滥用功能，称测试未读取聊天内容且已关闭。 开发者 eayurt 说，AI 缩短了解题时间，却也挤掉了与同事一起琢磨问题的机会，连读…"},{"title":"2026-12-28 Hacker News Top Stories","url":"https://supertechfans.com/cn/post/2026-12-28-HackerNews/","published_date":"2026-12-27T23:10:10.000Z","excerpt":"# Epoch AI 比较自 2024 年初以来的综合评测纪录，发现能装进 48GB MacBook Pro 的开放权重模型平均晚 11.2 个月达到此前的前沿水平。 Josh Strange 以自己的浏览器助手拒绝在亚马逊比价为例，质疑模…"}],
                 "link": "[https://supertechfans.com/cn](https://supertechfans.com/cn)"
             },
             {
@@ -311,7 +311,7 @@
                 "name": "科技爱好者周刊",
                 "desc": "阮一峰的科技爱好者周刊",
                 "published_date": "2026-12-25T00:21:46Z",
-                "latest_post": "[科技爱好者周刊（第 425 期）：数学末日](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html)![news](https://github.com/ChanceYu/front-end-rss/blob/master/assets/new.png?raw=true)",
+                "latest_post": "[科技爱好者周刊（第 425 期）：数学末日](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html)",
                 "cover_url": "https://cdn.beekka.com/blogimg/asset/202612/bg2026122406.webp",
                 "cover_urls": ["https://cdn.beekka.com/blogimg/asset/202612/bg2026122406.webp","https://cdn.beekka.com/blogimg/asset/202612/bg2026122402.webp","https://cdn.beekka.com/blogimg/asset/202612/bg2026122403.webp","https://cdn.beekka.com/blogimg/asset/202612/bg2026122404.webp","https://cdn.beekka.com/blogimg/asset/202612/bg2026122408.webp","https://cdn.beekka.com/blogimg/asset/202612/bg2026122405.webp","https://cdn.beekka.com/blogimg/asset/202612/bg2026122407.webp","https://cdn.beekka.com/blogimg/asset/202612/bg2026122201.webp","https://cdn.beekka.com/blogimg/asset/202612/bg2026122202.webp","https://cdn.beekka.com/blogimg/asset/202612/bg2026122203.webp","https://cdn.beekka.com/blogimg/asset/202612/bg2026122401.webp","https://cdn.beekka.com/blogimg/asset/202612/bg2026122410.webp"],
                 "issues": [{"title":"科技爱好者周刊（第 425 期）：数学末日","url":"http://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html","published_date":"2026-12-25T00:21:46.000Z","excerpt":"这里记录每周值得分享的科技内容，周五发布。 本杂志开源，欢迎投稿。另有《谁在招人》服务，发布程序员招聘信息。合作请邮件联系（yifeng.ruan@gmail.com）。 封面图 成都新建成的一个社区公园，取名为\"墙墙猫公园\"，原因是以前这…"},{"title":"科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome","url":"http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html","published_date":"2026-12-18T00:12:18.000Z","excerpt":"这里记录每周值得分享的科技内容，周五发布。 本杂志开源，欢迎投稿。另有《谁在招人》服务，发布程序员招聘信息。合作请邮件联系（yifeng.ruan@gmail.com）。 封面图 广州琶洲艺术馆的原址是水处理厂，留下了7个大型的混凝土水箱。…"},{"title":"科技爱好者周刊（第 423 期）：密码学发生了什么事","url":"http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html","published_date":"2026-12-10T23:55:00.000Z","excerpt":"这里记录每周值得分享的科技内容，周五发布。 本杂志开源，欢迎投稿。另有《谁在招人》服务，发布程序员招聘信息。合作请邮件联系（yifeng.ruan@gmail.com）。 封面图 浙江台州的永宁塔桥是一个步行桥，跨过主干道，连接商业区和滨江…"},{"title":"科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI","url":"http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html","published_date":"2026-12-04T00:08:05.000Z","excerpt":"这里记录每周值得分享的科技内容，周五发布。 本杂志开源，欢迎投稿。另有《谁在招人》服务，发布程序员招聘信息。合作请邮件联系（yifeng.ruan@gmail.com）。 封面图 成都的蜀锦文化馆，用红砖模拟锦缎的纹理，远看像布帘一样。（v…"},{"title":"科技爱好者周刊（第 421 期）：AI 的疯狂造富","url":"http://www.ruanyifeng.com/blog/2026/11/weekly-issue-421.html","published_date":"2026-11-27T00:10:30.000Z","excerpt":"这里记录每周值得分享的科技内容，周五发布。 本杂志开源，欢迎投稿。另有《谁在招人》服务，发布程序员招聘信息。合作请邮件联系（yifeng.ruan@gmail.com）。 封面图 本周，小鹏公司展示它的人形机器人。（via） AI 的疯狂造…"}],
@@ -335,8 +335,8 @@
             {
                 "name": "前端食堂技术周刊",
                 "desc": "前端食堂技术周刊",
-                "published_date": "2026-12-24T15:11:36Z",
-                "latest_post": "[【开源自荐】Word Atlas（词光）：6,239★ CC BY 4.0 插画英语词库 + 免登网页版与原生离线 FSRS-6 iOS App](https://github.com/Geekhyt/weekly/issues/169)",
+                "published_date": "",
+                "latest_post": "[https://github.com/Geekhyt/weekly](https://github.com/Geekhyt/weekly)",
                 "cover_url": "",
                 "cover_urls": [],
                 "issues": [{"title":"【开源自荐】Word Atlas（词光）：6,239★ CC BY 4.0 插画英语词库 + 免登网页版与原生离线 FSRS-6 iOS App","url":"https://github.com/Geekhyt/weekly/issues/169","published_date":"2026-12-24T15:11:36.000Z","excerpt":"祝站长与各位读者平安夜安康、圣诞快乐！🎄 自荐一个开源数据 + 本地优先 iOS 学习工具 Word Atlas（词光）： 开源仓库（6,239+ ★ / 1,306+ Forks，MIT 代码 + CC BY 4.0 数据）：https:…"},{"title":"【开源自荐】ai-panel：开源自托管 AI API 网关 / Token 中转站系统（Go + React，MIT）","url":"https://github.com/Geekhyt/weekly/issues/168","published_date":"2026-12-18T01:30:23.000Z","excerpt":"项目名称：ai-panel（开源自托管 AI API 网关 / Token 中转站系统） 项目地址： https://github.com/ai-dashboad/ai-panel 官网： https://ai.dtok.io 文档： ht…"},{"title":"【工具自荐】Whizi，一个订阅使用 GPT、Claude、Gemini 等 280+ 个 AI 模型","url":"https://github.com/Geekhyt/weekly/issues/166","published_date":"2026-11-29T21:05:21.000Z","excerpt":"名称：Whizi 网址：https://whizi.io/ 一句话介绍：一个订阅使用 GPT、Claude、Gemini、Grok、DeepSeek 等 280+ 个 AI 模型，对话中可随时切换模型。 主要功能： 280+ 个模型放在同一…"},{"title":"【工具自荐】StagePeek：201 座全球演唱会场馆 2D 选座图与 3D 舞台视角模拟器","url":"https://github.com/Geekhyt/weekly/issues/165","published_date":"2026-11-26T21:39:41.000Z","excerpt":"项目名称 StagePeek — 201 座全球演唱会场馆 2D 选座图与 3D 舞台视角模拟器 官网：https://stagepeek.live 中文版入口：https://stagepeek.live/zh-CN/ 可嵌入 3D 预览…"},{"title":"【开源自荐】QuotaPanel：基于 Wails 的 AI 订阅额度管理桌面工具，支持 16 种额度来源、数据全部本地","url":"https://github.com/Geekhyt/weekly/issues/163","published_date":"2026-10-31T02:37:56.000Z","excerpt":"项目名称 QuotaPanel —— 一款开源的桌面端 AI 订阅额度管理工具，基于 Go + Wails + Vue3 开发，支持 macOS / Windows / Linux。 开源仓库：https://github.com/open…"}],
@@ -385,8 +385,8 @@
             {
                 "name": "《痞子衡嵌入式半月刊》",
                 "desc": "《痞子衡嵌入式半月刊》 ",
-                "published_date": "2026-08-07T07:15:00Z",
-                "latest_post": "[痞子衡嵌入式：如果你嫌MCU板卡工厂验收测试麻烦，不妨试试FATestSuite](https://blog.csdn.net/Henjay724/article/details/163578601)",
+                "published_date": "",
+                "latest_post": "[https://blog.csdn.net/Henjay724/article](https://blog.csdn.net/Henjay724/article)",
                 "cover_url": "",
                 "cover_urls": [],
                 "issues": [{"title":"痞子衡嵌入式：如果你嫌MCU板卡工厂验收测试麻烦，不妨试试FATestSuite","url":"https://blog.csdn.net/Henjay724/article/details/163578601","published_date":"2026-08-07T07:15:00.000Z","excerpt":""},{"title":"痞子衡嵌入式：大话双核i.MXRT1180之XIP应用里借助MU实现可靠Flash IAP的方法","url":"https://blog.csdn.net/Henjay724/article/details/160290493","published_date":"2026-04-17T14:21:00.000Z","excerpt":""},{"title":"痞子衡嵌入式：大话双核i.MXRT1180之XIP应用里实现可靠Flash IAP的方法","url":"https://blog.csdn.net/Henjay724/article/details/160262916","published_date":"2026-04-17T14:20:00.000Z","excerpt":""},{"title":"痞子衡嵌入式：turbo-spiboot - 一种基于MCUBoot协议的二级SPI加载APP提速方案","url":"https://blog.csdn.net/Henjay724/article/details/159276048","published_date":"2026-03-19T08:29:00.000Z","excerpt":""},{"title":"痞子衡嵌入式：如果你在找针对i.MX RT系列的OTA参考设计，可以持续关注Tiny OTA","url":"https://blog.csdn.net/Henjay724/article/details/157154497","published_date":"2026-01-19T13:56:00.000Z","excerpt":""}],
